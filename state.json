@@ -874,6 +874,7 @@
     "us:heretic-latterday": {
       "achievements": {
         "61989": "Novice Hunter",
+        "62031": "Novice Spelunker",
         "627": "Explore Dun Morogh",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
@@ -882,11 +883,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/189/86038973-avatar.jpg",
       "best_item": {
-        "id": 273289,
+        "id": 10399,
         "ilvl": null,
-        "name": "Ogre Loincloth",
+        "name": "Blackened Defias Armor",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Chest"
       },
       "boss_kills": {
         "15027": {
@@ -894,9 +895,14 @@
           "count": 2,
           "instance": "Ragefire Chasm"
         },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
-          "count": 1,
+          "count": 2,
           "instance": "Deadmines"
         },
         "63573": {
@@ -909,6 +915,10 @@
       "dungeons": {},
       "first_seen": 1795418167,
       "gear": {
+        "10399": {
+          "name": "Blackened Defias Armor",
+          "quality": "RARE"
+        },
         "12996": {
           "name": "Band of Purification",
           "quality": "RARE"
@@ -936,8 +946,8 @@
       },
       "ilvl": 3,
       "last_explored": "Dun Morogh",
-      "last_login": 1795880912000,
-      "level": 19,
+      "last_login": 1795909710000,
+      "level": 21,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -946,14 +956,15 @@
         "15": 1795687272,
         "16": 1795713369,
         "17": 1795751169,
-        "19": 1795834870
+        "19": 1795834870,
+        "21": 1795909957
       },
       "professions": {
         "Cooking": 23,
         "Engineering": 55,
         "First Aid": 38,
-        "Fishing": 1,
-        "Mining": 54
+        "Fishing": 20,
+        "Mining": 67
       },
       "race": "Dwarf",
       "raids": {},
@@ -1054,46 +1065,67 @@
         ]
       },
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
+        },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3871,
+          "raw": 4155,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 675,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8081,
+          "raw": 8252,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10570,
+          "raw": 10790,
           "tier": 5
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 650,
+          "tier": 3
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4396,
+          "raw": 4736,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 62,
-        "deaths": 13,
-        "drinks": 45,
-        "flights": 8,
-        "food": 30,
-        "health_potions": 1,
-        "killing_blows": 837,
+        "critters": 95,
+        "deaths": 16,
+        "drinks": 93,
+        "flights": 13,
+        "food": 34,
+        "health_potions": 2,
+        "hearths": 2,
+        "killing_blows": 959,
         "mana_potions": 1,
-        "mobs": 1306,
-        "quests": 114
+        "mobs": 1757,
+        "quests": 130
       },
-      "xp": 19375
+      "xp": 19124
     },
     "us:jetcar-stormblessed": {
       "achievements": {},
@@ -1398,7 +1430,7 @@
       "gear": {},
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1795751266000,
+      "last_login": 1795909788000,
       "level": 10,
       "level_at": {
         "10": 1795389369
@@ -2920,17 +2952,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/140/13854092-avatar.jpg",
       "best_item": {
-        "id": 1937,
+        "id": 5404,
         "ilvl": null,
-        "name": "Buzz Saw",
+        "name": "Serpent's Shoulders",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -2950,22 +2987,31 @@
         "1937": {
           "name": "Buzz Saw",
           "quality": "RARE"
+        },
+        "5200": {
+          "name": "Impaling Harpoon",
+          "quality": "RARE"
+        },
+        "5404": {
+          "name": "Serpent's Shoulders",
+          "quality": "RARE"
         }
       },
       "ilvl": 11,
       "last_explored": "Wetlands",
-      "last_login": 1795894293000,
-      "level": 21,
+      "last_login": 1795909758000,
+      "level": 22,
       "level_at": {
         "19": 1795096871,
         "20": 1795568473,
-        "21": 1795895170
+        "21": 1795895170,
+        "22": 1795909957
       },
       "professions": {
         "Cooking": 150,
         "Fishing": 5,
         "Leatherworking": 150,
-        "Skinning": 131
+        "Skinning": 156
       },
       "race": "Night Elf",
       "raids": {},
@@ -3128,6 +3174,10 @@
             "name": "Small Leather Ammo Pouch"
           },
           {
+            "id": 4991,
+            "name": "Rugged Leather Pants"
+          },
+          {
             "id": 4992,
             "name": "Light Leather Bracers"
           },
@@ -3172,8 +3222,20 @@
             "name": "Hillman's Shoulders"
           },
           {
+            "id": 2178,
+            "name": "Dark Leather Shoulders"
+          },
+          {
             "id": 2179,
             "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 2180,
+            "name": "Barbaric Gloves"
+          },
+          {
+            "id": 2183,
+            "name": "Green Leather Belt"
           },
           {
             "id": 2195,
@@ -3204,6 +3266,14 @@
             "name": "Moonglow Vest"
           },
           {
+            "id": 5049,
+            "name": "Dusky Leather Leggings"
+          },
+          {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -3212,8 +3282,48 @@
             "name": "Dark Leather Pants"
           },
           {
+            "id": 4160,
+            "name": "Guardian Pants"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55136,
+            "name": "Mender's Leather Belt"
+          },
+          {
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
+          },
+          {
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55153,
+            "name": "Trapper's Leather Helm"
           },
           {
             "id": 55184,
@@ -3256,47 +3366,67 @@
         ]
       },
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
+        },
         "Darnassus": {
           "name": "Honored",
-          "raw": 13686,
+          "raw": 13786,
           "tier": 5
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 675,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4863,
+          "raw": 5063,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4907,
+          "raw": 5007,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 575,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 650,
+          "tier": 3
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4426,
+          "raw": 4826,
           "tier": 4
         }
       },
       "spec": "Marksmanship",
       "stats": {
-        "critters": 15,
-        "deaths": 20,
-        "drinks": 8,
-        "flights": 15,
-        "food": 14,
+        "critters": 36,
+        "deaths": 24,
+        "drinks": 18,
+        "flights": 17,
+        "food": 27,
         "health_potions": 6,
-        "hearths": 13,
-        "killing_blows": 873,
+        "hearths": 15,
+        "killing_blows": 978,
         "mana_potions": 1,
-        "mobs": 1138,
-        "quests": 138
+        "mobs": 1384,
+        "quests": 144
       },
-      "xp": 1348
+      "xp": 16053
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -5345,7 +5475,8 @@
         "us:devil-latterday",
         "us:ryo-lithandros",
         "us:jetcar-stormblessed",
-        "us:pharaoh-nuff"
+        "us:pharaoh-nuff",
+        "us:heretic-latterday"
       ],
       "30": [
         "us:steel-appeal",
@@ -5368,57 +5499,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1795909569,
-    "11 14 adjustment dungeon level player xp": 1795909569,
-    "11 15 adjustment dungeon level player xp": 1795909569,
+    "11 13 lost purchase refunds training": 1795909957,
+    "11 14 adjustment dungeon level player xp": 1795909957,
+    "11 15 adjustment dungeon level player xp": 1795909957,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1795909569,
+    "11 17 abuse actions blackmaw for hold": 1795909957,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1795909569,
-    "11 25 adjustments alterac valley": 1795909569,
-    "11 25 adjustments balance druid": 1795909569,
+    "11 2026 25 forever hotfixes wow": 1795909957,
+    "11 25 adjustments alterac valley": 1795909957,
+    "11 25 adjustments balance druid": 1795909957,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795909569,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795909957,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795909569,
-    "8 catching classes episode forever on podcast the up wow": 1795909569,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795909957,
+    "8 catching classes episode forever on podcast the up wow": 1795909957,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795909569,
-    "a explore forever gamepad with wow": 1795909569,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795909957,
+    "a explore forever gamepad with wow": 1795909957,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795909569,
-    "aketh al comic don forever miss of rising t the warcraft world": 1795909569,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795909569,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1795909569,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795909569,
-    "and economy exploit heuristic hold lockbox": 1795909569,
-    "and familiar feels forever new s what what wow": 1795909569,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795909957,
+    "aketh al comic don forever miss of rising t the warcraft world": 1795909957,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795909957,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1795909957,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795909957,
+    "and economy exploit heuristic hold lockbox": 1795909957,
+    "and familiar feels forever new s what what wow": 1795909957,
     "and language settings social": 1795109468,
-    "another exploit": 1795909569,
-    "azeroth forever in of return to warcraft world": 1795909569,
+    "another exploit": 1795909957,
+    "azeroth forever in of return to warcraft world": 1795909957,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1795909569,
+    "bug epic mount riding skill": 1795909957,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1795909569,
-    "cost forever honor of short story the watch wow": 1795909569,
+    "catching classes forever on podcast the up watch wow": 1795909957,
+    "cost forever honor of short story the watch wow": 1795909957,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1795909569,
-    "episode forever lore podcast the the watch wow": 1795909569,
+    "dungeon increased majority the wants xp": 1795909957,
+    "episode forever lore podcast the the watch wow": 1795909957,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1795909569,
+    "forever guide new of player s starter to warcraft welcome world": 1795909957,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1795909569
+    "forever live now of warcraft world": 1795909957
   },
   "news_started": true,
   "owners": {
@@ -5637,7 +5768,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1795909571,
+  "saved_at": 1795909958,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
