@@ -113,7 +113,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1795916254000,
+      "last_login": 1795988227000,
       "level": 36,
       "level_at": {
         "24": 1794895272,
@@ -227,7 +227,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7802,
+          "raw": 7827,
           "tier": 4
         },
         "Everlook": {
@@ -242,7 +242,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6157,
+          "raw": 6182,
           "tier": 4
         },
         "High Order": {
@@ -252,7 +252,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7896,
+          "raw": 7921,
           "tier": 4
         },
         "Kirin Tor": {
@@ -277,7 +277,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 8771,
+          "raw": 8871,
           "tier": 4
         },
         "Wildhammer Clan": {
@@ -298,9 +298,9 @@
         "killing_blows": 2438,
         "mana_potions": 4,
         "mobs": 4209,
-        "quests": 340
+        "quests": 341
       },
-      "xp": 38603
+      "xp": 41753
     },
     "us:arcs-astralith": {
       "achievements": {
@@ -4697,17 +4697,18 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Elwynn Forest",
-      "last_login": 1795979596000,
-      "level": 15,
+      "last_login": 1795988767000,
+      "level": 16,
       "level_at": {
         "13": 1795918570,
-        "15": 1795968971
+        "15": 1795968971,
+        "16": 1795988771
       },
       "professions": {
-        "Cooking": 13,
+        "Cooking": 23,
         "Fishing": 1,
-        "Herbalism": 89,
-        "Skinning": 99
+        "Herbalism": 105,
+        "Skinning": 116
       },
       "race": "Human",
       "raids": {},
@@ -4764,38 +4765,38 @@
       "reputations": {
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3306,
+          "raw": 3356,
           "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3306,
+          "raw": 3406,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3306,
+          "raw": 3356,
           "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9500,
+          "raw": 9750,
           "tier": 5
         }
       },
       "spec": "Fury",
       "stats": {
-        "critters": 78,
+        "critters": 83,
         "deaths": 1,
         "flights": 2,
-        "food": 24,
-        "health_potions": 6,
+        "food": 29,
+        "health_potions": 8,
         "hearths": 1,
-        "killing_blows": 719,
-        "mobs": 673,
-        "quests": 97
+        "killing_blows": 879,
+        "mobs": 854,
+        "quests": 101
       },
-      "xp": 10213
+      "xp": 13299
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -6909,57 +6910,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1795987870,
-    "11 14 adjustment dungeon level player xp": 1795987870,
-    "11 15 adjustment dungeon level player xp": 1795987870,
+    "11 13 lost purchase refunds training": 1795988771,
+    "11 14 adjustment dungeon level player xp": 1795988771,
+    "11 15 adjustment dungeon level player xp": 1795988771,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1795987870,
+    "11 17 abuse actions blackmaw for hold": 1795988771,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1795987870,
-    "11 25 adjustments alterac valley": 1795987870,
-    "11 25 adjustments balance druid": 1795987870,
+    "11 2026 25 forever hotfixes wow": 1795988771,
+    "11 25 adjustments alterac valley": 1795988771,
+    "11 25 adjustments balance druid": 1795988771,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795987870,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795988771,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795987870,
-    "8 catching classes episode forever on podcast the up wow": 1795987870,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795988771,
+    "8 catching classes episode forever on podcast the up wow": 1795988771,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795987870,
-    "a explore forever gamepad with wow": 1795987870,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795988771,
+    "a explore forever gamepad with wow": 1795988771,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795987870,
-    "aketh al comic don forever miss of rising t the warcraft world": 1795987870,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795987870,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1795987870,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795987870,
-    "and economy exploit heuristic hold lockbox": 1795987870,
-    "and familiar feels forever new s what what wow": 1795987870,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795988771,
+    "aketh al comic don forever miss of rising t the warcraft world": 1795988771,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795988771,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1795988771,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795988771,
+    "and economy exploit heuristic hold lockbox": 1795988771,
+    "and familiar feels forever new s what what wow": 1795988771,
     "and language settings social": 1795109468,
-    "another exploit": 1795987870,
-    "azeroth forever in of return to warcraft world": 1795987870,
+    "another exploit": 1795988771,
+    "azeroth forever in of return to warcraft world": 1795988771,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1795987870,
+    "bug epic mount riding skill": 1795988771,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1795987870,
-    "cost forever honor of short story the watch wow": 1795987870,
+    "catching classes forever on podcast the up watch wow": 1795988771,
+    "cost forever honor of short story the watch wow": 1795988771,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1795987870,
-    "episode forever lore podcast the the watch wow": 1795987870,
+    "dungeon increased majority the wants xp": 1795988771,
+    "episode forever lore podcast the the watch wow": 1795988771,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1795987870,
+    "forever guide new of player s starter to warcraft welcome world": 1795988771,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1795987870
+    "forever live now of warcraft world": 1795988771
   },
   "news_started": true,
   "owners": {
@@ -7209,7 +7210,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1795987871,
+  "saved_at": 1795988773,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
