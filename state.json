@@ -302,6 +302,1030 @@
       },
       "xp": 38603
     },
+    "us:arcs-astralith": {
+      "achievements": {
+        "61994": "Novice Mage",
+        "62018": "Journeyman Enchanter",
+        "627": "Explore Dun Morogh",
+        "776": "Explore Elwynn Forest",
+        "779": "Explore Loch Modan",
+        "780": "Explore Redridge Mountains",
+        "802": "Explore Westfall",
+        "841": "Explore Wetlands",
+        "842": "Explore Teldrassil",
+        "844": "Explore Darkshore"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/33/3838497-avatar.jpg",
+      "best_item": {
+        "id": 281321,
+        "ilvl": null,
+        "name": "Giantstone Medallion",
+        "quality": "RARE",
+        "slot": "Neck"
+      },
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 1,
+          "instance": "Stormwind Stockade"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 2,
+          "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 2,
+          "instance": "Gnomeregan"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63573": {
+          "boss": "Durgen Dirgehammer",
+          "count": 1,
+          "instance": "Hall of Thanes"
+        }
+      },
+      "class": "Mage",
+      "dungeons": {},
+      "first_seen": 1795977970,
+      "gear": {
+        "270036": {
+          "name": "Magistrate's Pantaloons",
+          "quality": "RARE"
+        },
+        "273024": {
+          "name": "Glinteye Slippers",
+          "quality": "RARE"
+        },
+        "274149": {
+          "name": "Thornweaver Drape",
+          "quality": "RARE"
+        },
+        "281312": {
+          "name": "Fallen Dragon's Scepter",
+          "quality": "RARE"
+        },
+        "281321": {
+          "name": "Giantstone Medallion",
+          "quality": "RARE"
+        },
+        "4197": {
+          "name": "Berylline Pads",
+          "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Redridge Mountains",
+      "last_login": 1795965254000,
+      "level": 36,
+      "level_at": {
+        "36": 1795977970
+      },
+      "professions": {
+        "Cooking": 225,
+        "Enchanting": 201,
+        "First Aid": 150,
+        "Fishing": 145,
+        "Tailoring": 134
+      },
+      "race": "High Order Skyborne",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1871,
+            "name": "Crocolisk Steak"
+          },
+          {
+            "id": 1872,
+            "name": "Blood Sausage"
+          },
+          {
+            "id": 1873,
+            "name": "Murloc Fin Soup"
+          },
+          {
+            "id": 1874,
+            "name": "Crocolisk Gumbo"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
+            "id": 1876,
+            "name": "Gooey Spider Cake"
+          },
+          {
+            "id": 1903,
+            "name": "Tasty Lion Steak"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1539,
+            "name": "Goretusk Liver Pie"
+          },
+          {
+            "id": 1540,
+            "name": "Westfall Stew"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1544,
+            "name": "Cooked Crab Claw"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 1546,
+            "name": "Redridge Goulash"
+          },
+          {
+            "id": 1547,
+            "name": "Succulent Pork Ribs"
+          },
+          {
+            "id": 1548,
+            "name": "Seasoned Wolf Kabob"
+          },
+          {
+            "id": 3926,
+            "name": "Kaldorei Spider Kabob"
+          },
+          {
+            "id": 1674,
+            "name": "Beer Basted Boar Ribs"
+          },
+          {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
+            "id": 13375,
+            "name": "Sagefish Delight"
+          },
+          {
+            "id": 3929,
+            "name": "Fillet of Frenzy"
+          },
+          {
+            "id": 3930,
+            "name": "Strider Stew"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4356,
+            "name": "Loch Frenzy Delight"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 4392,
+            "name": "Rockscale Cod"
+          },
+          {
+            "id": 3962,
+            "name": "Clam Chowder"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 4787,
+            "name": "Smoked Bear Meat"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 56881,
+            "name": "Skywall Souffle"
+          },
+          {
+            "id": 56882,
+            "name": "Pincer Bites"
+          }
+        ],
+        "Enchanting": [
+          {
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
+          },
+          {
+            "id": 4404,
+            "name": "Enchant Boots - Minor Agility"
+          },
+          {
+            "id": 7522,
+            "name": "Enchant Bracer - Strength"
+          },
+          {
+            "id": 7523,
+            "name": "Enchant Chest - Greater Intellect"
+          },
+          {
+            "id": 7422,
+            "name": "Enchant Shield - Lesser Spirit"
+          },
+          {
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 7436,
+            "name": "Enchant Cloak - Lesser Shadow Resistance"
+          },
+          {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7497,
+            "name": "Enchant Gloves - Mining"
+          },
+          {
+            "id": 7499,
+            "name": "Enchant Gloves - Fishing"
+          },
+          {
+            "id": 7500,
+            "name": "Enchant Bracer - Lesser Intellect"
+          },
+          {
+            "id": 7501,
+            "name": "Enchant Chest - Minor Stats"
+          },
+          {
+            "id": 7502,
+            "name": "Runed Golden Rod"
+          },
+          {
+            "id": 7503,
+            "name": "Enchant Shield - Lesser Stamina"
+          },
+          {
+            "id": 7504,
+            "name": "Enchant Cloak - Defense"
+          },
+          {
+            "id": 7505,
+            "name": "Enchant Boots - Lesser Agility"
+          },
+          {
+            "id": 7506,
+            "name": "Enchant Chest - Greater Stamina"
+          },
+          {
+            "id": 7507,
+            "name": "Enchant Bracer - Spirit"
+          },
+          {
+            "id": 7508,
+            "name": "Enchant Boots - Lesser Stamina"
+          },
+          {
+            "id": 7510,
+            "name": "Enchant Bracer - Stamina"
+          },
+          {
+            "id": 7513,
+            "name": "Enchant Cloak - Fire Resistance"
+          },
+          {
+            "id": 7521,
+            "name": "Enchant Shield - Spirit"
+          },
+          {
+            "id": 7426,
+            "name": "Enchant Weapon - Lesser Striking"
+          },
+          {
+            "id": 7529,
+            "name": "Enchant Weapon - Striking"
+          },
+          {
+            "id": 7530,
+            "name": "Enchant 2H Weapon - Impact"
+          },
+          {
+            "id": 7532,
+            "name": "Enchant Chest - Lesser Stats"
+          },
+          {
+            "id": 7999,
+            "name": "Lesser Magic Wand"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
+          },
+          {
+            "id": 8001,
+            "name": "Lesser Mystic Wand"
+          },
+          {
+            "id": 8002,
+            "name": "Greater Mystic Wand"
+          },
+          {
+            "id": 13137,
+            "name": "Minor Wizard Oil"
+          },
+          {
+            "id": 13138,
+            "name": "Minor Mana Oil"
+          },
+          {
+            "id": 4352,
+            "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4360,
+            "name": "Enchant Bracer - Minor Spirit"
+          },
+          {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
+          },
+          {
+            "id": 4365,
+            "name": "Enchant Bracer - Minor Strength"
+          },
+          {
+            "id": 4366,
+            "name": "Enchant Weapon - Minor Beastslayer"
+          },
+          {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
+          },
+          {
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
+          },
+          {
+            "id": 4369,
+            "name": "Enchant 2H Weapon - Lesser Intellect"
+          },
+          {
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
+          },
+          {
+            "id": 4400,
+            "name": "Enchant Bracer - Lesser Spirit"
+          },
+          {
+            "id": 4401,
+            "name": "Enchant Cloak - Lesser Fire Resistance"
+          },
+          {
+            "id": 7456,
+            "name": "Enchant Bracer - Lesser Strength"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
+          },
+          {
+            "id": 7316,
+            "name": "Disenchant"
+          },
+          {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
+          },
+          {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
+          },
+          {
+            "id": 7416,
+            "name": "Enchant Shield - Lesser Protection"
+          },
+          {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
+            "id": 4293,
+            "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
+            "id": 4418,
+            "name": "Strong Anti-Venom"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4346,
+            "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
+          }
+        ],
+        "Tailoring": [
+          {
+            "id": 4408,
+            "name": "Stylish Blue Shirt"
+          },
+          {
+            "id": 4409,
+            "name": "Stylish Green Shirt"
+          },
+          {
+            "id": 6577,
+            "name": "Simple Linen Boots"
+          },
+          {
+            "id": 6578,
+            "name": "Simple Kilt"
+          },
+          {
+            "id": 4869,
+            "name": "Green Silk Armor"
+          },
+          {
+            "id": 4867,
+            "name": "Hands of Darkness"
+          },
+          {
+            "id": 55423,
+            "name": "Novice Arcanist's Sash"
+          },
+          {
+            "id": 6576,
+            "name": "Simple Linen Pants"
+          },
+          {
+            "id": 2401,
+            "name": "Stylish Red Shirt"
+          },
+          {
+            "id": 2402,
+            "name": "Phoenix Gloves"
+          },
+          {
+            "id": 2408,
+            "name": "Brown Linen Pants"
+          },
+          {
+            "id": 2409,
+            "name": "Brown Linen Shirt"
+          },
+          {
+            "id": 6579,
+            "name": "Colorful Kilt"
+          },
+          {
+            "id": 4848,
+            "name": "Linen Belt"
+          },
+          {
+            "id": 4849,
+            "name": "Azure Silk Pants"
+          },
+          {
+            "id": 4850,
+            "name": "Azure Silk Hood"
+          },
+          {
+            "id": 2359,
+            "name": "Bolt of Linen Cloth"
+          },
+          {
+            "id": 2360,
+            "name": "Linen Cloak"
+          },
+          {
+            "id": 2361,
+            "name": "Brown Linen Vest"
+          },
+          {
+            "id": 2362,
+            "name": "Red Linen Robe"
+          },
+          {
+            "id": 2363,
+            "name": "Linen Boots"
+          },
+          {
+            "id": 2364,
+            "name": "Red Linen Shirt"
+          },
+          {
+            "id": 2365,
+            "name": "White Linen Shirt"
+          },
+          {
+            "id": 2366,
+            "name": "Blue Linen Shirt"
+          },
+          {
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2368,
+            "name": "Barbaric Linen Vest"
+          },
+          {
+            "id": 2369,
+            "name": "Green Linen Shirt"
+          },
+          {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
+            "id": 2372,
+            "name": "Green Woolen Vest"
+          },
+          {
+            "id": 2373,
+            "name": "Woolen Boots"
+          },
+          {
+            "id": 2374,
+            "name": "Gray Woolen Robe"
+          },
+          {
+            "id": 2375,
+            "name": "Gray Woolen Shirt"
+          },
+          {
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
+          },
+          {
+            "id": 2378,
+            "name": "Heavy Linen Gloves"
+          },
+          {
+            "id": 2379,
+            "name": "Green Linen Bracers"
+          },
+          {
+            "id": 2380,
+            "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2382,
+            "name": "Heavy Woolen Cloak"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2384,
+            "name": "Red Woolen Boots"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2386,
+            "name": "Reinforced Woolen Shoulders"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
+          },
+          {
+            "id": 2388,
+            "name": "Phoenix Pants"
+          },
+          {
+            "id": 2389,
+            "name": "Gloves of Meditation"
+          },
+          {
+            "id": 2391,
+            "name": "Spidersilk Boots"
+          },
+          {
+            "id": 2392,
+            "name": "Spider Silk Slippers"
+          },
+          {
+            "id": 2395,
+            "name": "Azure Silk Vest"
+          },
+          {
+            "id": 3973,
+            "name": "Pearl-clasped Cloak"
+          },
+          {
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
+          },
+          {
+            "id": 4003,
+            "name": "Small Silk Pack"
+          },
+          {
+            "id": 4019,
+            "name": "Red Linen Bag"
+          },
+          {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
+            "id": 4021,
+            "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 4708,
+            "name": "Simple Dress"
+          },
+          {
+            "id": 4709,
+            "name": "White Woolen Dress"
+          },
+          {
+            "id": 4302,
+            "name": "Brown Linen Robe"
+          },
+          {
+            "id": 4303,
+            "name": "White Linen Robe"
+          },
+          {
+            "id": 4304,
+            "name": "Blue Linen Vest"
+          },
+          {
+            "id": 4305,
+            "name": "Red Linen Vest"
+          },
+          {
+            "id": 4306,
+            "name": "Blue Linen Robe"
+          },
+          {
+            "id": 4308,
+            "name": "Blue Overalls"
+          },
+          {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
+          },
+          {
+            "id": 56361,
+            "name": "Faction Banner"
+          },
+          {
+            "id": 55424,
+            "name": "Novice Ardent's Sash"
+          },
+          {
+            "id": 55431,
+            "name": "Filigreed Pristine Gown"
+          },
+          {
+            "id": 55433,
+            "name": "Filigreed Flame Gown"
+          },
+          {
+            "id": 55434,
+            "name": "Filigreed Shadow Gown"
+          },
+          {
+            "id": 55436,
+            "name": "Filigreed Shining Gown"
+          },
+          {
+            "id": 55450,
+            "name": "Filigreed Silky Leggings"
+          },
+          {
+            "id": 55451,
+            "name": "Filigreed Flame Leggings"
+          },
+          {
+            "id": 55453,
+            "name": "Filigreed Pearly Leggings"
+          },
+          {
+            "id": 55470,
+            "name": "Filigreed Flame Circlet"
+          },
+          {
+            "id": 55366,
+            "name": "Linen Reagent Bag"
+          },
+          {
+            "id": 55367,
+            "name": "Woolen Reagent Bag"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 700,
+          "tier": 3
+        },
+        "Azeroth Commerce Authority": {
+          "name": "Neutral",
+          "raw": 2075,
+          "tier": 3
+        },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 800,
+          "tier": 3
+        },
+        "Darnassus": {
+          "name": "Honored",
+          "raw": 15888,
+          "tier": 5
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 800,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 900,
+          "tier": 3
+        },
+        "Gnomeregan Exiles": {
+          "name": "Honored",
+          "raw": 13150,
+          "tier": 5
+        },
+        "High Order": {
+          "name": "Friendly",
+          "raw": 6110,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Honored",
+          "raw": 17240,
+          "tier": 5
+        },
+        "Kirin Tor": {
+          "name": "Friendly",
+          "raw": 4662,
+          "tier": 4
+        },
+        "Nightclaw Druids": {
+          "name": "Friendly",
+          "raw": 5100,
+          "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 800,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 1100,
+          "tier": 3
+        },
+        "Stormwind": {
+          "name": "Honored",
+          "raw": 19616,
+          "tier": 5
+        },
+        "Wildhammer Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        }
+      },
+      "spec": "Arcane",
+      "stats": {
+        "critters": 69,
+        "deaths": 16,
+        "drinks": 584,
+        "flights": 35,
+        "food": 268,
+        "health_potions": 28,
+        "hearths": 45,
+        "honorable_kills": 1,
+        "killing_blows": 3595,
+        "mana_potions": 4,
+        "mobs": 5694,
+        "quests": 673
+      },
+      "xp": 67245
+    },
     "us:devil-latterday": {
       "achievements": {
         "61989": "Novice Hunter",
@@ -5798,57 +6822,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1795977070,
-    "11 14 adjustment dungeon level player xp": 1795977070,
-    "11 15 adjustment dungeon level player xp": 1795977070,
+    "11 13 lost purchase refunds training": 1795977970,
+    "11 14 adjustment dungeon level player xp": 1795977970,
+    "11 15 adjustment dungeon level player xp": 1795977970,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1795977070,
+    "11 17 abuse actions blackmaw for hold": 1795977970,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1795977070,
-    "11 25 adjustments alterac valley": 1795977070,
-    "11 25 adjustments balance druid": 1795977070,
+    "11 2026 25 forever hotfixes wow": 1795977970,
+    "11 25 adjustments alterac valley": 1795977970,
+    "11 25 adjustments balance druid": 1795977970,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795977070,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795977970,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795977070,
-    "8 catching classes episode forever on podcast the up wow": 1795977070,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795977970,
+    "8 catching classes episode forever on podcast the up wow": 1795977970,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795977070,
-    "a explore forever gamepad with wow": 1795977070,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795977970,
+    "a explore forever gamepad with wow": 1795977970,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795977070,
-    "aketh al comic don forever miss of rising t the warcraft world": 1795977070,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795977070,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1795977070,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795977070,
-    "and economy exploit heuristic hold lockbox": 1795977070,
-    "and familiar feels forever new s what what wow": 1795977070,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795977970,
+    "aketh al comic don forever miss of rising t the warcraft world": 1795977970,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795977970,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1795977970,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795977970,
+    "and economy exploit heuristic hold lockbox": 1795977970,
+    "and familiar feels forever new s what what wow": 1795977970,
     "and language settings social": 1795109468,
-    "another exploit": 1795977070,
-    "azeroth forever in of return to warcraft world": 1795977070,
+    "another exploit": 1795977970,
+    "azeroth forever in of return to warcraft world": 1795977970,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1795977070,
+    "bug epic mount riding skill": 1795977970,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1795977070,
-    "cost forever honor of short story the watch wow": 1795977070,
+    "catching classes forever on podcast the up watch wow": 1795977970,
+    "cost forever honor of short story the watch wow": 1795977970,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1795977070,
-    "episode forever lore podcast the the watch wow": 1795977070,
+    "dungeon increased majority the wants xp": 1795977970,
+    "episode forever lore podcast the the watch wow": 1795977970,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1795977070,
+    "forever guide new of player s starter to warcraft welcome world": 1795977970,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1795977070
+    "forever live now of warcraft world": 1795977970
   },
   "news_started": true,
   "owners": {
@@ -5878,6 +6902,11 @@
     },
     "tanner": {
       "mounts": {}
+    },
+    "us:arcs-astralith": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw"
+      }
     },
     "us:heretic-latterday": {
       "mounts": {
@@ -5946,6 +6975,7 @@
   "roster": {
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
+      "arcs-astralith": "Arcs Astralith",
       "devil-latterday": "Devil Latterday",
       "heretic-latterday": "Heretic Latterday",
       "jetcar-stormblessed": "Jetcar Stormblessed",
@@ -5963,7 +6993,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Steel",
         "rank": 0,
         "region": "us",
@@ -5999,7 +7029,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Pwanage",
         "rank": 2,
         "region": "us",
@@ -6044,7 +7074,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Devil",
         "rank": 1,
         "region": "us",
@@ -6071,11 +7101,20 @@
       {
         "class": null,
         "guild": true,
-        "level": 14,
+        "level": 15,
         "name": "Sinner",
         "rank": 5,
         "region": "us",
         "surname": "Latterday"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 37,
+        "name": "Arcs",
+        "rank": 3,
+        "region": "us",
+        "surname": "Astralith"
       }
     ],
     "message_ids": [
@@ -6083,7 +7122,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1795977072,
+  "saved_at": 1795977972,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -6129,6 +7168,60 @@
           "quests": 267
         },
         "xp": 11616
+      },
+      "us:arcs-astralith": {
+        "achievements": 10,
+        "clears": {
+          "Blackfathom Deeps": 2,
+          "Gnomeregan": 2,
+          "Hall of Thanes": 1,
+          "Razorfen Kraul": 1,
+          "Ruins of Lordaeron": 1,
+          "The Deadmines": 1,
+          "The Stockade": 1,
+          "Wailing Caverns": 1
+        },
+        "epics": [],
+        "level": 36,
+        "professions": {
+          "Cooking": 225,
+          "Enchanting": 201,
+          "First Aid": 150,
+          "Fishing": 145,
+          "Tailoring": 134
+        },
+        "rep": {
+          "Argent Dawn": 700,
+          "Azeroth Commerce Authority": 2075,
+          "Booty Bay": 800,
+          "Darnassus": 15888,
+          "Everlook": 800,
+          "Gadgetzan": 900,
+          "Gnomeregan Exiles": 13150,
+          "High Order": 6110,
+          "Ironforge": 17240,
+          "Kirin Tor": 4662,
+          "Nightclaw Druids": 5100,
+          "Powderfuse": 800,
+          "Ratchet": 1100,
+          "Stormwind": 19616,
+          "Wildhammer Clan": 0
+        },
+        "stats": {
+          "critters": 69,
+          "deaths": 16,
+          "drinks": 584,
+          "flights": 35,
+          "food": 268,
+          "health_potions": 28,
+          "hearths": 45,
+          "honorable_kills": 1,
+          "killing_blows": 3595,
+          "mana_potions": 4,
+          "mobs": 5694,
+          "quests": 673
+        },
+        "xp": 67245
       },
       "us:devil-latterday": {
         "achievements": 2,
