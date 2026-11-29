@@ -221,6 +221,9 @@ const tier = (sk) => (sk >= 225 ? "Artisan" : sk >= 150 ? "Expert" : sk >= 75 ? 
 const bar = (sk, w = 6) => { const f = Math.max(0, Math.min(w, Math.round((sk / 300) * w))); return "▰".repeat(f) + "▱".repeat(w - f); };
 const SECONDARY = new Set(["cooking", "first aid", "fishing", "riding"]);
 const CLASS_COLOR = { Warrior: 0xc69b6d, Paladin: 0xf48cba, Hunter: 0xaad372, Rogue: 0xfff468, Priest: 0xffffff, Shaman: 0x0070dd, Mage: 0x3fc7eb, Warlock: 0x8788ee, Druid: 0xff7c0a };
+// A character's Armory page, from a tracker key like "us:steel-appeal".
+const armory = (key) => { const [region, slug] = String(key || "").includes(":") ? key.split(":") : ["us", key]; return `https://worldofwarcraft.blizzard.com/en-us/forever/${region || "us"}/armory/character/${slug}`; };
+const charLink = (key, name) => `[${name || charName(key)}](<${armory(key)}>)`;
 function findChar(st, q) {
   q = (q || "").trim().toLowerCase();
   if (!q) return null;
@@ -332,7 +335,7 @@ async function onProfessions(i, env) {
       lines.push(names.slice(0, 20).join(", ") + (names.length > 20 ? `, +${names.length - 20} more` : ""));
     }
   }
-  const content = `**${charName(key)}** · level ${c.level || "?"} ${c.class || ""}\n\n` + (lines.join("\n") || S.noRecipes);
+  const content = `**${charLink(key)}** · level ${c.level || "?"} ${c.class || ""}\n\n` + (lines.join("\n") || S.noRecipes);
   return json({ type: R.MESSAGE, data: { content: content.slice(0, 1900), flags: FLAGS.EPHEMERAL, allowed_mentions: { parse: [] } } });
 }
 
@@ -344,14 +347,14 @@ async function onWhoCrafts(i, env) {
   for (const [key, c] of Object.entries(st.characters || {})) {
     for (const [prof, known] of Object.entries(c.recipes || {})) {
       const match = (known || []).filter((r) => r.name.toLowerCase().includes(ql));
-      if (match.length) hits.push({ name: charName(key), prof, skill: (c.professions || {})[prof] || 0, recipes: match.map((r) => r.name).sort(), last: c.last_login || 0 });
+      if (match.length) hits.push({ key, name: charName(key), prof, skill: (c.professions || {})[prof] || 0, recipes: match.map((r) => r.name).sort(), last: c.last_login || 0 });
     }
   }
   if (!hits.length) return json({ type: R.MESSAGE, data: { content: S.nobodyCrafts(q), flags: FLAGS.EPHEMERAL } });
   hits.sort((a, b) => b.last - a.last || b.skill - a.skill);
   const two = 2 * 24 * 3600 * 1000, week = 7 * two / 2;
   const dot = (ms) => (Date.now() - ms < two ? "🟢" : Date.now() - ms < week ? "🟡" : "⚫");
-  const lines = hits.slice(0, 12).map((h) => `${dot(h.last)} **${h.name}** · ${h.prof} ${h.skill} · ${h.recipes.slice(0, 4).join(", ")}${h.recipes.length > 4 ? ` +${h.recipes.length - 4}` : ""}`);
+  const lines = hits.slice(0, 12).map((h) => `${dot(h.last)} **${charLink(h.key, h.name)}** · ${h.prof} ${h.skill} · ${h.recipes.slice(0, 4).join(", ")}${h.recipes.length > 4 ? ` +${h.recipes.length - 4}` : ""}`);
   return json({ type: R.MESSAGE, data: { content: (`**${S.whoCraftsTitle(q)}**\n` + lines.join("\n")).slice(0, 1900), flags: FLAGS.EPHEMERAL, allowed_mentions: { parse: [] } } });
 }
 
@@ -392,7 +395,7 @@ export function requestCard(q, state = "open") {
   const mats = q.mats ? JSON.parse(q.mats) : [];
   const crafters = q.crafters ? JSON.parse(q.crafters) : [];
   const lines = [S.needTitle(q.user_name, q.recipe_name, q.profession), S.needMats(mats)];
-  if (crafters.length) lines.push(S.needCrafters(crafters.map((c) => `${activityDot(c.last)} **${c.name}** (${c.skill})${c.user ? ` <@${c.user}>` : ""}`).join(" · ")));
+  if (crafters.length) lines.push(S.needCrafters(crafters.map((c) => `${activityDot(c.last)} **${charLink(c.key, c.name)}** (${c.skill})${c.user ? ` <@${c.user}>` : ""}`).join(" · ")));
   if (state === "open") lines.push(S.needOpen);
   if (state === "claimed") lines.push(S.needClaimed(q.maker_name));
   if (state === "done") lines.push(S.needDone(q.maker_name));

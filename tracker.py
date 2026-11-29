@@ -685,6 +685,18 @@ def display_name(c):
     return " ".join(p for p in (c["name"], c.get("surname")) if p)
 
 
+def linked_name(c, bold=True):
+    """The character's name as a link to their Armory page (Discord markdown)."""
+    t = f"[{display_name(c)}]({armory_url(c)})"
+    return f"**{t}**" if bold else t
+
+
+def linked_slug(slug, name, bold=True):
+    """Armory link from a roster slug, for guild members not in characters.json."""
+    t = f"[{name}](https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/{slug})"
+    return f"**{t}**" if bold else t
+
+
 def find_changes(key, old, new, settings, group, hype=None):
     """
     Lines describing what changed between two snapshots. `hype`, if given,
@@ -1040,6 +1052,7 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
     Looks like an app notification: portrait, one headline, two facts.
     """
     name = display_name(c)
+    link = linked_name(c)
     cls = snap.get("class") or ""
     color = CLASS_COLORS.get(cls, DEFAULT_COLOR)
     fields = []
@@ -1058,7 +1071,7 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
             badge = ART_GUILD_FIRST
         elif level >= settings["max_level"]:
             color = HYPE_COLOR
-        headline = f"**{name}** reached level **{level}**."
+        headline = f"{link} reached level **{level}**."
         fields.append({"name": "Guild", "value": f"{ordinal(place)} to get there", "inline": True})
         # time since the previous milestone we saw; no line when there is none on record
         level_at = state_char.get("level_at") or {}
@@ -1077,13 +1090,13 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
     elif event == "epic_mount":
         title = "Epic Mount"
         color = HYPE_COLOR
-        headline = f"**{name}** has an epic mount." + (f" {detail['mount']}." if detail.get("mount") else "")
+        headline = f"{link} has an epic mount." + (f" {detail['mount']}." if detail.get("mount") else "")
         if detail.get("riding"):
             fields.append({"name": "Riding", "value": str(detail["riding"]), "inline": True})
         fields.append({"name": "Level", "value": str(snap.get("level") or "?"), "inline": True})
     elif event == "first_mount":
         title = "First Mount"
-        headline = f"**{name}** learned to ride."
+        headline = f"{link} learned to ride."
         order = group.setdefault("milestone_order", {}).setdefault("mount", [])
         key = f"{cls}:{name}"
         if key not in order:
@@ -1096,14 +1109,14 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
         badge = ART_PROF_BADGE
         if event == "prof_first":
             title = f"First to {cap}: {prof}"
-            headline = f"**{name}** is the first in the guild to reach **{cap} {prof}**."
+            headline = f"{link} is the first in the guild to reach **{cap} {prof}**."
         else:
             order = group.setdefault("milestone_order", {}).setdefault(f"prof{cap}:{prof}", [])
             if detail["key"] not in order:
                 order.append(detail["key"])
             place = order.index(detail["key"]) + 1
             title = f"First to {cap}: {prof}" if detail.get("first") else f"{prof} {cap}"
-            headline = f"**{name}** maxed **{prof}** at **{cap}**."
+            headline = f"{link} maxed **{prof}** at **{cap}**."
             if place > 1:
                 fields.append({"name": "Guild", "value": f"{ordinal(place)} to max it", "inline": True})
         fields.append({"name": "Skill", "value": str(detail.get("skill") or cap), "inline": True})
@@ -1114,11 +1127,11 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
         color = HYPE_COLOR
         badge = ART_GUILD_FIRST
         verb = {"dungeon": "cleared", "boss": "killed", "raid": "cleared"}.get(kind, "did")
-        names = detail.get("names") or [name]
-        who = ("**" + "**, **".join(names[:-1]) + "** and **" + names[-1] + "**") if len(names) > 1 else f"**{names[0]}**"
+        names = detail.get("links") or [link]
+        who = (", ".join(names[:-1]) + " and " + names[-1]) if len(names) > 1 else names[0]
         headline = f"{who} {'are' if len(names) > 1 else 'is'} the first in the guild recorded to have {verb} **{detail['what']}**."
     else:
-        title, headline = "Milestone", f"**{name}**: {detail}"
+        title, headline = "Milestone", f"{link}: {detail}"
     embed = {
         "title": title,
         "description": headline,
@@ -1132,7 +1145,7 @@ def milestone_embed(c, snap, event, detail, group, state_char, settings, now_ts)
         embed["thumbnail"] = {"url": badge}
         # a shared first names everyone in the headline, so no single portrait on it
         if not (event == "guild_first" and len(detail.get("names") or []) > 1):
-            embed["author"] = {"name": name}
+            embed["author"] = {"name": name, "url": armory_url(c)}
             if snap.get("avatar"):
                 embed["author"]["icon_url"] = snap["avatar"]
     elif snap.get("avatar"):
@@ -1224,13 +1237,13 @@ def build_professions_board(entries, settings):
             if not skill or skill < 1 or prof.lower() == "riding":
                 continue
             group = "Secondary" if prof.lower() in SECONDARY_PROFS else "Gathering" if prof.lower() in GATHERING else "Crafting"
-            groups[group].setdefault(prof, []).append((skill, display_name(c)))
+            groups[group].setdefault(prof, []).append((skill, linked_name(c, bold=False)))
 
     fields = []
     for group, bucket in groups.items():
         lines = []
         for prof in sorted(bucket):
-            rows = sorted(bucket[prof], key=lambda r: (-r[0], r[1]))
+            rows = sorted(bucket[prof], key=lambda r: (-r[0], r[1].lower()))
             cap = 6 if group == "Secondary" else 12
             who = ", ".join(f"{name} **{skill}**" for skill, name in rows[:cap])
             if len(rows) > cap:
@@ -1432,7 +1445,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
     if len(leveling) > 15:
         lines.append(f"…and {len(leveling) - 15} more")
     if capped:
-        shown = " · ".join(f"{a[1]}{a[0]}" for a in capped[:15]) + (f" · +{len(capped) - 15} more" if len(capped) > 15 else "")
+        shown = " · ".join(f"{a[1]}[{a[0]}]({a[5]})" for a in capped[:15]) + (f" · +{len(capped) - 15} more" if len(capped) > 15 else "")
         lines.append(f"⭐ **At {max_level}:** {shown}")
     week_start = week_end - timedelta(days=6)
     embeds = [{
@@ -1449,7 +1462,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
             by_dungeon.setdefault(d, []).append((a, n))
     if by_dungeon:
         order = sorted(by_dungeon, key=lambda d: (-sum(n for _, n in by_dungeon[d]), d))
-        rows = [f"**{d}** · " + ", ".join(a[0] + (f" ×{n}" if n > 1 else "")
+        rows = [f"**{d}** · " + ", ".join(f"[{a[0]}]({a[5]})" + (f" ×{n}" if n > 1 else "")
                                           for a, n in sorted(by_dungeon[d], key=lambda x: -x[1]))
                 for d in order[:6]]
         if len(order) > 6:
@@ -1458,12 +1471,12 @@ def build_recap(characters, state, settings, week_end, launch_week):
     epics = [(a, a[2]["gear"][e]["name"]) for a in active for e in a[4]["_new_epics"] if e in (a[2].get("gear") or {})]
     if epics:
         fields.append({"name": "🟣 Epics this week",
-                       "value": "\n".join(f"**{name}** · {a[0]}" for a, name in epics[:8])[:1024], "inline": False})
+                       "value": "\n".join(f"**{name}** · [{a[0]}]({a[5]})" for a, name in epics[:8])[:1024], "inline": False})
     prof_rows = []
     for a in sorted(active, key=lambda a: -a[4]["crafter"]):
         gains = sorted(a[4]["_prof_gains"].items(), key=lambda kv: -kv[1])[:3]
         if gains:
-            prof_rows.append(f"**{a[0]}**: " + " · ".join(
+            prof_rows.append(f"**[{a[0]}]({a[5]})**: " + " · ".join(
                 f"{p} {a[3]['professions'][p]} **+{g}**" for p, g in gains))
     if prof_rows:
         fields.append({"name": "🛠️ Professions this week", "value": "\n".join(prof_rows[:10])[:1024], "inline": False})
@@ -1533,7 +1546,7 @@ def build_inactive_report(characters, state, settings):
             continue
         if ll / 1000 < cutoff:
             ago = int((time.time() - ll / 1000) // 86400)
-            rows.append((ago, f"**{display_name(c)}** · Lv {snap.get('level') or '?'} {snap.get('class') or ''} · {ago}d"))
+            rows.append((ago, f"{linked_name(c)} · Lv {snap.get('level') or '?'} {snap.get('class') or ''} · {ago}d"))
     if not rows:
         return None
     rows.sort(key=lambda r: -r[0])
@@ -1567,7 +1580,7 @@ def post_to_discord(webhook, embeds, content=None, ping_role=None):
             n = seen_urls.get(u, 0)
             seen_urls[u] = n + 1
             if n:
-                e = {**e, "url": f"{u}{'&' if '?' in u else '?'}card={n + 1}"}
+                e = {**e, "url": f"{u}#{n + 1}"}
         fixed.append(e)
     embeds = fixed
     for i in range(0, len(embeds), 10):  # Discord allows 10 embeds per message
@@ -1813,10 +1826,10 @@ def main():
             lines = []
             for slug, name in sorted(now_members.items(), key=lambda kv: kv[1]):
                 if slug not in seen_before:
-                    lines.append(f"🛡️ **{name}** joined the guild")
+                    lines.append(f"🛡️ {linked_slug(slug, name)} joined the guild")
             for slug, name in sorted(seen_before.items(), key=lambda kv: kv[1]):
                 if slug not in now_members:
-                    lines.append(f"👋 **{name}** left the guild")
+                    lines.append(f"👋 {linked_slug(slug, name)} left the guild")
             if lines:
                 joined = [l for l in lines if l.startswith("🛡️")]
                 card = {"title": "Guild roster", "description": "\n".join(l.replace("🛡️ ", "").replace("👋 ", "") for l in lines[:40]),
@@ -2016,7 +2029,8 @@ def main():
         members = [(by_key[k], state["characters"][k]) for k in item["keys"] if k in by_key and k in state["characters"]]
         if can_post and members:
             c0, snap0 = members[0]
-            detail = {"kind": item["kind"], "what": item["what"], "names": [display_name(cc) for cc, _ in members]}
+            detail = {"kind": item["kind"], "what": item["what"], "names": [display_name(cc) for cc, _ in members],
+                      "links": [linked_name(cc) for cc, _ in members]}
             hype_embeds.append(milestone_embed(c0, snap0, "guild_first", detail, state["group"], snap0, settings, now_i))
         elif not can_post:
             print(f"[info] guild first {pk} recorded quietly; {tracked} tracked, need {settings.get('guild_first_min_tracked')}")
