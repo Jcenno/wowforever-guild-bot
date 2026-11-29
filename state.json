@@ -3050,11 +3050,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 19507,
+        "id": 7746,
         "ilvl": null,
-        "name": "Inquisitor's Shawl",
+        "name": "Explorers' League Commendation",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -3165,12 +3165,20 @@
           "name": "Defias Jailbreakers",
           "quality": "RARE"
         },
+        "274295": {
+          "name": "Band of Crimson Light",
+          "quality": "RARE"
+        },
         "3562": {
           "name": "Belt of Vindication",
           "quality": "RARE"
         },
         "6473": {
           "name": "Armor of the Fang",
+          "quality": "RARE"
+        },
+        "7746": {
+          "name": "Explorers' League Commendation",
           "quality": "RARE"
         },
         "9450": {
@@ -3188,7 +3196,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795976639000,
+      "last_login": 1795986864000,
       "level": 37,
       "level_at": {
         "17": 1794274699,
@@ -3632,7 +3640,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16600,
+          "raw": 16687,
           "tier": 5
         },
         "Everlook": {
@@ -3652,17 +3660,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8313,
+          "raw": 8401,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7962,
+          "raw": 8162,
           "tier": 4
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 2358,
+          "raw": 2458,
           "tier": 3
         },
         "Magram Clan Centaur": {
@@ -3682,7 +3690,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 11332,
+          "raw": 11570,
           "tier": 5
         }
       },
@@ -3692,7 +3700,7 @@
         "critters": 75,
         "deaths": 54,
         "drinks": 143,
-        "flights": 81,
+        "flights": 82,
         "food": 79,
         "health_potions": 74,
         "hearths": 33,
@@ -3700,9 +3708,9 @@
         "killing_blows": 1428,
         "mana_potions": 65,
         "mobs": 4849,
-        "quests": 342
+        "quests": 346
       },
-      "xp": 8540
+      "xp": 42838
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -6869,57 +6877,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1795986070,
-    "11 14 adjustment dungeon level player xp": 1795986070,
-    "11 15 adjustment dungeon level player xp": 1795986070,
+    "11 13 lost purchase refunds training": 1795986968,
+    "11 14 adjustment dungeon level player xp": 1795986968,
+    "11 15 adjustment dungeon level player xp": 1795986968,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1795986070,
+    "11 17 abuse actions blackmaw for hold": 1795986968,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1795986070,
-    "11 25 adjustments alterac valley": 1795986070,
-    "11 25 adjustments balance druid": 1795986070,
+    "11 2026 25 forever hotfixes wow": 1795986968,
+    "11 25 adjustments alterac valley": 1795986968,
+    "11 25 adjustments balance druid": 1795986968,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795986070,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795986968,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795986070,
-    "8 catching classes episode forever on podcast the up wow": 1795986070,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795986968,
+    "8 catching classes episode forever on podcast the up wow": 1795986968,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795986070,
-    "a explore forever gamepad with wow": 1795986070,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795986968,
+    "a explore forever gamepad with wow": 1795986968,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795986070,
-    "aketh al comic don forever miss of rising t the warcraft world": 1795986070,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795986070,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1795986070,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795986070,
-    "and economy exploit heuristic hold lockbox": 1795986070,
-    "and familiar feels forever new s what what wow": 1795986070,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795986968,
+    "aketh al comic don forever miss of rising t the warcraft world": 1795986968,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795986968,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1795986968,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795986968,
+    "and economy exploit heuristic hold lockbox": 1795986968,
+    "and familiar feels forever new s what what wow": 1795986968,
     "and language settings social": 1795109468,
-    "another exploit": 1795986070,
-    "azeroth forever in of return to warcraft world": 1795986070,
+    "another exploit": 1795986968,
+    "azeroth forever in of return to warcraft world": 1795986968,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1795986070,
+    "bug epic mount riding skill": 1795986968,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1795986070,
-    "cost forever honor of short story the watch wow": 1795986070,
+    "catching classes forever on podcast the up watch wow": 1795986968,
+    "cost forever honor of short story the watch wow": 1795986968,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1795986070,
-    "episode forever lore podcast the the watch wow": 1795986070,
+    "dungeon increased majority the wants xp": 1795986968,
+    "episode forever lore podcast the the watch wow": 1795986968,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1795986070,
+    "forever guide new of player s starter to warcraft welcome world": 1795986968,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1795986070
+    "forever live now of warcraft world": 1795986968
   },
   "news_started": true,
   "owners": {
@@ -7169,7 +7177,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1795986072,
+  "saved_at": 1795986969,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
