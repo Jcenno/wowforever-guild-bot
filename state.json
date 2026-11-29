@@ -3490,6 +3490,129 @@
       },
       "xp": 18053
     },
+    "us:sinner-latterday": {
+      "achievements": {
+        "61989": "Novice Hunter",
+        "62031": "Novice Spelunker",
+        "627": "Explore Dun Morogh",
+        "776": "Explore Elwynn Forest",
+        "780": "Explore Redridge Mountains",
+        "841": "Explore Wetlands",
+        "842": "Explore Teldrassil"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/123/98360955-avatar.jpg",
+      "best_item": {
+        "id": 6147,
+        "ilvl": null,
+        "name": "Ratty Old Belt",
+        "quality": "UNCOMMON",
+        "slot": "Waist"
+      },
+      "boss_kills": {},
+      "class": "Warrior",
+      "dungeons": {},
+      "first_seen": 1795918570,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": "Elwynn Forest",
+      "last_login": 1795914190000,
+      "level": 13,
+      "level_at": {
+        "13": 1795918570
+      },
+      "professions": {
+        "Cooking": 13,
+        "Fishing": 1,
+        "Herbalism": 85,
+        "Skinning": 88
+      },
+      "race": "Human",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Herbalism": [
+          {
+            "id": 1419,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54115,
+            "name": "Herbalism"
+          },
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          }
+        ],
+        "Skinning": [
+          {
+            "id": 4767,
+            "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
+          }
+        ]
+      },
+      "reputations": {
+        "Darnassus": {
+          "name": "Friendly",
+          "raw": 3131,
+          "tier": 4
+        },
+        "Gnomeregan Exiles": {
+          "name": "Friendly",
+          "raw": 3131,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Friendly",
+          "raw": 3131,
+          "tier": 4
+        },
+        "Stormwind": {
+          "name": "Friendly",
+          "raw": 8550,
+          "tier": 4
+        }
+      },
+      "spec": "Fury",
+      "stats": {
+        "critters": 74,
+        "flights": 1,
+        "food": 12,
+        "health_potions": 4,
+        "hearths": 1,
+        "killing_blows": 533,
+        "mobs": 494,
+        "quests": 87
+      },
+      "xp": 8675
+    },
     "us:sparkee-runebrew": {
       "achievements": {
         "802": "Explore Westfall"
@@ -5562,57 +5685,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1795917668,
-    "11 14 adjustment dungeon level player xp": 1795917668,
-    "11 15 adjustment dungeon level player xp": 1795917668,
+    "11 13 lost purchase refunds training": 1795918570,
+    "11 14 adjustment dungeon level player xp": 1795918570,
+    "11 15 adjustment dungeon level player xp": 1795918570,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1795917668,
+    "11 17 abuse actions blackmaw for hold": 1795918570,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1795917668,
-    "11 25 adjustments alterac valley": 1795917668,
-    "11 25 adjustments balance druid": 1795917668,
+    "11 2026 25 forever hotfixes wow": 1795918570,
+    "11 25 adjustments alterac valley": 1795918570,
+    "11 25 adjustments balance druid": 1795918570,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795917668,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1795918570,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795917668,
-    "8 catching classes episode forever on podcast the up wow": 1795917668,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1795918570,
+    "8 catching classes episode forever on podcast the up wow": 1795918570,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795917668,
-    "a explore forever gamepad with wow": 1795917668,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1795918570,
+    "a explore forever gamepad with wow": 1795918570,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795917668,
-    "aketh al comic don forever miss of rising t the warcraft world": 1795917668,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795917668,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1795917668,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795917668,
-    "and economy exploit heuristic hold lockbox": 1795917668,
-    "and familiar feels forever new s what what wow": 1795917668,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1795918570,
+    "aketh al comic don forever miss of rising t the warcraft world": 1795918570,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1795918570,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1795918570,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1795918570,
+    "and economy exploit heuristic hold lockbox": 1795918570,
+    "and familiar feels forever new s what what wow": 1795918570,
     "and language settings social": 1795109468,
-    "another exploit": 1795917668,
-    "azeroth forever in of return to warcraft world": 1795917668,
+    "another exploit": 1795918570,
+    "azeroth forever in of return to warcraft world": 1795918570,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1795917668,
+    "bug epic mount riding skill": 1795918570,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1795917668,
-    "cost forever honor of short story the watch wow": 1795917668,
+    "catching classes forever on podcast the up watch wow": 1795918570,
+    "cost forever honor of short story the watch wow": 1795918570,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1795917668,
-    "episode forever lore podcast the the watch wow": 1795917668,
+    "dungeon increased majority the wants xp": 1795918570,
+    "episode forever lore podcast the the watch wow": 1795918570,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1795917668,
+    "forever guide new of player s starter to warcraft welcome world": 1795918570,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1795917668
+    "forever live now of warcraft world": 1795918570
   },
   "news_started": true,
   "owners": {
@@ -5679,6 +5802,12 @@
         "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
+    "us:sinner-latterday": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
     "us:sparkee-runebrew": {
       "mounts": {}
     },
@@ -5712,6 +5841,7 @@
       "pwanage-ownage": "Pwanage Ownage",
       "runarii-lithandros": "Runarii Lithandros",
       "ryo-lithandros": "Ryo Lithandros",
+      "sinner-latterday": "Sinner Latterday",
       "sparkee-runebrew": "Sparkee Runebrew",
       "steel-appeal": "Steel Appeal",
       "whizz-aard": "Whizz Aard"
@@ -5783,7 +5913,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Pharaoh",
         "rank": 3,
         "region": "us",
@@ -5824,6 +5954,15 @@
         "rank": 3,
         "region": "us",
         "surname": "Latterday"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 13,
+        "name": "Sinner",
+        "rank": 5,
+        "region": "us",
+        "surname": "Latterday"
       }
     ],
     "message_ids": [
@@ -5831,7 +5970,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1795917669,
+  "saved_at": 1795918571,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -6124,6 +6263,35 @@
           "quests": 131
         },
         "xp": 1515
+      },
+      "us:sinner-latterday": {
+        "achievements": 7,
+        "clears": {},
+        "epics": [],
+        "level": 13,
+        "professions": {
+          "Cooking": 13,
+          "Fishing": 1,
+          "Herbalism": 85,
+          "Skinning": 88
+        },
+        "rep": {
+          "Darnassus": 3131,
+          "Gnomeregan Exiles": 3131,
+          "Ironforge": 3131,
+          "Stormwind": 8550
+        },
+        "stats": {
+          "critters": 74,
+          "flights": 1,
+          "food": 12,
+          "health_potions": 4,
+          "hearths": 1,
+          "killing_blows": 533,
+          "mobs": 494,
+          "quests": 87
+        },
+        "xp": 8675
       },
       "us:sparkee-runebrew": {
         "achievements": 1,
