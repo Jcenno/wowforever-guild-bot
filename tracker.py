@@ -2168,10 +2168,8 @@ def main():
     if embeds:
         queue.append({"kind": "updates", "embeds": embeds})
     if recap:
-        # Discord caps a message at 6,000 characters across its embeds; split if needed.
-        size = len(json.dumps(recap, ensure_ascii=False))
-        for part in ([recap] if size < 5500 else [[e] for e in recap]):
-            queue.append({"kind": "recap", "embeds": part})
+        # One queue item; post_to_discord splits it at Discord's 6,000-character limit and keeps the order.
+        queue.append({"kind": "recap", "embeds": recap})
     if inactive:
         queue.append({"kind": "inactive", "embeds": [inactive]})
     news_hook = os.environ.get("DISCORD_NEWS_WEBHOOK_URL", "").strip()
