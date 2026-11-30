@@ -1939,13 +1939,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/189/86038973-avatar.jpg",
       "best_item": {
-        "id": 6461,
+        "id": 6473,
         "ilvl": null,
-        "name": "Slime-encrusted Pads",
+        "name": "Armor of the Fang",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Chest"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
@@ -2014,8 +2019,8 @@
       },
       "ilvl": 3,
       "last_explored": "Dun Morogh",
-      "last_login": 1795978428000,
-      "level": 22,
+      "last_login": 1796006127000,
+      "level": 23,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -2026,14 +2031,15 @@
         "17": 1795751169,
         "19": 1795834870,
         "21": 1795909957,
-        "22": 1795934769
+        "22": 1795934769,
+        "23": 1796006770
       },
       "professions": {
         "Cooking": 23,
         "First Aid": 38,
         "Fishing": 20,
-        "Mining": 109,
-        "Skinning": 95
+        "Mining": 112,
+        "Skinning": 121
       },
       "race": "Dwarf",
       "raids": {},
@@ -2090,6 +2096,10 @@
             "name": "Mining"
           },
           {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
             "id": 1600,
             "name": "Smelt Bronze"
           },
@@ -2126,7 +2136,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4217,
+          "raw": 4245,
           "tier": 4
         },
         "Everlook": {
@@ -2141,12 +2151,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8315,
+          "raw": 8342,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10852,
+          "raw": 10955,
           "tier": 5
         },
         "Powderfuse": {
@@ -2161,25 +2171,25 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4986,
+          "raw": 5021,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 135,
-        "deaths": 18,
-        "drinks": 108,
-        "flights": 13,
+        "critters": 164,
+        "deaths": 20,
+        "drinks": 131,
+        "flights": 16,
         "food": 34,
         "health_potions": 2,
-        "hearths": 3,
-        "killing_blows": 1125,
+        "hearths": 5,
+        "killing_blows": 1192,
         "mana_potions": 1,
-        "mobs": 2080,
-        "quests": 139
+        "mobs": 2239,
+        "quests": 149
       },
-      "xp": 21800
+      "xp": 25294
     },
     "us:jetcar-stormblessed": {
       "achievements": {},
@@ -4237,7 +4247,7 @@
       },
       "ilvl": 11,
       "last_explored": "Wetlands",
-      "last_login": 1795987059000,
+      "last_login": 1796006216000,
       "level": 23,
       "level_at": {
         "19": 1795096871,
@@ -4250,7 +4260,7 @@
         "Cooking": 150,
         "Fishing": 5,
         "Leatherworking": 175,
-        "Skinning": 169
+        "Skinning": 172
       },
       "race": "Night Elf",
       "raids": {},
@@ -4407,6 +4417,10 @@
           {
             "id": 2170,
             "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 2171,
+            "name": "Hillman's Leather Vest"
           },
           {
             "id": 4987,
@@ -4710,18 +4724,18 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 52,
-        "deaths": 28,
+        "deaths": 31,
         "drinks": 25,
-        "flights": 19,
+        "flights": 21,
         "food": 35,
         "health_potions": 6,
         "hearths": 17,
-        "killing_blows": 1057,
+        "killing_blows": 1058,
         "mana_potions": 1,
         "mobs": 1589,
-        "quests": 151
+        "quests": 154
       },
-      "xp": 10229
+      "xp": 19458
     },
     "us:sinner-latterday": {
       "achievements": {
@@ -6961,57 +6975,57 @@
     "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1796005866,
-    "11 14 adjustment dungeon level player xp": 1796005866,
-    "11 15 adjustment dungeon level player xp": 1796005866,
+    "11 13 lost purchase refunds training": 1796006770,
+    "11 14 adjustment dungeon level player xp": 1796006770,
+    "11 15 adjustment dungeon level player xp": 1796006770,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796005866,
+    "11 17 abuse actions blackmaw for hold": 1796006770,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1796005866,
-    "11 25 adjustments alterac valley": 1796005866,
-    "11 25 adjustments balance druid": 1796005866,
+    "11 2026 25 forever hotfixes wow": 1796006770,
+    "11 25 adjustments alterac valley": 1796006770,
+    "11 25 adjustments balance druid": 1796006770,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796005866,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796006770,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796005866,
-    "8 catching classes episode forever on podcast the up wow": 1796005866,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796006770,
+    "8 catching classes episode forever on podcast the up wow": 1796006770,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796005866,
-    "a explore forever gamepad with wow": 1796005866,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796006770,
+    "a explore forever gamepad with wow": 1796006770,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796005866,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796005866,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796005866,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796005866,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796005866,
-    "and economy exploit heuristic hold lockbox": 1796005866,
-    "and familiar feels forever new s what what wow": 1796005866,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796006770,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796006770,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796006770,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796006770,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796006770,
+    "and economy exploit heuristic hold lockbox": 1796006770,
+    "and familiar feels forever new s what what wow": 1796006770,
     "and language settings social": 1795109468,
-    "another exploit": 1796005866,
-    "azeroth forever in of return to warcraft world": 1796005866,
+    "another exploit": 1796006770,
+    "azeroth forever in of return to warcraft world": 1796006770,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796005866,
+    "bug epic mount riding skill": 1796006770,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796005866,
-    "cost forever honor of short story the watch wow": 1796005866,
+    "catching classes forever on podcast the up watch wow": 1796006770,
+    "cost forever honor of short story the watch wow": 1796006770,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796005866,
-    "episode forever lore podcast the the watch wow": 1796005866,
+    "dungeon increased majority the wants xp": 1796006770,
+    "episode forever lore podcast the the watch wow": 1796006770,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796005866,
+    "forever guide new of player s starter to warcraft welcome world": 1796006770,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1796005866
+    "forever live now of warcraft world": 1796006770
   },
   "news_started": true,
   "owners": {
@@ -7216,23 +7230,23 @@
         "guild": true,
         "level": 34,
         "name": "Devil",
-        "rank": 1,
+        "rank": 2,
         "region": "us",
         "surname": "Latterday"
       },
       {
         "class": null,
         "guild": true,
-        "level": 22,
+        "level": 23,
         "name": "Jetcar",
-        "rank": 2,
+        "rank": 1,
         "region": "us",
         "surname": "Stormblessed"
       },
       {
         "class": null,
         "guild": true,
-        "level": 22,
+        "level": 23,
         "name": "Heretic",
         "rank": 3,
         "region": "us",
@@ -7253,7 +7267,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796005867,
+  "saved_at": 1796006771,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -7818,6 +7832,14 @@
         "xp": 15660
       }
     },
+    "clear_log": [
+      [
+        1796006770,
+        "Shadowfang Keep",
+        "us:heretic-latterday",
+        1
+      ]
+    ],
     "last_awards": [
       "hearths",
       "honorable_kills",
