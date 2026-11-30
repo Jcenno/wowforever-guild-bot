@@ -1438,6 +1438,20 @@ def field_lines(rows, limit=1024):
     return "\n".join(out)
 
 
+def group_runs(log, window=3600):
+    """Count group runs from the clear log: the same dungeon finished by different characters within an hour
+    is one run (the Armory updates each character on its own schedule, so they show up a little apart)."""
+    runs = []
+    for ts, d, key, n in sorted(log or []):
+        for _ in range(int(n or 1)):
+            r = next((r for r in runs if r["d"] == d and ts - r["t"] <= window and key not in r["who"]), None)
+            if r:
+                r["who"].add(key)
+            else:
+                runs.append({"d": d, "t": ts, "who": {key}})
+    return runs
+
+
 def build_recap(characters, state, settings, week_end, launch_week):
     """The weekly recap as a list of Discord embeds, or None if nobody played."""
     weekly = state.setdefault("weekly", {})
@@ -1474,7 +1488,13 @@ def build_recap(characters, state, settings, week_end, launch_week):
         for acc, ids in mounts_by_account(characters, state).items():
             if acc in base_m:
                 mounts_gained += len({i for i in ids if i not in bonus} - set(base_m[acc]))
-    headline = (f"The guild gained **{plural(total('levels'), 'level')}**, cleared **{plural(total('clears'), 'dungeon')}**, "
+    log = weekly.get("clear_log")
+    if log:
+        runs = len(group_runs(log))
+        cleared = f"ran **{plural(runs, 'dungeon')}** ({total('clears'):,} clears counting everyone in the group)"
+    else:
+        cleared = f"cleared **{plural(total('clears'), 'dungeon')}**"
+    headline = (f"The guild gained **{plural(total('levels'), 'level')}**, {cleared}, "
                 f"earned **{plural(mounts_gained, 'mount')}**, killed **{plural(total('mobs'), 'mob')}**, "
                 f"finished **{plural(total('quests'), 'quest')}**, and died **{plural(total('deaths'), 'time')}**.")
     leveling = [a for a in active if a[3]["level"] < max_level or a[4]["levels"] > 0]
@@ -1571,6 +1591,7 @@ def reset_recap_baseline(characters, state, when):
     weekly["recaps_posted"] = (weekly.get("recaps_posted") or 0) + 1
     weekly["last_awards"] = weekly.pop("pending_awards", [])
     weekly["mounts_base"] = {a: sorted(ids) for a, ids in mounts_by_account(characters, state).items()}
+    weekly["clear_log"] = []
 
 
 def build_inactive_report(characters, state, settings):
@@ -1958,6 +1979,15 @@ def main():
                 lines.append(" · ".join(profs))
         else:
             lines = find_changes(key, old, snap, settings, state["group"], hype)
+            # Clear log for the recap: several characters finishing the same dungeon together is one group run.
+            try:
+                before, after = recap_summary(old)["clears"], recap_summary(snap)["clears"]
+                log = state.setdefault("weekly", {}).setdefault("clear_log", [])
+                for d, n in after.items():
+                    if n > before.get(d, 0):
+                        log.append([int(time.time()), d, key, n - before.get(d, 0)])
+            except Exception as err:  # never let the log stop a run
+                print(f"[warn] clear log: {err}")
 
         # Mounts are account-wide: track them per friend, so a new mount is
         # posted once (on whichever character saw it first), not once per alt.
