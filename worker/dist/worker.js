@@ -942,15 +942,15 @@ async function onLinkSubmit(i, env, ctx) {
 }
 async function linkedList(env) {
   await ensureOwnerColumn(env);
-  const rows = (await env.DB.prepare("SELECT name, surname, alt, owner FROM chars ORDER BY updated_at, user_id").all()).results;
+  const rows = (await env.DB.prepare("SELECT user_id, name, surname, alt, owner FROM chars ORDER BY updated_at, user_id").all()).results;
   const out = [];
-  const add = (key, owner) => {
+  const add = (key, owner, discord) => {
     if (!key || !key.includes(":")) return;
     const [region, slug] = key.split(":");
     const words = slug.split("-").map((w) => { try { return decodeURIComponent(w); } catch { return w; } });
-    out.push({ region, name: words[0], surname: words.slice(1).join(" ") || undefined, owner: owner || undefined });
+    out.push({ region, name: words[0], surname: words.slice(1).join(" ") || undefined, owner: owner || undefined, discord: discord || undefined });
   };
-  for (const r of rows) { add(r.surname, r.owner); add(r.alt, r.owner); }
+  for (const r of rows) { add(r.surname, r.owner, r.user_id); add(r.alt, r.owner, r.user_id); }
   return out;
 }
 

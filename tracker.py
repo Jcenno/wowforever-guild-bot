@@ -685,6 +685,24 @@ def display_name(c):
     return " ".join(p for p in (c["name"], c.get("surname")) if p)
 
 
+def account_key(c, key):
+    """One key per player account: their Discord user when linked, else the owner name, else the character."""
+    if c.get("discord"):
+        return f"discord:{c['discord']}"
+    return (c.get("owner") or key).lower()
+
+
+def mounts_by_account(characters, state):
+    """{account: set of mount ids}, merging every owner key that belongs to the same account."""
+    owners = state.get("owners") or {}
+    out = {}
+    for c, key in characters:
+        acc = account_key(c, key)
+        for ok in {(c.get("owner") or key).lower(), acc}:
+            out.setdefault(acc, set()).update((owners.get(ok) or {}).get("mounts") or {})
+    return out
+
+
 def linked_name(c, bold=True):
     """The character's name as a link to their Armory page (Discord markdown)."""
     t = f"[{display_name(c)}]({armory_url(c)})"
@@ -955,7 +973,7 @@ def digest_embeds(items, settings, budget=5000, max_lines=12):
         icon = CLASS_ICON.get(snap.get("class") or "", "")
         name = f"{icon} {display_name(c)} · {snap.get('level') or '?'}".strip()[:256]
         shown = lines[:max_lines] + ([f"+{len(lines) - max_lines} more"] if len(lines) > max_lines else [])
-        value = "\n".join(shown)[:1024]
+        value = field_lines(shown)
         if fields and (len(fields) >= 25 or size + len(name) + len(value) > budget):
             cards.append(fields)
             fields, size = [], 0
@@ -1399,6 +1417,19 @@ def emoji_for(snap, settings):
     return f"{code} " if code else ""
 
 
+def field_lines(rows, limit=1024):
+    """Join lines for an embed field, dropping whole lines (with a +N more note) instead of cutting one in half."""
+    out, used = [], 0
+    for i, r in enumerate(rows):
+        more = f"\n+{len(rows) - i} more"
+        if used + len(r) + 1 + len(more) > limit and i < len(rows) - 1 or used + len(r) + 1 > limit:
+            out.append(more.strip())
+            break
+        out.append(r)
+        used += len(r) + 1
+    return "\n".join(out)
+
+
 def build_recap(characters, state, settings, week_end, launch_week):
     """The weekly recap as a list of Discord embeds, or None if nobody played."""
     weekly = state.setdefault("weekly", {})
@@ -1426,9 +1457,15 @@ def build_recap(characters, state, settings, week_end, launch_week):
     # 1. Headline + leaderboard
     total = lambda k: sum(a[4][k] for a in active)
     plural = lambda n, word: f"{n:,} {word}{'' if n == 1 else 's'}"
-    mounts_now = sum(len((o or {}).get("mounts") or {}) for o in (state.get("owners") or {}).values())
-    mounts_base = weekly.get("mounts_baseline")
-    mounts_gained = max(0, mounts_now - mounts_base) if mounts_base is not None and not launch_week else mounts_now if launch_week else 0
+    # Mounts earned: new mounts on accounts we already knew at the start of the week. A newly tracked
+    # account brings its whole collection (edition bonus mounts included), which is not earned this week.
+    bonus = {str(m) for m in (settings.get("bonus_mounts") or [])}
+    base_m = weekly.get("mounts_base")
+    mounts_gained = 0
+    if isinstance(base_m, dict):
+        for acc, ids in mounts_by_account(characters, state).items():
+            if acc in base_m:
+                mounts_gained += len({i for i in ids if i not in bonus} - set(base_m[acc]))
     headline = (f"The guild gained **{plural(total('levels'), 'level')}**, cleared **{plural(total('clears'), 'dungeon')}**, "
                 f"earned **{plural(mounts_gained, 'mount')}**, killed **{plural(total('mobs'), 'mob')}**, "
                 f"finished **{plural(total('quests'), 'quest')}**, and died **{plural(total('deaths'), 'time')}**.")
@@ -1467,11 +1504,11 @@ def build_recap(characters, state, settings, week_end, launch_week):
                 for d in order[:6]]
         if len(order) > 6:
             rows.append(f"+{len(order) - 6} more dungeons")
-        fields.append({"name": "🗝️ Dungeons this week", "value": "\n".join(rows)[:1024], "inline": False})
+        fields.append({"name": "🗝️ Dungeons this week", "value": field_lines(rows), "inline": False})
     epics = [(a, a[2]["gear"][e]["name"]) for a in active for e in a[4]["_new_epics"] if e in (a[2].get("gear") or {})]
     if epics:
         fields.append({"name": "🟣 Epics this week",
-                       "value": "\n".join(f"**{name}** · [{a[0]}]({a[5]})" for a, name in epics[:8])[:1024], "inline": False})
+                       "value": field_lines([f"**{name}** · [{a[0]}]({a[5]})" for a, name in epics[:8]]), "inline": False})
     prof_rows = []
     for a in sorted(active, key=lambda a: -a[4]["crafter"]):
         gains = sorted(a[4]["_prof_gains"].items(), key=lambda kv: -kv[1])[:3]
@@ -1479,7 +1516,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
             prof_rows.append(f"**[{a[0]}]({a[5]})**: " + " · ".join(
                 f"{p} {a[3]['professions'][p]} **+{g}**" for p, g in gains))
     if prof_rows:
-        fields.append({"name": "🛠️ Professions this week", "value": "\n".join(prof_rows[:10])[:1024], "inline": False})
+        fields.append({"name": "🛠️ Professions this week", "value": field_lines(prof_rows[:10]), "inline": False})
     if fields:
         embeds.append({"title": "✨ Highlights", "color": 0x3498DB, "fields": fields})
 
@@ -1525,7 +1562,7 @@ def reset_recap_baseline(characters, state, when):
     weekly["last_recap"] = when.astimezone(timezone.utc).isoformat()
     weekly["recaps_posted"] = (weekly.get("recaps_posted") or 0) + 1
     weekly["last_awards"] = weekly.pop("pending_awards", [])
-    weekly["mounts_baseline"] = sum(len((o or {}).get("mounts") or {}) for o in (state.get("owners") or {}).values())
+    weekly["mounts_base"] = {a: sorted(ids) for a, ids in mounts_by_account(characters, state).items()}
 
 
 def build_inactive_report(characters, state, settings):
@@ -1700,7 +1737,11 @@ def merge_linked(chars, linked):
     for c in linked or []:
         if not isinstance(c, dict) or not c.get("name"):
             continue
-        entry = {k: c[k] for k in ("name", "surname", "owner", "region") if c.get(k)}
+        entry = {k: c[k] for k in ("name", "surname", "owner", "region", "discord") if c.get(k)}
+        if c.get("discord"):  # the same Discord user owns this character in characters.json too
+            for ex in out:
+                if char_slug(ex) == char_slug(entry) and not ex.get("discord"):
+                    ex["discord"] = c["discord"]
         if char_slug(entry) not in have:
             have.add(char_slug(entry))
             out.append(entry)
@@ -2055,8 +2096,18 @@ def main():
         recap = build_recap(keyed, state, settings, week_end, launch_week=not weekly.get("recaps_posted"))
         inactive = build_inactive_report(keyed, state, settings)
         reset_recap_baseline(keyed, state, now)
-    if weekly.get("mounts_baseline") is None:
-        weekly["mounts_baseline"] = sum(len((o or {}).get("mounts") or {}) for o in owners.values())
+    # Accounts and characters first seen during the week start counting from what they had when first seen,
+    # not from zero (a blank baseline is a character that was not fetched yet at the last reset).
+    weekly.setdefault("mounts_base", {})
+    for acc, ids in mounts_by_account(keyed, state).items():
+        if acc not in weekly["mounts_base"] and ids:
+            weekly["mounts_base"][acc] = sorted(ids)
+    base_by_key = weekly.setdefault("baseline", {})
+    for _, key in keyed:
+        snap = state["characters"].get(key)
+        b = base_by_key.get(key)
+        if snap and (snap.get("level") or 0) > 1 and (not b or ((b.get("level") or 0) <= 1 and not b.get("xp") and not b.get("stats"))):
+            base_by_key[key] = recap_summary(snap)
 
     if digest_items:
         embeds.extend(digest_embeds(digest_items, settings))

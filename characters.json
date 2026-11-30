@@ -93,7 +93,11 @@
     ],
     "dungeon_min_level": 30,
     "profession_first_skill": 225,
-    "profession_max_skill": 300
+    "profession_max_skill": 300,
+    "bonus_mounts": [
+      3111,
+      3130
+    ]
   },
   "friends": [
     {
