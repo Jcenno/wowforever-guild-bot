@@ -685,11 +685,19 @@ def display_name(c):
     return " ".join(p for p in (c["name"], c.get("surname")) if p)
 
 
+DISCORD_OWNER = {}  # Discord user id -> owner name from characters.json, filled in main()
+
+
 def account_key(c, key):
-    """One key per player account: their Discord user when linked, else the owner name, else the character."""
+    """One key per player: the owner name from characters.json, found through their Discord user when the
+    character was linked with the bot; else the Discord user; else the character itself."""
+    if c.get("discord") and c["discord"] in DISCORD_OWNER:
+        return DISCORD_OWNER[c["discord"]].lower()
+    if c.get("owner") and not c.get("discord"):
+        return c["owner"].lower()
     if c.get("discord"):
         return f"discord:{c['discord']}"
-    return (c.get("owner") or key).lower()
+    return key.lower()
 
 
 def mounts_by_account(characters, state):
@@ -1499,12 +1507,12 @@ def build_recap(characters, state, settings, week_end, launch_week):
             by_dungeon.setdefault(d, []).append((a, n))
     if by_dungeon:
         order = sorted(by_dungeon, key=lambda d: (-sum(n for _, n in by_dungeon[d]), d))
-        rows = [f"**{d}** · " + ", ".join(f"[{a[0]}]({a[5]})" + (f" ×{n}" if n > 1 else "")
+        rows = [f"**{d}** · " + ", ".join(a[0] + (f" ×{n}" if n > 1 else "")
                                           for a, n in sorted(by_dungeon[d], key=lambda x: -x[1]))
                 for d in order[:6]]
         if len(order) > 6:
             rows.append(f"+{len(order) - 6} more dungeons")
-        fields.append({"name": "🗝️ Dungeons this week", "value": field_lines(rows), "inline": False})
+        fields += split_fields("🗝️ Dungeons this week", rows)
     epics = [(a, a[2]["gear"][e]["name"]) for a in active for e in a[4]["_new_epics"] if e in (a[2].get("gear") or {})]
     if epics:
         fields.append({"name": "🟣 Epics this week",
@@ -1516,7 +1524,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
             prof_rows.append(f"**[{a[0]}]({a[5]})**: " + " · ".join(
                 f"{p} {a[3]['professions'][p]} **+{g}**" for p, g in gains))
     if prof_rows:
-        fields.append({"name": "🛠️ Professions this week", "value": field_lines(prof_rows[:10]), "inline": False})
+        fields += split_fields("🛠️ Professions this week", prof_rows[:10])
     if fields:
         embeds.append({"title": "✨ Highlights", "color": 0x3498DB, "fields": fields})
 
@@ -1620,11 +1628,25 @@ def post_to_discord(webhook, embeds, content=None, ping_role=None):
                 e = {**e, "url": f"{u}#{n + 1}"}
         fixed.append(e)
     embeds = fixed
-    for i in range(0, len(embeds), 10):  # Discord allows 10 embeds per message
+    # Discord allows 10 embeds and 6,000 characters of embed text per message.
+    def esize(e):
+        return (len(e.get("title") or "") + len(e.get("description") or "") + len((e.get("footer") or {}).get("text") or "")
+                + len((e.get("author") or {}).get("name") or "") + sum(len(f.get("name") or "") + len(f.get("value") or "") for f in e.get("fields") or []))
+    groups, cur, size = [], [], 0
+    for e in embeds:
+        n = esize(e)
+        if cur and (len(cur) == 10 or size + n > 5800):
+            groups.append(cur)
+            cur, size = [], 0
+        cur.append(e)
+        size += n
+    if cur:
+        groups.append(cur)
+    for i, group in enumerate(groups):
         payload = {
             "username": "The Canary",
             "avatar_url": CANARY_AVATAR,
-            "embeds": embeds[i:i + 10],
+            "embeds": group,
             "flags": 4096,                      # @silent: no push/desktop alerts for anyone
             "allowed_mentions": {"parse": []},  # never ping users, roles or @everyone
         }
@@ -1796,7 +1818,9 @@ def main():
         sys.exit("DISCORD_WEBHOOK_URL must be set (or use --dry-run).")
 
     config = load_json(CONFIG_PATH, None) or {}
-    characters = merge_linked(load_characters(config), fetch_linked())
+    configured = load_characters(config)
+    characters = merge_linked(configured, fetch_linked())
+    DISCORD_OWNER.update({c["discord"]: c["owner"] for c in configured if c.get("discord") and c.get("owner")})
     settings = {**DEFAULT_SETTINGS, **config.get("settings", {})}
     guild = {**GUILD_DEFAULTS, **(config.get("guild") or {})}
     global DUNGEONS

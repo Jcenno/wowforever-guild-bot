@@ -106,6 +106,10 @@
         {
           "name": "Steel",
           "surname": "Appeal"
+        },
+        {
+          "name": "Pharaoh",
+          "surname": "Nuff"
         }
       ]
     },
@@ -134,6 +138,14 @@
         {
           "name": "Aeri",
           "surname": "Moonglow"
+        },
+        {
+          "name": "Ryo",
+          "surname": "Lithandros"
+        },
+        {
+          "name": "Runarii",
+          "surname": "Lithandros"
         }
       ]
     },
@@ -142,6 +154,10 @@
       "characters": [
         {
           "name": "Devil",
+          "surname": "Latterday"
+        },
+        {
+          "name": "Heretic",
           "surname": "Latterday"
         }
       ]
