@@ -1491,7 +1491,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
     log = weekly.get("clear_log")
     if log:
         runs = len(group_runs(log))
-        cleared = f"ran **{plural(runs, 'dungeon')}** ({total('clears'):,} clears counting everyone in the group)"
+        cleared = f"ran **{plural(runs, 'dungeon')}**"
     else:
         cleared = f"cleared **{plural(total('clears'), 'dungeon')}**"
     headline = (f"The guild gained **{plural(total('levels'), 'level')}**, {cleared}, "
