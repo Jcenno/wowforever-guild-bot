@@ -3117,11 +3117,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9624,
+        "id": 7746,
         "ilvl": null,
-        "name": "Triprunner Dungarees",
+        "name": "Explorers' League Commendation",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -3148,6 +3148,11 @@
           "boss": "Bazil Thredd",
           "count": 2,
           "instance": "Stormwind Stockade"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
         },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
@@ -3236,6 +3241,10 @@
           "name": "Defias Jailbreakers",
           "quality": "RARE"
         },
+        "274152": {
+          "name": "Roogug's Severed Head",
+          "quality": "RARE"
+        },
         "274295": {
           "name": "Band of Crimson Light",
           "quality": "RARE"
@@ -3271,7 +3280,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796044779000,
+      "last_login": 1796092029000,
       "level": 38,
       "level_at": {
         "17": 1794274699,
@@ -3718,7 +3727,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 975,
+          "raw": 1050,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -3728,17 +3737,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16800,
+          "raw": 16825,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 737,
+          "raw": 812,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 837,
+          "raw": 912,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -3748,12 +3757,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8513,
+          "raw": 8538,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8275,
+          "raw": 8300,
           "tier": 4
         },
         "Kirin Tor": {
@@ -3768,17 +3777,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 737,
+          "raw": 812,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 737,
+          "raw": 887,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12020,
+          "raw": 12120,
           "tier": 5
         }
       },
@@ -3786,19 +3795,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 75,
-        "deaths": 54,
-        "drinks": 148,
-        "flights": 91,
+        "deaths": 55,
+        "drinks": 151,
+        "flights": 92,
         "food": 81,
         "health_potions": 77,
-        "hearths": 34,
+        "hearths": 35,
         "honorable_kills": 5,
-        "killing_blows": 1526,
-        "mana_potions": 66,
-        "mobs": 5036,
-        "quests": 363
+        "killing_blows": 1535,
+        "mana_potions": 68,
+        "mobs": 5202,
+        "quests": 370
       },
-      "xp": 17910
+      "xp": 45338
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -5266,7 +5275,7 @@
         },
         "6139": {
           "boss": "Charlga Razorflank",
-          "count": 2,
+          "count": 3,
           "instance": "Razorfen Kraul"
         },
         "6140": {
@@ -5491,7 +5500,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796048825000,
+      "last_login": 1796091366000,
       "level": 41,
       "level_at": {
         "10": 1794152175,
@@ -5528,7 +5537,7 @@
         "Blacksmithing": 169,
         "Cooking": 300,
         "First Aid": 230,
-        "Fishing": 234,
+        "Fishing": 235,
         "Mining": 249
       },
       "race": "Night Elf",
@@ -6144,19 +6153,19 @@
       },
       "spec": "Fury",
       "stats": {
-        "critters": 223,
-        "deaths": 36,
+        "critters": 224,
+        "deaths": 37,
         "drinks": 18,
-        "flights": 183,
-        "food": 253,
-        "health_potions": 53,
-        "hearths": 107,
+        "flights": 188,
+        "food": 255,
+        "health_potions": 54,
+        "hearths": 108,
         "honorable_kills": 5,
-        "killing_blows": 3823,
-        "mobs": 9384,
+        "killing_blows": 3918,
+        "mobs": 9628,
         "quests": 380
       },
-      "xp": 8488
+      "xp": 18695
     },
     "us:whizz-aard": {
       "achievements": {
@@ -7011,60 +7020,58 @@
   "news_seen": {
     "10 11 balance faction pvp updates": 1795631469,
     "10 11 class incoming tuning": 1795549574,
-    "11 11 2026 forever hotfixes wow": 1794881767,
     "11 11 balance faction pvp updates": 1795631469,
-    "11 13 2026 forever hotfixes wow": 1794881767,
-    "11 13 lost purchase refunds training": 1796091367,
-    "11 14 adjustment dungeon level player xp": 1796091367,
-    "11 15 adjustment dungeon level player xp": 1796091367,
+    "11 13 lost purchase refunds training": 1796092272,
+    "11 14 adjustment dungeon level player xp": 1796092272,
+    "11 15 adjustment dungeon level player xp": 1796092272,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796091367,
+    "11 17 abuse actions blackmaw for hold": 1796092272,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 2 beta development forever notes updated wow": 1794941175,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
-    "11 2026 25 forever hotfixes wow": 1796091367,
-    "11 25 adjustments alterac valley": 1796091367,
-    "11 25 adjustments balance druid": 1796091367,
+    "11 2026 25 forever hotfixes wow": 1796092272,
+    "11 25 adjustments alterac valley": 1796092272,
+    "11 25 adjustments balance druid": 1796092272,
     "11 3 beta development forever notes updated wow": 1794941175,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796091367,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796092272,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796091367,
-    "8 catching classes episode forever on podcast the up wow": 1796091367,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796092272,
+    "8 catching classes episode forever on podcast the up wow": 1796092272,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796091367,
-    "a explore forever gamepad with wow": 1796091367,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796092272,
+    "a explore forever gamepad with wow": 1796092272,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796091367,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796091367,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796091367,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796091367,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796091367,
-    "and economy exploit heuristic hold lockbox": 1796091367,
-    "and familiar feels forever new s what what wow": 1796091367,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796092272,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796092272,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796092272,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796092272,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796092272,
+    "and economy exploit heuristic hold lockbox": 1796092272,
+    "and familiar feels forever new s what what wow": 1796092272,
     "and language settings social": 1795109468,
-    "another exploit": 1796091367,
-    "azeroth forever in of return to warcraft world": 1796091367,
+    "another exploit": 1796092272,
+    "azeroth forever in of return to warcraft world": 1796092272,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796091367,
+    "bug epic mount riding skill": 1796092272,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796091367,
-    "cost forever honor of short story the watch wow": 1796091367,
+    "catching classes forever on podcast the up watch wow": 1796092272,
+    "cost forever honor of short story the watch wow": 1796092272,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796091367,
-    "episode forever lore podcast the the watch wow": 1796091367,
+    "dungeon increased majority the wants xp": 1796092272,
+    "episode forever lore podcast the the watch wow": 1796092272,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796091367,
+    "forever guide new of player s starter to warcraft welcome world": 1796092272,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1796091367
+    "forever live now of warcraft world": 1796092272
   },
   "news_started": true,
   "owners": {
@@ -7306,7 +7313,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796091369,
+  "saved_at": 1796092273,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -7872,7 +7879,20 @@
         "xp": 15660
       }
     },
-    "clear_log": [],
+    "clear_log": [
+      [
+        1796092272,
+        "Razorfen Kraul",
+        "us:steel-appeal",
+        1
+      ],
+      [
+        1796092272,
+        "Razorfen Kraul",
+        "us:pwanage-ownage",
+        1
+      ]
+    ],
     "last_awards": [
       "hearths",
       "honorable_kills",
