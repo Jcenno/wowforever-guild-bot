@@ -322,6 +322,327 @@
       },
       "xp": 66252
     },
+    "us:alondaar-lithandros": {
+      "achievements": {
+        "61502": "Novice Druid",
+        "62024": "Journeyman Leatherworker",
+        "841": "Explore Wetlands",
+        "842": "Explore Teldrassil",
+        "844": "Explore Darkshore",
+        "855": "Explore Moonglade"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/14/98393102-avatar.jpg",
+      "best_item": {
+        "id": 250620,
+        "ilvl": null,
+        "name": "Gemmed Copper Boots",
+        "quality": "RARE",
+        "slot": "Feet"
+      },
+      "boss_kills": {},
+      "class": "Warrior",
+      "dungeons": {},
+      "first_seen": 1796185869,
+      "gear": {
+        "250620": {
+          "name": "Gemmed Copper Boots",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Wetlands",
+      "last_login": 1796181188000,
+      "level": 14,
+      "level_at": {
+        "14": 1796185869
+      },
+      "professions": {
+        "Blacksmithing": 77,
+        "Cooking": 65,
+        "First Aid": 84,
+        "Fishing": 50,
+        "Mining": 79
+      },
+      "race": "High Order Skyborne",
+      "raids": {},
+      "recipes": {
+        "Blacksmithing": [
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 4285,
+            "name": "Heavy Copper Maul"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 56881,
+            "name": "Skywall Souffle"
+          },
+          {
+            "id": 56882,
+            "name": "Pincer Bites"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4345,
+            "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
+          }
+        ],
+        "Mining": [
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 1570,
+            "name": "Mining"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
+          }
+        ]
+      },
+      "reputations": {
+        "Darnassus": {
+          "name": "Neutral",
+          "raw": 500,
+          "tier": 3
+        },
+        "Gnomeregan Exiles": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
+        "High Order": {
+          "name": "Friendly",
+          "raw": 6035,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
+        "Kirin Tor": {
+          "name": "Friendly",
+          "raw": 3100,
+          "tier": 4
+        },
+        "Nightclaw Druids": {
+          "name": "Friendly",
+          "raw": 5100,
+          "tier": 4
+        },
+        "Stormwind": {
+          "name": "Friendly",
+          "raw": 3100,
+          "tier": 4
+        }
+      },
+      "spec": "Arms",
+      "stats": {
+        "deaths": 5,
+        "drinks": 1,
+        "food": 9,
+        "health_potions": 5,
+        "hearths": 1,
+        "killing_blows": 410,
+        "mobs": 411,
+        "quests": 97
+      },
+      "xp": 5499
+    },
     "us:arcs-astralith": {
       "achievements": {
         "61994": "Novice Mage",
@@ -4318,6 +4639,14 @@
           "name": "Buzz Saw",
           "quality": "RARE"
         },
+        "252491": {
+          "name": "Trapper's Leather Armor",
+          "quality": "RARE"
+        },
+        "3078": {
+          "name": "Naga Heartpiercer",
+          "quality": "RARE"
+        },
         "5200": {
           "name": "Impaling Harpoon",
           "quality": "RARE"
@@ -4329,7 +4658,7 @@
       },
       "ilvl": 11,
       "last_explored": "Wetlands",
-      "last_login": 1796181915000,
+      "last_login": 1796185613000,
       "level": 23,
       "level_at": {
         "19": 1795096871,
@@ -4341,7 +4670,7 @@
       "professions": {
         "Cooking": 150,
         "Fishing": 5,
-        "Leatherworking": 175,
+        "Leatherworking": 180,
         "Skinning": 172
       },
       "race": "Night Elf",
@@ -4814,18 +5143,18 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 52,
-        "deaths": 31,
-        "drinks": 25,
+        "deaths": 34,
+        "drinks": 27,
         "flights": 22,
         "food": 35,
         "health_potions": 6,
-        "hearths": 17,
-        "killing_blows": 1058,
-        "mana_potions": 1,
-        "mobs": 1589,
+        "hearths": 18,
+        "killing_blows": 1083,
+        "mana_potions": 2,
+        "mobs": 1666,
         "quests": 155
       },
-      "xp": 19633
+      "xp": 19788
     },
     "us:sinner-latterday": {
       "achievements": {
@@ -7115,58 +7444,58 @@
     }
   },
   "news_seen": {
-    "1 12 2026 forever hotfixes wow": 1796184970,
+    "1 12 2026 forever hotfixes wow": 1796185869,
     "10 11 balance faction pvp updates": 1795631469,
     "10 11 class incoming tuning": 1795549574,
     "11 11 balance faction pvp updates": 1795631469,
-    "11 13 lost purchase refunds training": 1796184970,
-    "11 14 adjustment dungeon level player xp": 1796184970,
-    "11 15 adjustment dungeon level player xp": 1796184970,
+    "11 13 lost purchase refunds training": 1796185869,
+    "11 14 adjustment dungeon level player xp": 1796185869,
+    "11 15 adjustment dungeon level player xp": 1796185869,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796184970,
+    "11 17 abuse actions blackmaw for hold": 1796185869,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796184970,
-    "11 25 adjustments balance druid": 1796184970,
+    "11 25 adjustments alterac valley": 1796185869,
+    "11 25 adjustments balance druid": 1796185869,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796184970,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796185869,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796184970,
-    "8 catching classes episode forever on podcast the up wow": 1796184970,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796185869,
+    "8 catching classes episode forever on podcast the up wow": 1796185869,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796184970,
-    "a explore forever gamepad with wow": 1796184970,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796185869,
+    "a explore forever gamepad with wow": 1796185869,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796184970,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796184970,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796184970,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796184970,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796184970,
-    "and economy exploit heuristic hold lockbox": 1796184970,
-    "and familiar feels forever new s what what wow": 1796184970,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796185869,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796185869,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796185869,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796185869,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796185869,
+    "and economy exploit heuristic hold lockbox": 1796185869,
+    "and familiar feels forever new s what what wow": 1796185869,
     "and language settings social": 1795109468,
-    "another exploit": 1796184970,
-    "azeroth forever in of return to warcraft world": 1796184970,
+    "another exploit": 1796185869,
+    "azeroth forever in of return to warcraft world": 1796185869,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796184970,
+    "bug epic mount riding skill": 1796185869,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796184970,
-    "cost forever honor of short story the watch wow": 1796184970,
+    "catching classes forever on podcast the up watch wow": 1796185869,
+    "cost forever honor of short story the watch wow": 1796185869,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796184970,
-    "episode forever lore podcast the the watch wow": 1796184970,
+    "dungeon increased majority the wants xp": 1796185869,
+    "episode forever lore podcast the the watch wow": 1796185869,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796184970,
+    "forever guide new of player s starter to warcraft welcome world": 1796185869,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1796184970
+    "forever live now of warcraft world": 1796185869
   },
   "news_started": true,
   "owners": {
@@ -7197,6 +7526,12 @@
     },
     "tanner": {
       "mounts": {}
+    },
+    "us:alondaar-lithandros": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
     },
     "us:arcs-astralith": {
       "mounts": {
@@ -7271,6 +7606,7 @@
   "roster": {
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
+      "alondaar-lithandros": "Alondaar Lithandros",
       "devil-latterday": "Devil Latterday",
       "heretic-latterday": "Heretic Latterday",
       "jetcar-stormblessed": "Jetcar Stormblessed",
@@ -7324,7 +7660,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Pwanage",
         "rank": 2,
         "region": "us",
@@ -7396,11 +7732,20 @@
       {
         "class": null,
         "guild": true,
-        "level": 17,
+        "level": 19,
         "name": "Sinner",
         "rank": 4,
         "region": "us",
         "surname": "Latterday"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 14,
+        "name": "Alondaar",
+        "rank": 5,
+        "region": "us",
+        "surname": "Lithandros"
       }
     ],
     "message_ids": [
@@ -7408,7 +7753,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796184972,
+  "saved_at": 1796185871,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -7459,6 +7804,39 @@
           "quests": 341
         },
         "xp": 41753
+      },
+      "us:alondaar-lithandros": {
+        "achievements": 6,
+        "clears": {},
+        "epics": [],
+        "level": 14,
+        "professions": {
+          "Blacksmithing": 77,
+          "Cooking": 65,
+          "First Aid": 84,
+          "Fishing": 50,
+          "Mining": 79
+        },
+        "rep": {
+          "Darnassus": 500,
+          "Gnomeregan Exiles": 2000,
+          "High Order": 6035,
+          "Ironforge": 2000,
+          "Kirin Tor": 3100,
+          "Nightclaw Druids": 5100,
+          "Stormwind": 3100
+        },
+        "stats": {
+          "deaths": 5,
+          "drinks": 1,
+          "food": 9,
+          "health_potions": 5,
+          "hearths": 1,
+          "killing_blows": 410,
+          "mobs": 411,
+          "quests": 97
+        },
+        "xp": 5499
       },
       "us:devil-latterday": {
         "achievements": 7,
@@ -8040,6 +8418,10 @@
         "3130"
       ],
       "tanner": [],
+      "us:alondaar-lithandros": [
+        "3111",
+        "3130"
+      ],
       "us:jetcar-stormblessed": [
         "3111",
         "3130"
