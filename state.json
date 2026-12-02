@@ -122,7 +122,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796147918000,
+      "last_login": 1796177098000,
       "level": 37,
       "level_at": {
         "24": 1794895272,
@@ -141,8 +141,8 @@
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 234,
-        "Skinning": 237
+        "Herbalism": 236,
+        "Skinning": 238
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -309,18 +309,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 31,
-        "deaths": 65,
-        "drinks": 24,
+        "deaths": 66,
+        "drinks": 26,
         "flights": 69,
-        "food": 31,
-        "health_potions": 27,
-        "hearths": 43,
-        "killing_blows": 2610,
+        "food": 34,
+        "health_potions": 30,
+        "hearths": 44,
+        "killing_blows": 2658,
         "mana_potions": 4,
-        "mobs": 4671,
-        "quests": 351
+        "mobs": 4719,
+        "quests": 353
       },
-      "xp": 45313
+      "xp": 66252
     },
     "us:arcs-astralith": {
       "achievements": {
@@ -2857,7 +2857,7 @@
       },
       "ilvl": 12,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796134721000,
+      "last_login": 1796177552000,
       "level": 22,
       "level_at": {
         "14": 1795096871,
@@ -3321,8 +3321,8 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796126689000,
-      "level": 38,
+      "last_login": 1796177075000,
+      "level": 39,
       "level_at": {
         "17": 1794274699,
         "18": 1794283267,
@@ -3343,11 +3343,12 @@
         "35": 1795801574,
         "36": 1795923072,
         "37": 1795977070,
-        "38": 1796041870
+        "38": 1796041870,
+        "39": 1796177771
       },
       "professions": {
-        "Alchemy": 241,
-        "Cooking": 190,
+        "Alchemy": 242,
+        "Cooking": 196,
         "First Aid": 231,
         "Fishing": 115,
         "Herbalism": 255
@@ -3607,6 +3608,10 @@
             "name": "Beer Basted Boar Ribs"
           },
           {
+            "id": 8620,
+            "name": "Jungle Stew"
+          },
+          {
             "id": 3930,
             "name": "Strider Stew"
           },
@@ -3763,12 +3768,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8650,
+          "raw": -10150,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1145,
+          "raw": 1520,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -3778,17 +3783,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16825,
+          "raw": 17225,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 860,
+          "raw": 1085,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 960,
+          "raw": 1185,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -3798,12 +3803,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8538,
+          "raw": 8826,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8300,
+          "raw": 8587,
           "tier": 4
         },
         "Kirin Tor": {
@@ -3818,17 +3823,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 860,
+          "raw": 1085,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 935,
+          "raw": 1235,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12120,
+          "raw": 12557,
           "tier": 5
         }
       },
@@ -3836,19 +3841,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 75,
-        "deaths": 58,
-        "drinks": 152,
-        "flights": 93,
-        "food": 83,
-        "health_potions": 80,
-        "hearths": 36,
+        "deaths": 59,
+        "drinks": 154,
+        "flights": 94,
+        "food": 84,
+        "health_potions": 81,
+        "hearths": 37,
         "honorable_kills": 5,
-        "killing_blows": 1596,
-        "mana_potions": 68,
-        "mobs": 5263,
-        "quests": 373
+        "killing_blows": 1635,
+        "mana_potions": 70,
+        "mobs": 5321,
+        "quests": 382
       },
-      "xp": 62881
+      "xp": 14548
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -7080,59 +7085,59 @@
     }
   },
   "news_seen": {
-    "1 12 2026 forever hotfixes wow": 1796176870,
+    "1 12 2026 forever hotfixes wow": 1796177771,
     "10 11 balance faction pvp updates": 1795631469,
     "10 11 class incoming tuning": 1795549574,
     "11 11 balance faction pvp updates": 1795631469,
-    "11 13 lost purchase refunds training": 1796176870,
-    "11 14 adjustment dungeon level player xp": 1796176870,
-    "11 15 adjustment dungeon level player xp": 1796176870,
+    "11 13 lost purchase refunds training": 1796177771,
+    "11 14 adjustment dungeon level player xp": 1796177771,
+    "11 15 adjustment dungeon level player xp": 1796177771,
     "11 16 2026 forever hotfixes wow": 1794971772,
     "11 17 2026 blizzard forever hotfixes news wow": 1795038373,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796176870,
+    "11 17 abuse actions blackmaw for hold": 1796177771,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796176870,
-    "11 25 adjustments balance druid": 1796176870,
+    "11 25 adjustments alterac valley": 1796177771,
+    "11 25 adjustments balance druid": 1796177771,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796176870,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796177771,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796176870,
-    "8 catching classes episode forever on podcast the up wow": 1796176870,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796177771,
+    "8 catching classes episode forever on podcast the up wow": 1796177771,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796176870,
-    "a explore forever gamepad with wow": 1796176870,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796177771,
+    "a explore forever gamepad with wow": 1796177771,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796176870,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796176870,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796176870,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796176870,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796176870,
-    "and economy exploit heuristic hold lockbox": 1796176870,
-    "and familiar feels forever new s what what wow": 1796176870,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796177771,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796177771,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796177771,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796177771,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796177771,
+    "and economy exploit heuristic hold lockbox": 1796177771,
+    "and familiar feels forever new s what what wow": 1796177771,
     "and language settings social": 1795109468,
-    "another exploit": 1796176870,
-    "azeroth forever in of return to warcraft world": 1796176870,
+    "another exploit": 1796177771,
+    "azeroth forever in of return to warcraft world": 1796177771,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796176870,
+    "bug epic mount riding skill": 1796177771,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796176870,
-    "cost forever honor of short story the watch wow": 1796176870,
+    "catching classes forever on podcast the up watch wow": 1796177771,
+    "cost forever honor of short story the watch wow": 1796177771,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796176870,
-    "episode forever lore podcast the the watch wow": 1796176870,
+    "dungeon increased majority the wants xp": 1796177771,
+    "episode forever lore podcast the the watch wow": 1796177771,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796176870,
+    "forever guide new of player s starter to warcraft welcome world": 1796177771,
     "forever launch of time warcraft world": 1795108566,
-    "forever live now of warcraft world": 1796176870
+    "forever live now of warcraft world": 1796177771
   },
   "news_started": true,
   "owners": {
@@ -7374,7 +7379,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796176872,
+  "saved_at": 1796177772,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
