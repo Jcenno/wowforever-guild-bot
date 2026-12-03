@@ -4249,7 +4249,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 1,
+          "count": 2,
           "instance": "Ruins of Lordaeron"
         },
         "63573": {
@@ -4278,6 +4278,10 @@
           "name": "Tuskwrap Belt",
           "quality": "RARE"
         },
+        "271216": {
+          "name": "Scepter of the Abandoned",
+          "quality": "RARE"
+        },
         "279896": {
           "name": "Deepblaze",
           "quality": "RARE"
@@ -4289,7 +4293,7 @@
       },
       "ilvl": 4,
       "last_explored": "Teldrassil",
-      "last_login": 1796311681000,
+      "last_login": 1796320635000,
       "level": 18,
       "level_at": {
         "10": 1795390270,
@@ -4687,18 +4691,18 @@
       "spec": "Discipline",
       "stats": {
         "critters": 9,
-        "deaths": 4,
-        "drinks": 10,
+        "deaths": 5,
+        "drinks": 11,
         "flights": 8,
-        "food": 4,
+        "food": 6,
         "health_potions": 2,
         "hearths": 4,
-        "killing_blows": 327,
+        "killing_blows": 328,
         "mana_potions": 1,
-        "mobs": 600,
+        "mobs": 731,
         "quests": 95
       },
-      "xp": 5147
+      "xp": 14919
     },
     "us:ryo-lithandros": {
       "achievements": {
@@ -7615,56 +7619,56 @@
     }
   },
   "news_seen": {
-    "1 12 2026 forever hotfixes wow": 1796319975,
+    "1 12 2026 forever hotfixes wow": 1796320872,
     "10 11 balance faction pvp updates": 1795631469,
     "10 11 class incoming tuning": 1795549574,
     "11 11 balance faction pvp updates": 1795631469,
-    "11 13 lost purchase refunds training": 1796319975,
-    "11 14 adjustment dungeon level player xp": 1796319975,
-    "11 15 adjustment dungeon level player xp": 1796319975,
+    "11 13 lost purchase refunds training": 1796320872,
+    "11 14 adjustment dungeon level player xp": 1796320872,
+    "11 15 adjustment dungeon level player xp": 1796320872,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796319975,
+    "11 17 abuse actions blackmaw for hold": 1796320872,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796319975,
-    "11 25 adjustments balance druid": 1796319975,
+    "11 25 adjustments alterac valley": 1796320872,
+    "11 25 adjustments balance druid": 1796320872,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796319975,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796320872,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
-    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796319975,
-    "8 catching classes episode forever on podcast the up wow": 1796319975,
+    "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
+    "8 catching classes episode forever on podcast the up wow": 1796320872,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796319975,
-    "a explore forever gamepad with wow": 1796319975,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796320872,
+    "a explore forever gamepad with wow": 1796320872,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796319975,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796319975,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796319975,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796319975,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796319975,
-    "and economy exploit heuristic hold lockbox": 1796319975,
-    "and familiar feels forever new s what what wow": 1796319975,
-    "another exploit": 1796319975,
-    "azeroth forever in of return to warcraft world": 1796319975,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796320872,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796320872,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796320872,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796320872,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796320872,
+    "and economy exploit heuristic hold lockbox": 1796320872,
+    "and familiar feels forever new s what what wow": 1796320872,
+    "another exploit": 1796320872,
+    "azeroth forever in of return to warcraft world": 1796320872,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796319975,
+    "bug epic mount riding skill": 1796320872,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796319975,
-    "cost forever honor of short story the watch wow": 1796319975,
+    "catching classes forever on podcast the up watch wow": 1796320872,
+    "cost forever honor of short story the watch wow": 1796320872,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796319975,
+    "dungeon increased majority the wants xp": 1796320872,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796319975,
+    "for forever get podcast raiding ready the watch wow": 1796320872,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796319975,
-    "forever live now of warcraft world": 1796319975
+    "forever guide new of player s starter to warcraft welcome world": 1796320872,
+    "forever live now of warcraft world": 1796320872
   },
   "news_started": true,
   "owners": {
@@ -7802,7 +7806,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Whizz",
         "rank": 2,
         "region": "us",
@@ -7847,7 +7851,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 17,
+        "level": 18,
         "name": "Runarii",
         "rank": 3,
         "region": "us",
@@ -7883,7 +7887,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Jetcar",
         "rank": 1,
         "region": "us",
@@ -7901,7 +7905,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Sinner",
         "rank": 4,
         "region": "us",
@@ -7922,7 +7926,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796319976,
+  "saved_at": 1796320873,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -8586,6 +8590,12 @@
         1796275867,
         "Ruins of Lordaeron",
         "us:sinner-latterday",
+        1
+      ],
+      [
+        1796320872,
+        "Ruins of Lordaeron",
+        "us:runarii-lithandros",
         1
       ]
     ],
