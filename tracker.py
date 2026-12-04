@@ -592,13 +592,22 @@ def parse_spec(body):
     """Name of the active talent specialization, e.g. "Protection"."""
     if not isinstance(body, dict):
         return None
-    for group in body.get("specialization_groups") or []:
-        if group.get("is_active"):
-            for spec in group.get("specializations") or []:
-                name = spec.get("specialization_name") or name_of(spec.get("specialization"))
-                if name:
-                    return name
-    return None
+    groups = body.get("specialization_groups") or []
+    active = [g for g in groups if g.get("is_active")] or groups[:1]
+    best, best_pts = None, -1
+    for group in active:
+        # Each group lists all three talent trees; the spec is the tree with the most points in it,
+        # not the first one listed.
+        for spec in group.get("specializations") or []:
+            name = spec.get("specialization_name") or name_of(spec.get("specialization"))
+            pts = spec.get("spent_points")
+            if pts is None:
+                pts = sum(int((t or {}).get("rank") or (t or {}).get("talent_rank") or 1) for t in spec.get("talents") or [])
+            if name and pts > best_pts:
+                best, best_pts = name, pts
+    if best is None and isinstance(body.get("active_specialization"), dict):
+        best = name_of(body["active_specialization"])
+    return best
 
 
 def parse_reputations(body):
@@ -660,6 +669,9 @@ def fetch_snapshot(c, region, token, namespace, settings):
         if settings["track_dungeons"] or settings["track_raids"]:
             snap["boss_kills"] = kills
         snap["spec"] = sub("/specializations", parse_spec)
+        if (c.get("name") or "").lower() == "steel":  # one-off check of the talent data, removed after
+            _s, _b = api_get(region, f"{path}/specializations", token, namespace)
+            print("[spec] " + json.dumps([[(sp.get("specialization_name") or name_of(sp.get("specialization")), sp.get("spent_points"), len(sp.get("talents") or [])) for sp in g.get("specializations") or []] + [g.get("is_active")] for g in (_b or {}).get("specialization_groups") or []])[:600])
         e_status, e_body = api_get(region, f"{path}/equipment", token, namespace)
         snap["best_item"] = parse_best_item(e_body) if e_status == 200 else None
         if settings["track_gear"]:
