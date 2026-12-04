@@ -669,9 +669,6 @@ def fetch_snapshot(c, region, token, namespace, settings):
         if settings["track_dungeons"] or settings["track_raids"]:
             snap["boss_kills"] = kills
         snap["spec"] = sub("/specializations", parse_spec)
-        if (c.get("name") or "").lower() == "steel":  # one-off check of the talent data, removed after
-            _s, _b = api_get(region, f"{path}/specializations", token, namespace)
-            print("[spec] " + json.dumps([[(sp.get("specialization_name") or name_of(sp.get("specialization")), sp.get("spent_points"), len(sp.get("talents") or [])) for sp in g.get("specializations") or []] + [g.get("is_active")] for g in (_b or {}).get("specialization_groups") or []])[:600])
         e_status, e_body = api_get(region, f"{path}/equipment", token, namespace)
         snap["best_item"] = parse_best_item(e_body) if e_status == 200 else None
         if settings["track_gear"]:
