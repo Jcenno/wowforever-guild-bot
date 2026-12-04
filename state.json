@@ -2338,7 +2338,7 @@
         },
         "63570": {
           "boss": "Edwin VanCleef",
-          "count": 2,
+          "count": 3,
           "instance": "Deadmines"
         },
         "63573": {
@@ -2357,6 +2357,10 @@
         },
         "12996": {
           "name": "Band of Purification",
+          "quality": "RARE"
+        },
+        "2169": {
+          "name": "Buzzer Blade",
           "quality": "RARE"
         },
         "270256": {
@@ -2398,7 +2402,7 @@
       },
       "ilvl": 3,
       "last_explored": "Dun Morogh",
-      "last_login": 1796349805000,
+      "last_login": 1796355673000,
       "level": 24,
       "level_at": {
         "11": 1795418167,
@@ -2418,7 +2422,7 @@
         "Cooking": 23,
         "First Aid": 38,
         "Fishing": 41,
-        "Mining": 115,
+        "Mining": 117,
         "Skinning": 134
       },
       "race": "Dwarf",
@@ -2516,7 +2520,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4270,
+          "raw": 4276,
           "tier": 4
         },
         "Everlook": {
@@ -2531,12 +2535,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8367,
+          "raw": 8373,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10980,
+          "raw": 10986,
           "tier": 5
         },
         "Powderfuse": {
@@ -2551,25 +2555,25 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 5121,
+          "raw": 5146,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 167,
-        "deaths": 21,
-        "drinks": 131,
-        "flights": 22,
-        "food": 34,
+        "critters": 169,
+        "deaths": 22,
+        "drinks": 141,
+        "flights": 23,
+        "food": 40,
         "health_potions": 2,
-        "hearths": 6,
-        "killing_blows": 1235,
-        "mana_potions": 1,
-        "mobs": 2277,
-        "quests": 157
+        "hearths": 7,
+        "killing_blows": 1310,
+        "mana_potions": 2,
+        "mobs": 2491,
+        "quests": 158
       },
-      "xp": 6866
+      "xp": 19632
     },
     "us:jetcar-stormblessed": {
       "achievements": {},
@@ -4356,6 +4360,11 @@
           "count": 1,
           "instance": "Ragefire Chasm"
         },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 3,
@@ -4387,6 +4396,10 @@
           "name": "Tuskwrap Belt",
           "quality": "RARE"
         },
+        "271214": {
+          "name": "Rotmender's Treads",
+          "quality": "RARE"
+        },
         "271216": {
           "name": "Scepter of the Abandoned",
           "quality": "RARE"
@@ -4410,14 +4423,15 @@
       },
       "ilvl": 4,
       "last_explored": "Teldrassil",
-      "last_login": 1796349897000,
-      "level": 18,
+      "last_login": 1796355332000,
+      "level": 19,
       "level_at": {
         "10": 1795390270,
         "11": 1795576571,
         "13": 1795590070,
         "15": 1795681869,
-        "18": 1796275867
+        "18": 1796275867,
+        "19": 1796355968
       },
       "professions": {
         "Cooking": 5,
@@ -4777,6 +4791,10 @@
             "name": "Novice Ardent's Sash"
           },
           {
+            "id": 55432,
+            "name": "Filigreed Silky Gown"
+          },
+          {
             "id": 55434,
             "name": "Filigreed Shadow Gown"
           },
@@ -4831,19 +4849,19 @@
       },
       "spec": "Discipline",
       "stats": {
-        "critters": 10,
+        "critters": 12,
         "deaths": 5,
-        "drinks": 11,
+        "drinks": 15,
         "flights": 8,
-        "food": 6,
+        "food": 13,
         "health_potions": 2,
-        "hearths": 5,
-        "killing_blows": 340,
+        "hearths": 6,
+        "killing_blows": 350,
         "mana_potions": 1,
-        "mobs": 876,
+        "mobs": 1076,
         "quests": 95
       },
-      "xp": 15693
+      "xp": 7213
     },
     "us:ryo-lithandros": {
       "achievements": {
@@ -7802,54 +7820,54 @@
     "10 11 class incoming tuning": 1795549574,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 lost purchase refunds training": 1796328074,
-    "11 14 adjustment dungeon level player xp": 1796355068,
-    "11 15 adjustment dungeon level player xp": 1796355068,
+    "11 14 adjustment dungeon level player xp": 1796355968,
+    "11 15 adjustment dungeon level player xp": 1796355968,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796355068,
+    "11 17 abuse actions blackmaw for hold": 1796355968,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796355068,
-    "11 25 adjustments balance druid": 1796355068,
+    "11 25 adjustments alterac valley": 1796355968,
+    "11 25 adjustments balance druid": 1796355968,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 2026 3 forever hotfixes wow": 1796355068,
-    "12 9 forever go live of raids warcraft world": 1796355068,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796355068,
+    "12 2026 3 forever hotfixes wow": 1796355968,
+    "12 9 forever go live of raids warcraft world": 1796355968,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796355968,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796355068,
+    "8 catching classes episode forever on podcast the up wow": 1796355968,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796355068,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796355068,
-    "a explore forever gamepad with wow": 1796355068,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796355968,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796355968,
+    "a explore forever gamepad with wow": 1796355968,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796355068,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796355068,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796355068,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796355068,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796355068,
-    "and economy exploit heuristic hold lockbox": 1796355068,
-    "and familiar feels forever new s what what wow": 1796355068,
-    "another exploit": 1796355068,
-    "azeroth forever in of return to warcraft world": 1796355068,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796355968,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796355968,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796355968,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796355968,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796355968,
+    "and economy exploit heuristic hold lockbox": 1796355968,
+    "and familiar feels forever new s what what wow": 1796355968,
+    "another exploit": 1796355968,
+    "azeroth forever in of return to warcraft world": 1796355968,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796355068,
+    "bug epic mount riding skill": 1796355968,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796355068,
-    "cost forever honor of short story the watch wow": 1796355068,
+    "catching classes forever on podcast the up watch wow": 1796355968,
+    "cost forever honor of short story the watch wow": 1796355968,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796355068,
+    "dungeon increased majority the wants xp": 1796355968,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796355068,
+    "for forever get podcast raiding ready the watch wow": 1796355968,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796355068,
-    "forever live now of warcraft world": 1796355068
+    "forever guide new of player s starter to warcraft welcome world": 1796355968,
+    "forever live now of warcraft world": 1796355968
   },
   "news_started": true,
   "owners": {
@@ -8124,7 +8142,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796355070,
+  "saved_at": 1796355970,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -8834,6 +8852,18 @@
         1796347870,
         "Ruins of Lordaeron",
         "us:runarii-lithandros",
+        1
+      ],
+      [
+        1796355968,
+        "The Deadmines",
+        "us:runarii-lithandros",
+        1
+      ],
+      [
+        1796355968,
+        "The Deadmines",
+        "us:heretic-latterday",
         1
       ]
     ],
