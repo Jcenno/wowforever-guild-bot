@@ -3507,6 +3507,112 @@
       },
       "xp": 20486
     },
+    "us:psalm-witch": {
+      "achievements": {
+        "61499": "Novice Warrior",
+        "62015": "Journeyman Blacksmith",
+        "62021": "Journeyman Engineer",
+        "62031": "Novice Spelunker",
+        "761": "Explore Arathi Highlands",
+        "842": "Explore Teldrassil",
+        "844": "Explore Darkshore"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/107/97323115-avatar.jpg",
+      "best_item": {
+        "id": 6242,
+        "ilvl": null,
+        "name": "Blue Linen Robe",
+        "quality": "UNCOMMON",
+        "slot": "Chest"
+      },
+      "boss_kills": {},
+      "class": "Priest",
+      "dungeons": {},
+      "first_seen": 1796351469,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1796349100000,
+      "level": 10,
+      "level_at": {
+        "10": 1796351469
+      },
+      "professions": {
+        "Cooking": 1,
+        "Engineering": 1
+      },
+      "race": "Human",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "Engineering": [
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
+            "id": 2414,
+            "name": "Rough Dynamite"
+          },
+          {
+            "id": 2415,
+            "name": "Crafted Light Shot"
+          }
+        ]
+      },
+      "reputations": {
+        "Darnassus": {
+          "name": "Friendly",
+          "raw": 3112,
+          "tier": 4
+        },
+        "Gnomeregan Exiles": {
+          "name": "Friendly",
+          "raw": 3112,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Friendly",
+          "raw": 3112,
+          "tier": 4
+        },
+        "Stormwind": {
+          "name": "Friendly",
+          "raw": 6850,
+          "tier": 4
+        }
+      },
+      "spec": "Discipline",
+      "stats": {
+        "critters": 1,
+        "drinks": 1,
+        "flights": 3,
+        "food": 2,
+        "health_potions": 1,
+        "hearths": 2,
+        "killing_blows": 172,
+        "mobs": 192,
+        "quests": 59
+      },
+      "xp": 4742
+    },
     "us:pwanage-ownage": {
       "achievements": {
         "61502": "Novice Druid",
@@ -7696,54 +7802,54 @@
     "10 11 class incoming tuning": 1795549574,
     "11 11 balance faction pvp updates": 1795631469,
     "11 13 lost purchase refunds training": 1796328074,
-    "11 14 adjustment dungeon level player xp": 1796350569,
-    "11 15 adjustment dungeon level player xp": 1796350569,
+    "11 14 adjustment dungeon level player xp": 1796351469,
+    "11 15 adjustment dungeon level player xp": 1796351469,
     "11 17 2026 forever hotfixes wow": 1795148167,
-    "11 17 abuse actions blackmaw for hold": 1796350569,
+    "11 17 abuse actions blackmaw for hold": 1796351469,
     "11 19 2026 forever hotfixes wow": 1795221067,
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796350569,
-    "11 25 adjustments balance druid": 1796350569,
+    "11 25 adjustments alterac valley": 1796351469,
+    "11 25 adjustments balance druid": 1796351469,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
-    "12 2026 3 forever hotfixes wow": 1796350569,
-    "12 9 forever go live of raids warcraft world": 1796350569,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796350569,
+    "12 2026 3 forever hotfixes wow": 1796351469,
+    "12 9 forever go live of raids warcraft world": 1796351469,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796351469,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796350569,
+    "8 catching classes episode forever on podcast the up wow": 1796351469,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796350569,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796350569,
-    "a explore forever gamepad with wow": 1796350569,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796351469,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796351469,
+    "a explore forever gamepad with wow": 1796351469,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796350569,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796350569,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796350569,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796350569,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796350569,
-    "and economy exploit heuristic hold lockbox": 1796350569,
-    "and familiar feels forever new s what what wow": 1796350569,
-    "another exploit": 1796350569,
-    "azeroth forever in of return to warcraft world": 1796350569,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796351469,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796351469,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796351469,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796351469,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796351469,
+    "and economy exploit heuristic hold lockbox": 1796351469,
+    "and familiar feels forever new s what what wow": 1796351469,
+    "another exploit": 1796351469,
+    "azeroth forever in of return to warcraft world": 1796351469,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796350569,
+    "bug epic mount riding skill": 1796351469,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796350569,
-    "cost forever honor of short story the watch wow": 1796350569,
+    "catching classes forever on podcast the up watch wow": 1796351469,
+    "cost forever honor of short story the watch wow": 1796351469,
     "dungeon enough not still xp": 1795631469,
-    "dungeon increased majority the wants xp": 1796350569,
+    "dungeon increased majority the wants xp": 1796351469,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796350569,
+    "for forever get podcast raiding ready the watch wow": 1796351469,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796350569,
-    "forever live now of warcraft world": 1796350569
+    "forever guide new of player s starter to warcraft welcome world": 1796351469,
+    "forever live now of warcraft world": 1796351469
   },
   "news_started": true,
   "owners": {
@@ -7811,6 +7917,13 @@
         "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
+    "us:psalm-witch": {
+      "mounts": {
+        "26": "Striped Frostsaber",
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
     "us:runarii-lithandros": {
       "mounts": {
         "3111": "Cerulean Prideclaw",
@@ -7860,6 +7973,7 @@
       "jetcar-stormblessed": "Jetcar Stormblessed",
       "leo-orion": "Leo Orion",
       "pharaoh-nuff": "Pharaoh Nuff",
+      "psalm-witch": "Psalm Witch",
       "pwanage-ownage": "Pwanage Ownage",
       "runarii-lithandros": "Runarii Lithandros",
       "ryo-lithandros": "Ryo Lithandros",
@@ -7980,6 +8094,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 10,
+        "name": "Psalm",
+        "rank": 5,
+        "region": "us",
+        "surname": "Witch"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 21,
         "name": "Sinner",
         "rank": 4,
@@ -8001,7 +8124,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796350570,
+  "saved_at": 1796351471,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -8293,6 +8416,34 @@
           "quests": 112
         },
         "xp": 14954
+      },
+      "us:psalm-witch": {
+        "achievements": 7,
+        "clears": {},
+        "epics": [],
+        "level": 10,
+        "professions": {
+          "Cooking": 1,
+          "Engineering": 1
+        },
+        "rep": {
+          "Darnassus": 3112,
+          "Gnomeregan Exiles": 3112,
+          "Ironforge": 3112,
+          "Stormwind": 6850
+        },
+        "stats": {
+          "critters": 1,
+          "drinks": 1,
+          "flights": 3,
+          "food": 2,
+          "health_potions": 1,
+          "hearths": 2,
+          "killing_blows": 172,
+          "mobs": 192,
+          "quests": 59
+        },
+        "xp": 4742
       },
       "us:pwanage-ownage": {
         "achievements": 10,
@@ -8723,6 +8874,11 @@
         "3130"
       ],
       "us:leo-orion": [
+        "3111",
+        "3130"
+      ],
+      "us:psalm-witch": [
+        "26",
         "3111",
         "3130"
       ],
