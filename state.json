@@ -2622,6 +2622,11 @@
           "count": 1,
           "instance": "Stormwind Stockade"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -2681,12 +2686,20 @@
         "6465": {
           "name": "Robe of the Moccasin",
           "quality": "RARE"
+        },
+        "6910": {
+          "name": "Leech Pants",
+          "quality": "RARE"
+        },
+        "7001": {
+          "name": "Gravestone Scepter",
+          "quality": "RARE"
         }
       },
       "ilvl": 7,
       "last_explored": null,
-      "last_login": 1796438750000,
-      "level": 25,
+      "last_login": 1796451401000,
+      "level": 26,
       "level_at": {
         "12": 1795381268,
         "13": 1795395670,
@@ -2697,14 +2710,15 @@
         "22": 1795906869,
         "23": 1796005619,
         "24": 1796274969,
-        "25": 1796438766
+        "25": 1796438766,
+        "26": 1796452267
       },
       "professions": {
         "Alchemy": 121,
         "Cooking": 20,
         "First Aid": 66,
         "Fishing": 60,
-        "Herbalism": 138
+        "Herbalism": 139
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -2829,6 +2843,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
           "raw": 2000,
@@ -2841,7 +2860,7 @@
         },
         "Darnassus": {
           "name": "Neutral",
-          "raw": 1671,
+          "raw": 2033,
           "tier": 3
         },
         "Everlook": {
@@ -2856,7 +2875,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3635,
+          "raw": 3647,
           "tier": 4
         },
         "High Order": {
@@ -2866,7 +2885,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4196,
+          "raw": 4246,
           "tier": 4
         },
         "Kirin Tor": {
@@ -2891,25 +2910,25 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 6426,
+          "raw": 6438,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 80,
+        "critters": 81,
         "deaths": 19,
-        "drinks": 437,
+        "drinks": 465,
         "flights": 9,
-        "food": 155,
+        "food": 158,
         "health_potions": 15,
         "hearths": 16,
-        "killing_blows": 1121,
+        "killing_blows": 1183,
         "mana_potions": 16,
-        "mobs": 2522,
-        "quests": 188
+        "mobs": 2714,
+        "quests": 191
       },
-      "xp": 14307
+      "xp": 15347
     },
     "us:leo-orion": {
       "achievements": {
@@ -8111,51 +8130,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796451366,
-    "11 25 adjustments balance druid": 1796451366,
+    "11 25 adjustments alterac valley": 1796452267,
+    "11 25 adjustments balance druid": 1796452267,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796451366,
-    "12 4 7 class incoming tuning": 1796451366,
-    "12 4 issue purchase subscription": 1796451366,
-    "12 5 issue purchase subscription": 1796451366,
-    "12 9 forever go live of raids warcraft world": 1796451366,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796451366,
+    "12 2026 4 forever hotfixes wow": 1796452267,
+    "12 4 7 class incoming tuning": 1796452267,
+    "12 4 issue purchase subscription": 1796452267,
+    "12 5 issue purchase subscription": 1796452267,
+    "12 9 forever go live of raids warcraft world": 1796452267,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796452267,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796451366,
+    "8 catching classes episode forever on podcast the up wow": 1796452267,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796451366,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796451366,
-    "a explore forever gamepad with wow": 1796451366,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796452267,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796452267,
+    "a explore forever gamepad with wow": 1796452267,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796451366,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796451366,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796451366,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796451366,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796451366,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796451366,
-    "and economy exploit heuristic hold lockbox": 1796451366,
-    "and familiar feels forever new s what what wow": 1796451366,
-    "another exploit": 1796451366,
-    "azeroth forever in of return to warcraft world": 1796451366,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796452267,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796452267,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796452267,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796452267,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796452267,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796452267,
+    "and economy exploit heuristic hold lockbox": 1796452267,
+    "and familiar feels forever new s what what wow": 1796452267,
+    "another exploit": 1796452267,
+    "azeroth forever in of return to warcraft world": 1796452267,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796451366,
+    "bug epic mount riding skill": 1796452267,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796451366,
-    "cost forever honor of short story the watch wow": 1796451366,
+    "catching classes forever on podcast the up watch wow": 1796452267,
+    "cost forever honor of short story the watch wow": 1796452267,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796451366,
+    "for forever get podcast raiding ready the watch wow": 1796452267,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796451366,
-    "forever live now of warcraft world": 1796451366
+    "forever guide new of player s starter to warcraft welcome world": 1796452267,
+    "forever live now of warcraft world": 1796452267
   },
   "news_started": true,
   "owners": {
@@ -8430,7 +8449,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796451368,
+  "saved_at": 1796452270,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -9176,6 +9195,12 @@
         1796451366,
         "Blackfathom Deeps",
         "us:pharaoh-nuff",
+        1
+      ],
+      [
+        1796452267,
+        "Blackfathom Deeps",
+        "us:jetcar-stormblessed",
         1
       ]
     ],
