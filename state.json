@@ -129,7 +129,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796438155000,
+      "last_login": 1796500916000,
       "level": 40,
       "level_at": {
         "24": 1794895272,
@@ -151,8 +151,8 @@
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 247,
-        "Skinning": 251
+        "Herbalism": 253,
+        "Skinning": 253
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -242,7 +242,7 @@
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 2011,
+          "raw": 2471,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -252,7 +252,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 8252,
+          "raw": 8265,
           "tier": 4
         },
         "Everlook": {
@@ -272,7 +272,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6382,
+          "raw": 6395,
           "tier": 4
         },
         "High Order": {
@@ -282,7 +282,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8308,
+          "raw": 8358,
           "tier": 4
         },
         "Kirin Tor": {
@@ -312,7 +312,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9258,
+          "raw": 9271,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -326,17 +326,17 @@
         "critters": 31,
         "deaths": 71,
         "drinks": 27,
-        "flights": 75,
+        "flights": 78,
         "food": 37,
         "health_potions": 41,
-        "hearths": 46,
+        "hearths": 47,
         "honorable_kills": 2,
-        "killing_blows": 2951,
+        "killing_blows": 2974,
         "mana_potions": 5,
-        "mobs": 5028,
-        "quests": 398
+        "mobs": 5057,
+        "quests": 404
       },
-      "xp": 7991
+      "xp": 25239
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -1853,8 +1853,8 @@
       },
       "ilvl": 23,
       "last_explored": "Dun Morogh",
-      "last_login": 1796493930000,
-      "level": 35,
+      "last_login": 1796501445000,
+      "level": 36,
       "level_at": {
         "10": 1794895272,
         "12": 1794897066,
@@ -1871,7 +1871,8 @@
         "32": 1795674671,
         "33": 1795762870,
         "34": 1795978866,
-        "35": 1796104870
+        "35": 1796104870,
+        "36": 1796501769
       },
       "professions": {
         "Cooking": 106,
@@ -2249,49 +2250,54 @@
           "raw": 2075,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -6875,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 637,
+          "raw": 1075,
           "tier": 3
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 15918,
+          "raw": 16193,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 637,
+          "raw": 987,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 737,
+          "raw": 1087,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7385,
+          "raw": 7510,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8203,
+          "raw": 8441,
           "tier": 4
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 2142,
+          "raw": 2542,
           "tier": 3
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 637,
+          "raw": 937,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 775,
+          "raw": 1137,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -2301,26 +2307,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9060,
+          "raw": 9297,
           "tier": 5
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 183,
+        "critters": 185,
         "deaths": 39,
         "drinks": 89,
-        "flights": 40,
+        "flights": 44,
         "food": 62,
         "health_potions": 14,
-        "hearths": 19,
+        "hearths": 20,
         "honorable_kills": 110,
-        "killing_blows": 3141,
+        "killing_blows": 3152,
         "mana_potions": 1,
-        "mobs": 5408,
-        "quests": 271
+        "mobs": 5415,
+        "quests": 283
       },
-      "xp": 61574
+      "xp": 53098
     },
     "us:heretic-latterday": {
       "achievements": {
@@ -3922,11 +3928,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9624,
+        "id": 7720,
         "ilvl": null,
-        "name": "Triprunner Dungarees",
+        "name": "Whitemane's Chapeau",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -3963,6 +3969,11 @@
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
           "instance": "Gnomeregan"
+        },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -4018,6 +4029,10 @@
           "name": "Staff of Westfall",
           "quality": "RARE"
         },
+        "270081": {
+          "name": "Purified Ring",
+          "quality": "RARE"
+        },
         "270227": {
           "name": "Ephemeral Choker",
           "quality": "RARE"
@@ -4054,6 +4069,14 @@
           "name": "Band of Crimson Light",
           "quality": "RARE"
         },
+        "274613": {
+          "name": "Priestess Cloak",
+          "quality": "RARE"
+        },
+        "279878": {
+          "name": "Apprentice Sorcerer's Slacks",
+          "quality": "RARE"
+        },
         "3562": {
           "name": "Belt of Vindication",
           "quality": "RARE"
@@ -4064,6 +4087,10 @@
         },
         "7714": {
           "name": "Hypnotic Blade",
+          "quality": "RARE"
+        },
+        "7720": {
+          "name": "Whitemane's Chapeau",
           "quality": "RARE"
         },
         "7746": {
@@ -4085,8 +4112,8 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796472628000,
-      "level": 40,
+      "last_login": 1796500931000,
+      "level": 42,
       "level_at": {
         "17": 1794274699,
         "18": 1794283267,
@@ -4109,14 +4136,15 @@
         "37": 1795977070,
         "38": 1796041870,
         "39": 1796177771,
-        "40": 1796472966
+        "40": 1796472966,
+        "42": 1796501769
       },
       "professions": {
         "Alchemy": 245,
         "Cooking": 196,
-        "First Aid": 231,
+        "First Aid": 236,
         "Fishing": 115,
-        "Herbalism": 258
+        "Herbalism": 263
       },
       "race": "Night Elf",
       "raids": {},
@@ -4528,17 +4556,17 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2075,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10150,
+          "raw": -10400,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1520,
+          "raw": 1970,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -4553,17 +4581,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17256,
+          "raw": 17500,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1085,
+          "raw": 1435,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1185,
+          "raw": 1535,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -4572,19 +4600,19 @@
           "tier": 3
         },
         "Gnomeregan Exiles": {
-          "name": "Friendly",
-          "raw": 8857,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9101,
+          "tier": 5
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8656,
+          "raw": 8900,
           "tier": 4
         },
         "Kirin Tor": {
-          "name": "Neutral",
-          "raw": 2458,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3058,
+          "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Neutral",
@@ -4593,37 +4621,37 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1085,
+          "raw": 1385,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1235,
+          "raw": 1585,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12645,
+          "raw": 13620,
           "tier": 5
         }
       },
       "role": "Healer",
       "spec": "Feral Combat",
       "stats": {
-        "critters": 77,
-        "deaths": 60,
-        "drinks": 155,
-        "flights": 95,
+        "critters": 142,
+        "deaths": 61,
+        "drinks": 170,
+        "flights": 100,
         "food": 87,
-        "health_potions": 86,
-        "hearths": 37,
+        "health_potions": 87,
+        "hearths": 41,
         "honorable_kills": 5,
-        "killing_blows": 1737,
-        "mana_potions": 70,
-        "mobs": 5420,
-        "quests": 414
+        "killing_blows": 1749,
+        "mana_potions": 74,
+        "mobs": 6136,
+        "quests": 431
       },
-      "xp": 28159
+      "xp": 428
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -8080,7 +8108,8 @@
           "us:pwanage-ownage"
         ],
         "Razorfen Downs": [
-          "us:steel-appeal"
+          "us:steel-appeal",
+          "us:pwanage-ownage"
         ],
         "Razorfen Kraul": [
           "us:steel-appeal"
@@ -8110,7 +8139,8 @@
     "firsts_pending": {
       "dungeon|Razorfen Downs": {
         "keys": [
-          "us:steel-appeal"
+          "us:steel-appeal",
+          "us:pwanage-ownage"
         ],
         "kind": "dungeon",
         "since": 1796500869,
@@ -8199,51 +8229,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796500869,
-    "11 25 adjustments balance druid": 1796500869,
+    "11 25 adjustments alterac valley": 1796501769,
+    "11 25 adjustments balance druid": 1796501769,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796500869,
-    "12 4 7 class incoming tuning": 1796500869,
-    "12 4 issue purchase subscription": 1796500869,
-    "12 5 issue purchase subscription": 1796500869,
-    "12 9 forever go live of raids warcraft world": 1796500869,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796500869,
+    "12 2026 4 forever hotfixes wow": 1796501769,
+    "12 4 7 class incoming tuning": 1796501769,
+    "12 4 issue purchase subscription": 1796501769,
+    "12 5 issue purchase subscription": 1796501769,
+    "12 9 forever go live of raids warcraft world": 1796501769,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796501769,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796500869,
+    "8 catching classes episode forever on podcast the up wow": 1796501769,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796500869,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796500869,
-    "a explore forever gamepad with wow": 1796500869,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796501769,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796501769,
+    "a explore forever gamepad with wow": 1796501769,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796500869,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796500869,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796500869,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796500869,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796500869,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796500869,
-    "and economy exploit heuristic hold lockbox": 1796500869,
-    "and familiar feels forever new s what what wow": 1796500869,
-    "another exploit": 1796500869,
-    "azeroth forever in of return to warcraft world": 1796500869,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796501769,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796501769,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796501769,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796501769,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796501769,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796501769,
+    "and economy exploit heuristic hold lockbox": 1796501769,
+    "and familiar feels forever new s what what wow": 1796501769,
+    "another exploit": 1796501769,
+    "azeroth forever in of return to warcraft world": 1796501769,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796500869,
+    "bug epic mount riding skill": 1796501769,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796500869,
-    "cost forever honor of short story the watch wow": 1796500869,
+    "catching classes forever on podcast the up watch wow": 1796501769,
+    "cost forever honor of short story the watch wow": 1796501769,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796500869,
+    "for forever get podcast raiding ready the watch wow": 1796501769,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796500869,
-    "forever live now of warcraft world": 1796500869
+    "forever guide new of player s starter to warcraft welcome world": 1796501769,
+    "forever live now of warcraft world": 1796501769
   },
   "news_started": true,
   "owners": {
@@ -8518,7 +8548,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796500871,
+  "saved_at": 1796501771,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -9282,6 +9312,12 @@
         1796500869,
         "Razorfen Downs",
         "us:steel-appeal",
+        1
+      ],
+      [
+        1796501769,
+        "Razorfen Downs",
+        "us:pwanage-ownage",
         1
       ]
     ],
