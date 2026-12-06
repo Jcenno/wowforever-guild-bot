@@ -2455,8 +2455,8 @@
       },
       "ilvl": 3,
       "last_explored": "Duskwood",
-      "last_login": 1796597074000,
-      "level": 27,
+      "last_login": 1796599219000,
+      "level": 28,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -2472,14 +2472,15 @@
         "24": 1796015770,
         "25": 1796442369,
         "26": 1796456773,
-        "27": 1796536870
+        "27": 1796536870,
+        "28": 1796599867
       },
       "professions": {
         "Cooking": 23,
         "First Aid": 38,
         "Fishing": 41,
-        "Mining": 120,
-        "Skinning": 187
+        "Mining": 123,
+        "Skinning": 188
       },
       "race": "Dwarf",
       "raids": {},
@@ -2518,6 +2519,10 @@
           {
             "id": 52641,
             "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -2581,7 +2586,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4851,
+          "raw": 5076,
           "tier": 4
         },
         "Everlook": {
@@ -2595,13 +2600,13 @@
           "tier": 3
         },
         "Gnomeregan Exiles": {
-          "name": "Friendly",
-          "raw": 8798,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9023,
+          "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11411,
+          "raw": 11636,
           "tier": 5
         },
         "Powderfuse": {
@@ -2616,7 +2621,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 6871,
+          "raw": 7171,
           "tier": 4
         }
       },
@@ -2625,16 +2630,16 @@
         "critters": 174,
         "deaths": 23,
         "drinks": 175,
-        "flights": 26,
+        "flights": 27,
         "food": 45,
         "health_potions": 3,
         "hearths": 11,
-        "killing_blows": 1623,
+        "killing_blows": 1625,
         "mana_potions": 5,
-        "mobs": 3166,
-        "quests": 202
+        "mobs": 3168,
+        "quests": 206
       },
-      "xp": 35263
+      "xp": 2947
     },
     "us:jetcar-stormblessed": {
       "achievements": {
@@ -5812,6 +5817,7 @@
         "62031": "Novice Spelunker",
         "627": "Explore Dun Morogh",
         "776": "Explore Elwynn Forest",
+        "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil"
@@ -5866,8 +5872,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Elwynn Forest",
-      "last_login": 1796531381000,
+      "last_explored": "Duskwood",
+      "last_login": 1796599304000,
       "level": 21,
       "level_at": {
         "13": 1795918570,
@@ -8282,51 +8288,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796598971,
-    "11 25 adjustments balance druid": 1796598971,
+    "11 25 adjustments alterac valley": 1796599867,
+    "11 25 adjustments balance druid": 1796599867,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796598971,
-    "12 4 7 class incoming tuning": 1796598971,
-    "12 4 issue purchase subscription": 1796598971,
-    "12 5 issue purchase subscription": 1796598971,
-    "12 9 forever go live of raids warcraft world": 1796598971,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796598971,
+    "12 2026 4 forever hotfixes wow": 1796599867,
+    "12 4 7 class incoming tuning": 1796599867,
+    "12 4 issue purchase subscription": 1796599867,
+    "12 5 issue purchase subscription": 1796599867,
+    "12 9 forever go live of raids warcraft world": 1796599867,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796599867,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796598971,
+    "8 catching classes episode forever on podcast the up wow": 1796599867,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796598971,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796598971,
-    "a explore forever gamepad with wow": 1796598971,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796599867,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796599867,
+    "a explore forever gamepad with wow": 1796599867,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796598971,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796598971,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796598971,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796598971,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796598971,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796598971,
-    "and economy exploit heuristic hold lockbox": 1796598971,
-    "and familiar feels forever new s what what wow": 1796598971,
-    "another exploit": 1796598971,
-    "azeroth forever in of return to warcraft world": 1796598971,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796599867,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796599867,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796599867,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796599867,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796599867,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796599867,
+    "and economy exploit heuristic hold lockbox": 1796599867,
+    "and familiar feels forever new s what what wow": 1796599867,
+    "another exploit": 1796599867,
+    "azeroth forever in of return to warcraft world": 1796599867,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796598971,
+    "bug epic mount riding skill": 1796599867,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796598971,
-    "cost forever honor of short story the watch wow": 1796598971,
+    "catching classes forever on podcast the up watch wow": 1796599867,
+    "cost forever honor of short story the watch wow": 1796599867,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796598971,
+    "for forever get podcast raiding ready the watch wow": 1796599867,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796598971,
-    "forever live now of warcraft world": 1796598971
+    "forever guide new of player s starter to warcraft welcome world": 1796599867,
+    "forever live now of warcraft world": 1796599867
   },
   "news_started": true,
   "owners": {
@@ -8601,7 +8607,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796598972,
+  "saved_at": 1796599868,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
