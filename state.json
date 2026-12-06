@@ -3946,9 +3946,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 7720,
+        "id": 275002,
         "ilvl": null,
-        "name": "Whitemane's Chapeau",
+        "name": "War Handler's Gaze",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -4095,6 +4095,10 @@
           "name": "Priestess Cloak",
           "quality": "RARE"
         },
+        "275002": {
+          "name": "War Handler's Gaze",
+          "quality": "RARE"
+        },
         "279878": {
           "name": "Apprentice Sorcerer's Slacks",
           "quality": "RARE"
@@ -4134,7 +4138,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796568339000,
+      "last_login": 1796580197000,
       "level": 43,
       "level_at": {
         "17": 1794274699,
@@ -4163,11 +4167,11 @@
         "43": 1796568368
       },
       "professions": {
-        "Alchemy": 252,
-        "Cooking": 196,
+        "Alchemy": 256,
+        "Cooking": 206,
         "First Aid": 236,
         "Fishing": 115,
-        "Herbalism": 264
+        "Herbalism": 265
       },
       "race": "Night Elf",
       "raids": {},
@@ -4593,9 +4597,9 @@
           "tier": 3
         },
         "Brotherhood of the Horse": {
-          "name": "Neutral",
-          "raw": 2541,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3191,
+          "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
@@ -4659,22 +4663,22 @@
         }
       },
       "role": "Healer",
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
-        "critters": 142,
+        "critters": 143,
         "deaths": 66,
         "drinks": 190,
-        "flights": 103,
+        "flights": 105,
         "food": 96,
         "health_potions": 95,
-        "hearths": 44,
+        "hearths": 45,
         "honorable_kills": 5,
-        "killing_blows": 1872,
+        "killing_blows": 1886,
         "mana_potions": 77,
-        "mobs": 6553,
-        "quests": 451
+        "mobs": 6569,
+        "quests": 459
       },
-      "xp": 10820
+      "xp": 62314
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -6508,6 +6512,10 @@
           "name": "Knucklebound Thimble",
           "quality": "RARE"
         },
+        "279852": {
+          "name": "Rock on Stick",
+          "quality": "RARE"
+        },
         "279881": {
           "name": "Intrepid Explorer's Chainmail",
           "quality": "RARE"
@@ -6615,7 +6623,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796574020000,
+      "last_login": 1796580938000,
       "level": 44,
       "level_at": {
         "10": 1794152175,
@@ -7242,12 +7250,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1804,
+          "raw": 1809,
           "tier": 3
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 1571,
+          "raw": 1871,
           "tier": 3
         },
         "Darnassus": {
@@ -7257,12 +7265,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1498,
+          "raw": 1503,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1598,
+          "raw": 1603,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -7292,12 +7300,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1448,
+          "raw": 1458,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1941,
+          "raw": 1946,
           "tier": 3
         },
         "Stormwind": {
@@ -7308,19 +7316,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 289,
+        "critters": 290,
         "deaths": 43,
         "drinks": 21,
-        "flights": 211,
+        "flights": 212,
         "food": 267,
         "health_potions": 59,
-        "hearths": 124,
+        "hearths": 125,
         "honorable_kills": 5,
-        "killing_blows": 4775,
-        "mobs": 11183,
-        "quests": 429
+        "killing_blows": 4777,
+        "mobs": 11197,
+        "quests": 434
       },
-      "xp": 14376
+      "xp": 45661
     },
     "us:whizz-aard": {
       "achievements": {
@@ -8278,51 +8286,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796580069,
-    "11 25 adjustments balance druid": 1796580069,
+    "11 25 adjustments alterac valley": 1796580969,
+    "11 25 adjustments balance druid": 1796580969,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796580069,
-    "12 4 7 class incoming tuning": 1796580069,
-    "12 4 issue purchase subscription": 1796580069,
-    "12 5 issue purchase subscription": 1796580069,
-    "12 9 forever go live of raids warcraft world": 1796580069,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796580069,
+    "12 2026 4 forever hotfixes wow": 1796580969,
+    "12 4 7 class incoming tuning": 1796580969,
+    "12 4 issue purchase subscription": 1796580969,
+    "12 5 issue purchase subscription": 1796580969,
+    "12 9 forever go live of raids warcraft world": 1796580969,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796580969,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796580069,
+    "8 catching classes episode forever on podcast the up wow": 1796580969,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796580069,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796580069,
-    "a explore forever gamepad with wow": 1796580069,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796580969,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796580969,
+    "a explore forever gamepad with wow": 1796580969,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796580069,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796580069,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796580069,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796580069,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796580069,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796580069,
-    "and economy exploit heuristic hold lockbox": 1796580069,
-    "and familiar feels forever new s what what wow": 1796580069,
-    "another exploit": 1796580069,
-    "azeroth forever in of return to warcraft world": 1796580069,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796580969,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796580969,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796580969,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796580969,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796580969,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796580969,
+    "and economy exploit heuristic hold lockbox": 1796580969,
+    "and familiar feels forever new s what what wow": 1796580969,
+    "another exploit": 1796580969,
+    "azeroth forever in of return to warcraft world": 1796580969,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796580069,
+    "bug epic mount riding skill": 1796580969,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796580069,
-    "cost forever honor of short story the watch wow": 1796580069,
+    "catching classes forever on podcast the up watch wow": 1796580969,
+    "cost forever honor of short story the watch wow": 1796580969,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796580069,
+    "for forever get podcast raiding ready the watch wow": 1796580969,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796580069,
-    "forever live now of warcraft world": 1796580069
+    "forever guide new of player s starter to warcraft welcome world": 1796580969,
+    "forever live now of warcraft world": 1796580969
   },
   "news_started": true,
   "owners": {
@@ -8597,7 +8605,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796580071,
+  "saved_at": 1796580970,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
