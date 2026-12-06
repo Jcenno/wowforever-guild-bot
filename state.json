@@ -26,6 +26,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -60,6 +65,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Druid",
@@ -118,6 +128,10 @@
           "name": "Black Wolf Bracers",
           "quality": "RARE"
         },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
+        },
         "7746": {
           "name": "Explorers' League Commendation",
           "quality": "RARE"
@@ -129,7 +143,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796533674000,
+      "last_login": 1796536134000,
       "level": 40,
       "level_at": {
         "24": 1794895272,
@@ -323,20 +337,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 31,
-        "deaths": 71,
-        "drinks": 27,
+        "critters": 33,
+        "deaths": 72,
+        "drinks": 29,
         "flights": 78,
         "food": 37,
         "health_potions": 41,
-        "hearths": 47,
+        "hearths": 48,
         "honorable_kills": 2,
-        "killing_blows": 2974,
+        "killing_blows": 2986,
         "mana_potions": 5,
-        "mobs": 5057,
+        "mobs": 5127,
         "quests": 404
       },
-      "xp": 25239
+      "xp": 34636
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -2335,6 +2349,7 @@
         "62031": "Novice Spelunker",
         "627": "Explore Dun Morogh",
         "776": "Explore Elwynn Forest",
+        "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil"
@@ -2437,9 +2452,9 @@
         }
       },
       "ilvl": 3,
-      "last_explored": "Dun Morogh",
-      "last_login": 1796502193000,
-      "level": 26,
+      "last_explored": "Duskwood",
+      "last_login": 1796536292000,
+      "level": 27,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -2454,14 +2469,15 @@
         "23": 1796006770,
         "24": 1796015770,
         "25": 1796442369,
-        "26": 1796456773
+        "26": 1796456773,
+        "27": 1796536870
       },
       "professions": {
         "Cooking": 23,
         "First Aid": 38,
         "Fishing": 41,
         "Mining": 118,
-        "Skinning": 162
+        "Skinning": 186
       },
       "race": "Dwarf",
       "raids": {},
@@ -2563,7 +2579,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4688,
+          "raw": 4795,
           "tier": 4
         },
         "Everlook": {
@@ -2578,12 +2594,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8636,
+          "raw": 8742,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11248,
+          "raw": 11355,
           "tier": 5
         },
         "Powderfuse": {
@@ -2598,7 +2614,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 6221,
+          "raw": 6646,
           "tier": 4
         }
       },
@@ -2606,17 +2622,17 @@
       "stats": {
         "critters": 172,
         "deaths": 23,
-        "drinks": 166,
+        "drinks": 173,
         "flights": 25,
         "food": 45,
         "health_potions": 3,
-        "hearths": 9,
-        "killing_blows": 1537,
+        "hearths": 10,
+        "killing_blows": 1591,
         "mana_potions": 5,
-        "mobs": 2955,
-        "quests": 185
+        "mobs": 3098,
+        "quests": 194
       },
-      "xp": 28458
+      "xp": 18258
     },
     "us:jetcar-stormblessed": {
       "achievements": {
@@ -2727,7 +2743,7 @@
       },
       "ilvl": 7,
       "last_explored": null,
-      "last_login": 1796530025000,
+      "last_login": 1796536139000,
       "level": 27,
       "level_at": {
         "12": 1795381268,
@@ -2748,7 +2764,7 @@
         "Cooking": 20,
         "First Aid": 66,
         "Fishing": 60,
-        "Herbalism": 154
+        "Herbalism": 156
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -2910,7 +2926,7 @@
         },
         "Darnassus": {
           "name": "Neutral",
-          "raw": 2165,
+          "raw": 2240,
           "tier": 3
         },
         "Everlook": {
@@ -2925,7 +2941,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3778,
+          "raw": 3853,
           "tier": 4
         },
         "High Order": {
@@ -2935,7 +2951,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4377,
+          "raw": 4452,
           "tier": 4
         },
         "Kirin Tor": {
@@ -2960,7 +2976,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 6963,
+          "raw": 7263,
           "tier": 4
         }
       },
@@ -2968,17 +2984,17 @@
       "stats": {
         "critters": 82,
         "deaths": 19,
-        "drinks": 478,
+        "drinks": 488,
         "flights": 9,
-        "food": 164,
+        "food": 168,
         "health_potions": 16,
-        "hearths": 18,
-        "killing_blows": 1258,
+        "hearths": 19,
+        "killing_blows": 1312,
         "mana_potions": 16,
-        "mobs": 2836,
-        "quests": 206
+        "mobs": 2980,
+        "quests": 211
       },
-      "xp": 7379
+      "xp": 27620
     },
     "us:leo-orion": {
       "achievements": {
@@ -8244,51 +8260,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796535969,
-    "11 25 adjustments balance druid": 1796535969,
+    "11 25 adjustments alterac valley": 1796536870,
+    "11 25 adjustments balance druid": 1796536870,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796535969,
-    "12 4 7 class incoming tuning": 1796535969,
-    "12 4 issue purchase subscription": 1796535969,
-    "12 5 issue purchase subscription": 1796535969,
-    "12 9 forever go live of raids warcraft world": 1796535969,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796535969,
+    "12 2026 4 forever hotfixes wow": 1796536870,
+    "12 4 7 class incoming tuning": 1796536870,
+    "12 4 issue purchase subscription": 1796536870,
+    "12 5 issue purchase subscription": 1796536870,
+    "12 9 forever go live of raids warcraft world": 1796536870,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796536870,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796535969,
+    "8 catching classes episode forever on podcast the up wow": 1796536870,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796535969,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796535969,
-    "a explore forever gamepad with wow": 1796535969,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796536870,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796536870,
+    "a explore forever gamepad with wow": 1796536870,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796535969,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796535969,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796535969,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796535969,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796535969,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796535969,
-    "and economy exploit heuristic hold lockbox": 1796535969,
-    "and familiar feels forever new s what what wow": 1796535969,
-    "another exploit": 1796535969,
-    "azeroth forever in of return to warcraft world": 1796535969,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796536870,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796536870,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796536870,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796536870,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796536870,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796536870,
+    "and economy exploit heuristic hold lockbox": 1796536870,
+    "and familiar feels forever new s what what wow": 1796536870,
+    "another exploit": 1796536870,
+    "azeroth forever in of return to warcraft world": 1796536870,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796535969,
+    "bug epic mount riding skill": 1796536870,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796535969,
-    "cost forever honor of short story the watch wow": 1796535969,
+    "catching classes forever on podcast the up watch wow": 1796536870,
+    "cost forever honor of short story the watch wow": 1796536870,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796535969,
+    "for forever get podcast raiding ready the watch wow": 1796536870,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796535969,
-    "forever live now of warcraft world": 1796535969
+    "forever guide new of player s starter to warcraft welcome world": 1796536870,
+    "forever live now of warcraft world": 1796536870
   },
   "news_started": true,
   "owners": {
@@ -8563,7 +8579,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796535970,
+  "saved_at": 1796536871,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -9333,6 +9349,12 @@
         1796501769,
         "Razorfen Downs",
         "us:pwanage-ownage",
+        1
+      ],
+      [
+        1796536870,
+        "Scarlet Monastery: Cathedral",
+        "us:aeri-moonglow",
         1
       ]
     ],
