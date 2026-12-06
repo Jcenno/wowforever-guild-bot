@@ -143,7 +143,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796536134000,
+      "last_login": 1796537430000,
       "level": 40,
       "level_at": {
         "24": 1794895272,
@@ -266,7 +266,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 8265,
+          "raw": 8315,
           "tier": 4
         },
         "Everlook": {
@@ -286,7 +286,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6395,
+          "raw": 6445,
           "tier": 4
         },
         "High Order": {
@@ -296,7 +296,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8358,
+          "raw": 8408,
           "tier": 4
         },
         "Kirin Tor": {
@@ -326,7 +326,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9271,
+          "raw": 9471,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -348,9 +348,9 @@
         "killing_blows": 2986,
         "mana_potions": 5,
         "mobs": 5127,
-        "quests": 404
+        "quests": 405
       },
-      "xp": 34636
+      "xp": 49936
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -1727,6 +1727,7 @@
         "62031": "Novice Spelunker",
         "627": "Explore Dun Morogh",
         "776": "Explore Elwynn Forest",
+        "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil"
@@ -1866,8 +1867,8 @@
         }
       },
       "ilvl": 23,
-      "last_explored": "Dun Morogh",
-      "last_login": 1796502363000,
+      "last_explored": "Duskwood",
+      "last_login": 1796537512000,
       "level": 36,
       "level_at": {
         "10": 1794895272,
@@ -2333,7 +2334,7 @@
         "flights": 44,
         "food": 62,
         "health_potions": 14,
-        "hearths": 20,
+        "hearths": 21,
         "honorable_kills": 110,
         "killing_blows": 3152,
         "mana_potions": 1,
@@ -8260,51 +8261,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796536870,
-    "11 25 adjustments balance druid": 1796536870,
+    "11 25 adjustments alterac valley": 1796537770,
+    "11 25 adjustments balance druid": 1796537770,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796536870,
-    "12 4 7 class incoming tuning": 1796536870,
-    "12 4 issue purchase subscription": 1796536870,
-    "12 5 issue purchase subscription": 1796536870,
-    "12 9 forever go live of raids warcraft world": 1796536870,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796536870,
+    "12 2026 4 forever hotfixes wow": 1796537770,
+    "12 4 7 class incoming tuning": 1796537770,
+    "12 4 issue purchase subscription": 1796537770,
+    "12 5 issue purchase subscription": 1796537770,
+    "12 9 forever go live of raids warcraft world": 1796537770,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796537770,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796536870,
+    "8 catching classes episode forever on podcast the up wow": 1796537770,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796536870,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796536870,
-    "a explore forever gamepad with wow": 1796536870,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796537770,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796537770,
+    "a explore forever gamepad with wow": 1796537770,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796536870,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796536870,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796536870,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796536870,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796536870,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796536870,
-    "and economy exploit heuristic hold lockbox": 1796536870,
-    "and familiar feels forever new s what what wow": 1796536870,
-    "another exploit": 1796536870,
-    "azeroth forever in of return to warcraft world": 1796536870,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796537770,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796537770,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796537770,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796537770,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796537770,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796537770,
+    "and economy exploit heuristic hold lockbox": 1796537770,
+    "and familiar feels forever new s what what wow": 1796537770,
+    "another exploit": 1796537770,
+    "azeroth forever in of return to warcraft world": 1796537770,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796536870,
+    "bug epic mount riding skill": 1796537770,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796536870,
-    "cost forever honor of short story the watch wow": 1796536870,
+    "catching classes forever on podcast the up watch wow": 1796537770,
+    "cost forever honor of short story the watch wow": 1796537770,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796536870,
+    "for forever get podcast raiding ready the watch wow": 1796537770,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796536870,
-    "forever live now of warcraft world": 1796536870
+    "forever guide new of player s starter to warcraft welcome world": 1796537770,
+    "forever live now of warcraft world": 1796537770
   },
   "news_started": true,
   "owners": {
@@ -8441,7 +8442,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 42,
+        "level": 43,
         "name": "Steel",
         "rank": 0,
         "region": "us",
@@ -8477,7 +8478,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 40,
+        "level": 42,
         "name": "Pwanage",
         "rank": 2,
         "region": "us",
@@ -8522,7 +8523,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 35,
+        "level": 36,
         "name": "Devil",
         "rank": 2,
         "region": "us",
@@ -8531,7 +8532,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 26,
+        "level": 27,
         "name": "Jetcar",
         "rank": 1,
         "region": "us",
@@ -8540,7 +8541,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 26,
+        "level": 27,
         "name": "Heretic",
         "rank": 3,
         "region": "us",
@@ -8579,7 +8580,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796536871,
+  "saved_at": 1796537771,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
