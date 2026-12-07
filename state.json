@@ -8289,51 +8289,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796604369,
-    "11 25 adjustments balance druid": 1796604369,
+    "11 25 adjustments alterac valley": 1796605273,
+    "11 25 adjustments balance druid": 1796605273,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796604369,
-    "12 4 7 class incoming tuning": 1796604369,
-    "12 4 issue purchase subscription": 1796604369,
-    "12 5 issue purchase subscription": 1796604369,
-    "12 9 forever go live of raids warcraft world": 1796604369,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796604369,
+    "12 2026 4 forever hotfixes wow": 1796605273,
+    "12 4 7 class incoming tuning": 1796605273,
+    "12 4 issue purchase subscription": 1796605273,
+    "12 5 issue purchase subscription": 1796605273,
+    "12 9 forever go live of raids warcraft world": 1796605273,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796605273,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796604369,
+    "8 catching classes episode forever on podcast the up wow": 1796605273,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796604369,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796604369,
-    "a explore forever gamepad with wow": 1796604369,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796605273,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796605273,
+    "a explore forever gamepad with wow": 1796605273,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796604369,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796604369,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796604369,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796604369,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796604369,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796604369,
-    "and economy exploit heuristic hold lockbox": 1796604369,
-    "and familiar feels forever new s what what wow": 1796604369,
-    "another exploit": 1796604369,
-    "azeroth forever in of return to warcraft world": 1796604369,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796605273,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796605273,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796605273,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796605273,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796605273,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796605273,
+    "and economy exploit heuristic hold lockbox": 1796605273,
+    "and familiar feels forever new s what what wow": 1796605273,
+    "another exploit": 1796605273,
+    "azeroth forever in of return to warcraft world": 1796605273,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796604369,
+    "bug epic mount riding skill": 1796605273,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796604369,
-    "cost forever honor of short story the watch wow": 1796604369,
+    "catching classes forever on podcast the up watch wow": 1796605273,
+    "cost forever honor of short story the watch wow": 1796605273,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796604369,
+    "for forever get podcast raiding ready the watch wow": 1796605273,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796604369,
-    "forever live now of warcraft world": 1796604369
+    "forever guide new of player s starter to warcraft welcome world": 1796605273,
+    "forever live now of warcraft world": 1796605273
   },
   "news_started": true,
   "owners": {
@@ -8608,60 +8608,66 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796604371,
+  "saved_at": 1796605274,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {
           "Blackfathom Deeps": 2,
           "Gnomeregan": 1,
           "Hall of Thanes": 1,
+          "Razorfen Kraul": 1,
+          "Scarlet Monastery: Cathedral": 1,
           "Shadowfang Keep": 1,
           "The Stockade": 3
         },
         "epics": [],
-        "level": 36,
+        "level": 41,
         "professions": {
           "Cooking": 29,
-          "Herbalism": 232,
-          "Skinning": 235
+          "Herbalism": 258,
+          "Skinning": 255
         },
         "rep": {
           "Argent Dawn": 700,
           "Azeroth Commerce Authority": 2075,
-          "Booty Bay": 500,
+          "Booty Bay": 838,
+          "Brotherhood of the Horse": 2571,
           "Cenarion Circle": 2885,
-          "Darnassus": 7827,
-          "Everlook": 500,
-          "Gadgetzan": 600,
-          "Gnomeregan Exiles": 6182,
+          "Darnassus": 8427,
+          "Everlook": 838,
+          "Gadgetzan": 938,
+          "Gelkis Clan Centaur": 2040,
+          "Gnomeregan Exiles": 6557,
           "High Order": 5885,
-          "Ironforge": 7921,
-          "Kirin Tor": 5522,
+          "Ironforge": 8521,
+          "Kirin Tor": 5822,
+          "Magram Clan Centaur": 1800,
           "Nightclaw Druids": 5700,
-          "Powderfuse": 500,
-          "Ratchet": 501,
-          "Stormwind": 8871,
+          "Powderfuse": 1100,
+          "Ratchet": 913,
+          "Stormwind": 9921,
           "Wildhammer Clan": 0
         },
         "stats": {
-          "critters": 31,
-          "deaths": 60,
-          "drinks": 18,
-          "flights": 64,
-          "food": 21,
-          "health_potions": 25,
-          "hearths": 41,
-          "killing_blows": 2438,
-          "mana_potions": 4,
-          "mobs": 4209,
-          "quests": 341
+          "critters": 42,
+          "deaths": 73,
+          "drinks": 30,
+          "flights": 85,
+          "food": 40,
+          "health_potions": 41,
+          "hearths": 50,
+          "honorable_kills": 2,
+          "killing_blows": 3203,
+          "mana_potions": 5,
+          "mobs": 5521,
+          "quests": 416
         },
-        "xp": 41753
+        "xp": 18401
       },
       "us:alondaar-lithandros": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {},
         "epics": [],
         "level": 14,
@@ -8694,146 +8700,157 @@
         "xp": 5499
       },
       "us:devil-latterday": {
-        "achievements": 7,
+        "achievements": 9,
         "clears": {
           "Blackfathom Deeps": 2,
           "Gnomeregan": 1,
           "Hall of Thanes": 1,
+          "Razorfen Kraul": 1,
           "Ruins of Lordaeron": 1,
           "Scarlet Monastery: Cathedral": 1,
           "Shadowfang Keep": 1,
           "The Stockade": 1
         },
         "epics": [],
-        "level": 34,
+        "level": 36,
         "professions": {
-          "Cooking": 96,
+          "Cooking": 106,
           "First Aid": 150,
           "Fishing": 40,
           "Leatherworking": 100,
-          "Skinning": 221
+          "Skinning": 228
         },
         "rep": {
           "Argent Dawn": 700,
-          "Azeroth Commerce Authority": 2000,
-          "Darnassus": 15881,
-          "Gadgetzan": 600,
-          "Gnomeregan Exiles": 7272,
-          "Ironforge": 8128,
-          "Kirin Tor": 2142,
+          "Azeroth Commerce Authority": 2075,
+          "Bloodsail Buccaneers": -6875,
+          "Booty Bay": 1075,
+          "Darnassus": 16193,
+          "Everlook": 987,
+          "Gadgetzan": 1087,
+          "Gnomeregan Exiles": 7510,
+          "Ironforge": 8441,
+          "Kirin Tor": 2542,
+          "Powderfuse": 937,
+          "Ratchet": 1137,
           "Silverwing Sentinels": 150,
-          "Stormwind": 9022
+          "Stormwind": 9297
         },
         "stats": {
-          "critters": 138,
-          "deaths": 38,
-          "drinks": 57,
-          "flights": 36,
-          "food": 59,
+          "critters": 185,
+          "deaths": 39,
+          "drinks": 89,
+          "flights": 45,
+          "food": 62,
           "health_potions": 14,
-          "hearths": 17,
+          "hearths": 22,
           "honorable_kills": 110,
-          "killing_blows": 2825,
+          "killing_blows": 3156,
           "mana_potions": 1,
-          "mobs": 4783,
-          "quests": 253
+          "mobs": 5417,
+          "quests": 283
         },
-        "xp": 4727
+        "xp": 53854
       },
       "us:heretic-latterday": {
-        "achievements": 7,
+        "achievements": 9,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Hall of Thanes": 2,
           "Shadowfang Keep": 1,
-          "The Deadmines": 2,
+          "The Deadmines": 3,
           "Wailing Caverns": 2
         },
         "epics": [],
-        "level": 23,
+        "level": 28,
         "professions": {
           "Cooking": 23,
           "First Aid": 38,
-          "Fishing": 20,
-          "Mining": 112,
-          "Skinning": 121
+          "Fishing": 41,
+          "Mining": 123,
+          "Skinning": 188
         },
         "rep": {
+          "Argent Dawn": 350,
           "Azeroth Commerce Authority": 2000,
           "Booty Bay": 625,
-          "Darnassus": 4245,
+          "Darnassus": 5076,
           "Everlook": 625,
           "Gadgetzan": 725,
-          "Gnomeregan Exiles": 8342,
-          "Ironforge": 10955,
+          "Gnomeregan Exiles": 9023,
+          "Ironforge": 11636,
           "Powderfuse": 625,
           "Ratchet": 750,
-          "Stormwind": 5021
+          "Stormwind": 7171
         },
         "stats": {
-          "critters": 164,
-          "deaths": 20,
-          "drinks": 131,
-          "flights": 16,
-          "food": 34,
-          "health_potions": 2,
-          "hearths": 5,
-          "killing_blows": 1192,
-          "mana_potions": 1,
-          "mobs": 2239,
-          "quests": 149
+          "critters": 174,
+          "deaths": 23,
+          "drinks": 175,
+          "flights": 27,
+          "food": 45,
+          "health_potions": 3,
+          "hearths": 11,
+          "killing_blows": 1625,
+          "mana_potions": 5,
+          "mobs": 3168,
+          "quests": 206
         },
-        "xp": 25294
+        "xp": 2947
       },
       "us:jetcar-stormblessed": {
-        "achievements": 0,
+        "achievements": 1,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Hall of Thanes": 2,
+          "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 2,
           "The Deadmines": 2,
           "The Stockade": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 23,
+        "level": 27,
         "professions": {
-          "Alchemy": 84,
+          "Alchemy": 133,
           "Cooking": 20,
           "First Aid": 66,
           "Fishing": 60,
-          "Herbalism": 123
+          "Herbalism": 156
         },
         "rep": {
+          "Argent Dawn": 550,
           "Azeroth Commerce Authority": 2000,
           "Booty Bay": 625,
-          "Darnassus": 1240,
+          "Darnassus": 2240,
           "Everlook": 625,
           "Gadgetzan": 725,
-          "Gnomeregan Exiles": 3166,
+          "Gnomeregan Exiles": 3853,
           "High Order": 5860,
-          "Ironforge": 3840,
-          "Kirin Tor": 3100,
+          "Ironforge": 4452,
+          "Kirin Tor": 3200,
           "Nightclaw Druids": 5100,
           "Powderfuse": 625,
           "Ratchet": 750,
-          "Stormwind": 5688
+          "Stormwind": 7263
         },
         "stats": {
-          "critters": 78,
-          "deaths": 18,
-          "drinks": 403,
-          "flights": 7,
-          "food": 135,
-          "health_potions": 13,
-          "hearths": 13,
-          "killing_blows": 996,
-          "mana_potions": 15,
-          "mobs": 2227,
-          "quests": 162
+          "critters": 82,
+          "deaths": 19,
+          "drinks": 488,
+          "flights": 9,
+          "food": 168,
+          "health_potions": 16,
+          "hearths": 19,
+          "killing_blows": 1312,
+          "mana_potions": 16,
+          "mobs": 2980,
+          "quests": 211
         },
-        "xp": 11750
+        "xp": 27620
       },
       "us:leo-orion": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {},
         "epics": [],
         "level": 10,
@@ -8860,80 +8877,90 @@
         "xp": 1829
       },
       "us:pharaoh-nuff": {
-        "achievements": 7,
+        "achievements": 9,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Hall of Thanes": 4,
+          "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 1,
-          "The Deadmines": 2,
+          "The Deadmines": 3,
           "Wailing Caverns": 2
         },
         "epics": [],
-        "level": 22,
+        "level": 25,
         "professions": {
-          "Engineering": 150,
-          "Mining": 124
+          "Engineering": 170,
+          "Mining": 140
         },
         "rep": {
+          "Argent Dawn": 350,
           "Booty Bay": 577,
-          "Darnassus": 5456,
+          "Darnassus": 5731,
           "Everlook": 577,
           "Gadgetzan": 677,
-          "Gnomeregan Exiles": 4233,
-          "Ironforge": 4632,
+          "Gnomeregan Exiles": 4302,
+          "Ironforge": 4776,
           "Powderfuse": 577,
           "Ratchet": 655,
           "Silverwing Sentinels": 630,
-          "Stormwind": 7330
+          "Stormwind": 7473
         },
         "stats": {
-          "critters": 96,
-          "deaths": 43,
-          "drinks": 77,
-          "flights": 29,
-          "food": 33,
-          "health_potions": 12,
-          "hearths": 19,
+          "critters": 100,
+          "deaths": 45,
+          "drinks": 122,
+          "flights": 31,
+          "food": 38,
+          "health_potions": 15,
+          "hearths": 22,
           "honorable_kills": 412,
-          "killing_blows": 1062,
-          "mana_potions": 5,
-          "mobs": 2300,
-          "quests": 112
+          "killing_blows": 1342,
+          "mana_potions": 7,
+          "mobs": 2927,
+          "quests": 122
         },
-        "xp": 14954
+        "xp": 2984
       },
       "us:psalm-witch": {
         "achievements": 7,
         "clears": {},
         "epics": [],
-        "level": 10,
+        "level": 12,
         "professions": {
           "Cooking": 1,
-          "Engineering": 1
+          "Engineering": 150,
+          "Tailoring": 130
         },
         "rep": {
-          "Darnassus": 3112,
-          "Gnomeregan Exiles": 3112,
-          "Ironforge": 3112,
-          "Stormwind": 6850
+          "Azeroth Commerce Authority": 2000,
+          "Darnassus": 3150,
+          "Gnomeregan Exiles": 3150,
+          "Ironforge": 3150,
+          "Silverwing Sentinels": 285,
+          "Stormwind": 7100
         },
         "stats": {
-          "critters": 1,
-          "drinks": 1,
-          "flights": 3,
-          "food": 2,
+          "critters": 3,
+          "deaths": 1,
+          "drinks": 16,
+          "flights": 5,
+          "food": 6,
           "health_potions": 1,
-          "hearths": 2,
-          "killing_blows": 172,
-          "mobs": 192,
-          "quests": 59
+          "hearths": 5,
+          "honorable_kills": 110,
+          "killing_blows": 254,
+          "mobs": 285,
+          "quests": 67
         },
-        "xp": 4742
+        "xp": 2870
       },
       "us:pwanage-ownage": {
         "achievements": 10,
         "clears": {
           "Gnomeregan": 1,
           "Hall of Thanes": 1,
+          "Razorfen Downs": 1,
+          "Razorfen Kraul": 1,
           "Ruins of Lordaeron": 1,
           "Scarlet Monastery: Cathedral": 1,
           "Shadowfang Keep": 2,
@@ -8942,153 +8969,163 @@
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 37,
+        "level": 43,
         "professions": {
-          "Alchemy": 241,
-          "Cooking": 190,
-          "First Aid": 225,
+          "Alchemy": 256,
+          "Cooking": 206,
+          "First Aid": 236,
           "Fishing": 115,
-          "Herbalism": 250
+          "Herbalism": 266
         },
         "rep": {
           "Argent Dawn": 700,
-          "Azeroth Commerce Authority": 2000,
-          "Bloodsail Buccaneers": -8650,
-          "Booty Bay": 925,
+          "Azeroth Commerce Authority": 2075,
+          "Bloodsail Buccaneers": -13425,
+          "Booty Bay": 2575,
+          "Brotherhood of the Horse": 3191,
           "Cenarion Circle": 2960,
-          "Darnassus": 16762,
-          "Everlook": 712,
-          "Gadgetzan": 812,
+          "Darnassus": 17587,
+          "Everlook": 1737,
+          "Gadgetzan": 1837,
           "Gelkis Clan Centaur": 2060,
-          "Gnomeregan Exiles": 8476,
-          "Ironforge": 8237,
-          "Kirin Tor": 2458,
+          "Gnomeregan Exiles": 9188,
+          "Ironforge": 8987,
+          "Kirin Tor": 3058,
           "Magram Clan Centaur": 1700,
-          "Powderfuse": 712,
-          "Ratchet": 712,
-          "Stormwind": 11870
+          "Powderfuse": 1687,
+          "Ratchet": 1887,
+          "Stormwind": 13970
         },
         "stats": {
-          "critters": 75,
-          "deaths": 54,
-          "drinks": 147,
-          "flights": 89,
-          "food": 81,
-          "health_potions": 74,
-          "hearths": 34,
+          "critters": 143,
+          "deaths": 66,
+          "drinks": 190,
+          "flights": 106,
+          "food": 97,
+          "health_potions": 95,
+          "hearths": 46,
           "honorable_kills": 5,
-          "killing_blows": 1459,
-          "mana_potions": 66,
-          "mobs": 4961,
-          "quests": 359
+          "killing_blows": 1891,
+          "mana_potions": 77,
+          "mobs": 6574,
+          "quests": 460
         },
-        "xp": 70518
+        "xp": 65655
       },
       "us:runarii-lithandros": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {
-          "Hall of Thanes": 1
+          "Hall of Thanes": 1,
+          "Ruins of Lordaeron": 3,
+          "The Deadmines": 1
         },
         "epics": [],
-        "level": 15,
+        "level": 19,
         "professions": {
           "Cooking": 5,
-          "Enchanting": 55,
-          "Tailoring": 130
+          "Enchanting": 130,
+          "Tailoring": 150
         },
         "rep": {
-          "Darnassus": 9545,
+          "Darnassus": 9582,
           "Gadgetzan": 600,
-          "Gnomeregan Exiles": 3898,
-          "Ironforge": 4073,
-          "Stormwind": 3248
+          "Gnomeregan Exiles": 3936,
+          "Ironforge": 4186,
+          "Stormwind": 3323
         },
         "stats": {
-          "critters": 9,
-          "deaths": 3,
-          "drinks": 1,
-          "flights": 4,
+          "critters": 12,
+          "deaths": 5,
+          "drinks": 15,
+          "flights": 8,
+          "food": 13,
           "health_potions": 2,
-          "hearths": 3,
-          "killing_blows": 314,
-          "mobs": 406,
-          "quests": 90
+          "hearths": 6,
+          "killing_blows": 350,
+          "mana_potions": 1,
+          "mobs": 1076,
+          "quests": 96
         },
-        "xp": 4929
+        "xp": 9324
       },
       "us:ryo-lithandros": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {
           "Hall of Thanes": 2,
           "The Deadmines": 1,
           "Wailing Caverns": 2
         },
         "epics": [],
-        "level": 23,
+        "level": 25,
         "professions": {
-          "Cooking": 150,
+          "Cooking": 200,
           "Fishing": 5,
-          "Leatherworking": 175,
-          "Skinning": 172
+          "Leatherworking": 180,
+          "Skinning": 174
         },
         "rep": {
           "Booty Bay": 625,
-          "Darnassus": 13936,
+          "Darnassus": 15338,
           "Everlook": 625,
           "Gadgetzan": 725,
-          "Gnomeregan Exiles": 5113,
-          "Ironforge": 5032,
+          "Gnomeregan Exiles": 5341,
+          "Ironforge": 5260,
           "Powderfuse": 625,
           "Ratchet": 750,
-          "Stormwind": 4851
+          "Stormwind": 5086
         },
         "stats": {
           "critters": 52,
-          "deaths": 31,
-          "drinks": 25,
-          "flights": 21,
-          "food": 35,
-          "health_potions": 6,
-          "hearths": 17,
-          "killing_blows": 1058,
-          "mana_potions": 1,
-          "mobs": 1589,
-          "quests": 154
+          "deaths": 45,
+          "drinks": 33,
+          "flights": 25,
+          "food": 37,
+          "health_potions": 7,
+          "hearths": 20,
+          "killing_blows": 1154,
+          "mana_potions": 2,
+          "mobs": 1742,
+          "quests": 169
         },
-        "xp": 19458
+        "xp": 3714
       },
       "us:sinner-latterday": {
-        "achievements": 7,
-        "clears": {},
+        "achievements": 9,
+        "clears": {
+          "Ruins of Lordaeron": 1,
+          "The Deadmines": 2
+        },
         "epics": [],
-        "level": 16,
+        "level": 21,
         "professions": {
           "Cooking": 23,
+          "First Aid": 74,
           "Fishing": 1,
-          "Herbalism": 105,
-          "Skinning": 116
+          "Herbalism": 131,
+          "Skinning": 128
         },
         "rep": {
-          "Darnassus": 3356,
-          "Gnomeregan Exiles": 3406,
-          "Ironforge": 3356,
-          "Stormwind": 9750
+          "Darnassus": 3608,
+          "Gnomeregan Exiles": 3702,
+          "Ironforge": 3702,
+          "Stormwind": 10698
         },
         "stats": {
-          "critters": 83,
-          "deaths": 1,
-          "flights": 2,
-          "food": 29,
-          "health_potions": 8,
-          "hearths": 1,
-          "killing_blows": 879,
-          "mobs": 854,
-          "quests": 101
+          "critters": 105,
+          "deaths": 3,
+          "drinks": 4,
+          "flights": 9,
+          "food": 44,
+          "health_potions": 10,
+          "hearths": 6,
+          "killing_blows": 1119,
+          "mobs": 1632,
+          "quests": 131
         },
-        "xp": 13299
+        "xp": 14985
       },
       "us:sparkee-runebrew": {
-        "achievements": 1,
+        "achievements": 2,
         "clears": {
           "Hall of Thanes": 1,
           "The Deadmines": 1
@@ -9104,12 +9141,12 @@
         },
         "rep": {
           "Azeroth Commerce Authority": 2000,
-          "Darnassus": 3952,
+          "Darnassus": 3990,
           "Gadgetzan": 600,
-          "Gnomeregan Exiles": 7106,
-          "Ironforge": 8218,
+          "Gnomeregan Exiles": 7143,
+          "Ironforge": 8256,
           "Silverwing Sentinels": 460,
-          "Stormwind": 7940
+          "Stormwind": 8090
         },
         "stats": {
           "critters": 54,
@@ -9118,77 +9155,79 @@
           "flights": 20,
           "food": 34,
           "health_potions": 18,
-          "hearths": 28,
+          "hearths": 29,
           "honorable_kills": 175,
-          "killing_blows": 1212,
+          "killing_blows": 1223,
           "mana_potions": 1,
-          "mobs": 2454,
-          "quests": 152
+          "mobs": 2472,
+          "quests": 153
         },
-        "xp": 7607
+        "xp": 13794
       },
       "us:steel-appeal": {
-        "achievements": 7,
+        "achievements": 9,
         "clears": {
           "Blackfathom Deeps": 3,
           "Gnomeregan": 2,
           "Hall of Thanes": 1,
-          "Razorfen Kraul": 2,
-          "Ruins of Lordaeron": 2,
+          "Razorfen Downs": 1,
+          "Razorfen Kraul": 3,
+          "Ruins of Lordaeron": 3,
           "Scarlet Monastery: Cathedral": 3,
           "Shadowfang Keep": 3,
           "The Deadmines": 2,
-          "The Stockade": 3,
+          "The Stockade": 5,
           "Wailing Caverns": 3
         },
         "epics": [],
-        "level": 40,
+        "level": 44,
         "professions": {
-          "Blacksmithing": 169,
+          "Blacksmithing": 185,
           "Cooking": 300,
-          "First Aid": 225,
-          "Fishing": 234,
-          "Mining": 244
+          "First Aid": 255,
+          "Fishing": 236,
+          "Mining": 255
         },
         "rep": {
           "Argent Dawn": 700,
           "Azeroth Commerce Authority": 2475,
-          "Bloodsail Buccaneers": -7775,
-          "Booty Bay": 1244,
-          "Darnassus": 17950,
-          "Everlook": 1093,
-          "Gadgetzan": 1193,
-          "Gelkis Clan Centaur": 2100,
-          "Gnomeregan Exiles": 8310,
-          "Ironforge": 9365,
-          "Kirin Tor": 3340,
-          "Magram Clan Centaur": 1500,
-          "Powderfuse": 1093,
-          "Ratchet": 1536,
-          "Stormwind": 11623
+          "Bloodsail Buccaneers": -8900,
+          "Booty Bay": 1809,
+          "Brotherhood of the Horse": 1871,
+          "Darnassus": 18462,
+          "Everlook": 1503,
+          "Gadgetzan": 1603,
+          "Gelkis Clan Centaur": 2140,
+          "Gnomeregan Exiles": 8822,
+          "Ironforge": 10158,
+          "Kirin Tor": 3940,
+          "Magram Clan Centaur": 1300,
+          "Powderfuse": 1458,
+          "Ratchet": 1946,
+          "Stormwind": 13392
         },
         "stats": {
-          "critters": 223,
-          "deaths": 35,
-          "drinks": 12,
-          "flights": 176,
-          "food": 245,
-          "health_potions": 52,
-          "hearths": 104,
+          "critters": 290,
+          "deaths": 43,
+          "drinks": 22,
+          "flights": 214,
+          "food": 267,
+          "health_potions": 59,
+          "hearths": 126,
           "honorable_kills": 5,
-          "killing_blows": 3707,
-          "mobs": 9098,
-          "quests": 373
+          "killing_blows": 4878,
+          "mobs": 11319,
+          "quests": 437
         },
-        "xp": 48834
+        "xp": 70705
       },
       "us:whizz-aard": {
-        "achievements": 6,
+        "achievements": 7,
         "clears": {
           "Blackfathom Deeps": 1,
           "Gnomeregan": 1,
           "Hall of Thanes": 1,
-          "Razorfen Kraul": 1,
+          "Razorfen Kraul": 2,
           "Ruins of Lordaeron": 1,
           "Scarlet Monastery: Cathedral": 1,
           "Shadowfang Keep": 1,
@@ -9197,205 +9236,57 @@
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 35,
+        "level": 39,
         "professions": {
           "Cooking": 65,
-          "Enchanting": 205,
+          "Enchanting": 206,
           "First Aid": 80,
-          "Tailoring": 143
+          "Tailoring": 150
         },
         "rep": {
           "Argent Dawn": 700,
-          "Booty Bay": 1373,
+          "Azeroth Commerce Authority": 2000,
+          "Bloodsail Buccaneers": -10000,
+          "Booty Bay": 2218,
+          "Brotherhood of the Horse": 2011,
           "Darkmoon Faire": 50,
-          "Darnassus": 9082,
-          "Everlook": 1373,
-          "Gadgetzan": 1473,
-          "Gnomeregan Exiles": 7175,
-          "Ironforge": 8866,
+          "Darnassus": 9938,
+          "Everlook": 1795,
+          "Gadgetzan": 1895,
+          "Gnomeregan Exiles": 7543,
+          "Ironforge": 9422,
           "Kirin Tor": 3565,
-          "Powderfuse": 1373,
-          "Ratchet": 2246,
-          "Stormwind": 15683
+          "Powderfuse": 1795,
+          "Ratchet": 2668,
+          "Stormwind": 16483
         },
         "stats": {
-          "critters": 86,
-          "deaths": 79,
-          "drinks": 1046,
-          "flights": 63,
-          "food": 145,
-          "health_potions": 52,
+          "critters": 90,
+          "deaths": 86,
+          "drinks": 1417,
+          "flights": 73,
+          "food": 247,
+          "health_potions": 57,
           "hearths": 29,
           "honorable_kills": 1,
-          "killing_blows": 2135,
-          "mana_potions": 22,
-          "mobs": 5056,
-          "quests": 317
+          "killing_blows": 2796,
+          "mana_potions": 25,
+          "mobs": 5993,
+          "quests": 399
         },
-        "xp": 15660
+        "xp": 46461
       }
     },
-    "clear_log": [
-      [
-        1796092272,
-        "Razorfen Kraul",
-        "us:steel-appeal",
-        1
-      ],
-      [
-        1796092272,
-        "Razorfen Kraul",
-        "us:pwanage-ownage",
-        1
-      ],
-      [
-        1796093170,
-        "Razorfen Kraul",
-        "us:whizz-aard",
-        1
-      ],
-      [
-        1796094070,
-        "Razorfen Kraul",
-        "us:aeri-moonglow",
-        1
-      ],
-      [
-        1796104870,
-        "Razorfen Kraul",
-        "us:devil-latterday",
-        1
-      ],
-      [
-        1796180472,
-        "The Deadmines",
-        "us:sinner-latterday",
-        1
-      ],
-      [
-        1796192176,
-        "The Deadmines",
-        "us:sinner-latterday",
-        1
-      ],
-      [
-        1796274969,
-        "Ruins of Lordaeron",
-        "us:pharaoh-nuff",
-        1
-      ],
-      [
-        1796274969,
-        "Ruins of Lordaeron",
-        "us:jetcar-stormblessed",
-        1
-      ],
-      [
-        1796275867,
-        "Ruins of Lordaeron",
-        "us:runarii-lithandros",
-        1
-      ],
-      [
-        1796275867,
-        "Ruins of Lordaeron",
-        "us:sinner-latterday",
-        1
-      ],
-      [
-        1796320872,
-        "Ruins of Lordaeron",
-        "us:runarii-lithandros",
-        1
-      ],
-      [
-        1796345174,
-        "Ruins of Lordaeron",
-        "us:steel-appeal",
-        1
-      ],
-      [
-        1796347870,
-        "Ruins of Lordaeron",
-        "us:runarii-lithandros",
-        1
-      ],
-      [
-        1796355968,
-        "The Deadmines",
-        "us:runarii-lithandros",
-        1
-      ],
-      [
-        1796355968,
-        "The Deadmines",
-        "us:heretic-latterday",
-        1
-      ],
-      [
-        1796356872,
-        "The Deadmines",
-        "us:pharaoh-nuff",
-        1
-      ],
-      [
-        1796418072,
-        "The Stockade",
-        "us:steel-appeal",
-        1
-      ],
-      [
-        1796420766,
-        "The Stockade",
-        "us:steel-appeal",
-        1
-      ],
-      [
-        1796451366,
-        "Blackfathom Deeps",
-        "us:pharaoh-nuff",
-        1
-      ],
-      [
-        1796452267,
-        "Blackfathom Deeps",
-        "us:jetcar-stormblessed",
-        1
-      ],
-      [
-        1796456773,
-        "Blackfathom Deeps",
-        "us:heretic-latterday",
-        1
-      ],
-      [
-        1796500869,
-        "Razorfen Downs",
-        "us:steel-appeal",
-        1
-      ],
-      [
-        1796501769,
-        "Razorfen Downs",
-        "us:pwanage-ownage",
-        1
-      ],
-      [
-        1796536870,
-        "Scarlet Monastery: Cathedral",
-        "us:aeri-moonglow",
-        1
-      ]
-    ],
+    "clear_log": [],
     "last_awards": [
-      "hearths",
       "honorable_kills",
-      "achievements",
-      "clears",
-      "crafter",
-      "snacks"
+      "potions",
+      "flights",
+      "killing_blows",
+      "snacks",
+      "rep"
     ],
-    "last_recap": "2026-11-30T02:55:33.826165+00:00",
+    "last_recap": "2026-12-07T01:01:13.271131+00:00",
     "mounts_base": {
       "joe": [
         "26",
@@ -9438,6 +9329,6 @@
       ],
       "us:sparkee-runebrew": []
     },
-    "recaps_posted": 4
+    "recaps_posted": 5
   }
 }
