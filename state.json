@@ -2380,9 +2380,14 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 2,
+          "instance": "Stormwind Stockade"
+        },
         "6137": {
           "boss": "Aku'mai",
-          "count": 1,
+          "count": 2,
           "instance": "Blackfathom Deeps"
         },
         "63570": {
@@ -2412,6 +2417,14 @@
           "name": "Buzzer Blade",
           "quality": "RARE"
         },
+        "2280": {
+          "name": "Kam's Walking Stick",
+          "quality": "RARE"
+        },
+        "270031": {
+          "name": "Dark Ritual Leggings",
+          "quality": "RARE"
+        },
         "270256": {
           "name": "Durgen's Crescent Axe",
           "quality": "RARE"
@@ -2422,6 +2435,10 @@
         },
         "273289": {
           "name": "Ogre Loincloth",
+          "quality": "RARE"
+        },
+        "273806": {
+          "name": "Dark Horde Band",
           "quality": "RARE"
         },
         "279895": {
@@ -2451,12 +2468,20 @@
         "6904": {
           "name": "Bite of Serra'kis",
           "quality": "RARE"
+        },
+        "6911": {
+          "name": "Moss Cinch",
+          "quality": "RARE"
+        },
+        "888": {
+          "name": "Naga Battle Gloves",
+          "quality": "RARE"
         }
       },
       "ilvl": 3,
       "last_explored": "Duskwood",
-      "last_login": 1796599219000,
-      "level": 28,
+      "last_login": 1796616898000,
+      "level": 30,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -2473,14 +2498,15 @@
         "25": 1796442369,
         "26": 1796456773,
         "27": 1796536870,
-        "28": 1796599867
+        "28": 1796599867,
+        "30": 1796616970
       },
       "professions": {
         "Cooking": 23,
         "First Aid": 38,
         "Fishing": 41,
-        "Mining": 123,
-        "Skinning": 188
+        "Mining": 125,
+        "Skinning": 192
       },
       "race": "Dwarf",
       "raids": {},
@@ -2571,7 +2597,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 350,
+          "raw": 700,
           "tier": 3
         },
         "Azeroth Commerce Authority": {
@@ -2586,7 +2612,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 5076,
+          "raw": 5826,
           "tier": 4
         },
         "Everlook": {
@@ -2601,12 +2627,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 9023,
+          "raw": 9348,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11636,
+          "raw": 12261,
           "tier": 5
         },
         "Powderfuse": {
@@ -2621,25 +2647,25 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 7171,
+          "raw": 8096,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 174,
+        "critters": 178,
         "deaths": 23,
-        "drinks": 175,
-        "flights": 27,
-        "food": 45,
+        "drinks": 231,
+        "flights": 34,
+        "food": 46,
         "health_potions": 3,
-        "hearths": 11,
-        "killing_blows": 1625,
+        "hearths": 14,
+        "killing_blows": 1728,
         "mana_potions": 5,
-        "mobs": 3168,
-        "quests": 206
+        "mobs": 3586,
+        "quests": 233
       },
-      "xp": 2947
+      "xp": 3994
     },
     "us:jetcar-stormblessed": {
       "achievements": {
@@ -3252,9 +3278,14 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 2,
+          "instance": "Stormwind Stockade"
+        },
         "6137": {
           "boss": "Aku'mai",
-          "count": 1,
+          "count": 2,
           "instance": "Blackfathom Deeps"
         },
         "63570": {
@@ -3313,6 +3344,22 @@
           "name": "Worgenbane Talisman",
           "quality": "RARE"
         },
+        "273806": {
+          "name": "Dark Horde Band",
+          "quality": "RARE"
+        },
+        "273809": {
+          "name": "Hamhock's Cleaver",
+          "quality": "RARE"
+        },
+        "273810": {
+          "name": "Ogre Grips",
+          "quality": "RARE"
+        },
+        "273846": {
+          "name": "Twilight Lord Girdle",
+          "quality": "RARE"
+        },
         "279895": {
           "name": "Ironforge Greathammer",
           "quality": "RARE"
@@ -3344,12 +3391,16 @@
         "6906": {
           "name": "Algae Fists",
           "quality": "RARE"
+        },
+        "7002": {
+          "name": "Arctic Buckler",
+          "quality": "RARE"
         }
       },
       "ilvl": 12,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796600732000,
-      "level": 25,
+      "last_login": 1796616674000,
+      "level": 27,
       "level_at": {
         "14": 1795096871,
         "15": 1795145468,
@@ -3362,7 +3413,8 @@
         "22": 1795964469,
         "23": 1796274969,
         "24": 1796356872,
-        "25": 1796592672
+        "25": 1796592672,
+        "27": 1796616970
       },
       "professions": {
         "Engineering": 170,
@@ -3575,7 +3627,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 350,
+          "raw": 700,
           "tier": 3
         },
         "Booty Bay": {
@@ -3585,7 +3637,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 5731,
+          "raw": 6412,
           "tier": 4
         },
         "Everlook": {
@@ -3600,12 +3652,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4302,
+          "raw": 4577,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4776,
+          "raw": 5370,
           "tier": 4
         },
         "Powderfuse": {
@@ -3625,26 +3677,26 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 7473,
+          "raw": 8067,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 100,
-        "deaths": 45,
-        "drinks": 122,
-        "flights": 31,
-        "food": 38,
-        "health_potions": 15,
-        "hearths": 22,
+        "critters": 101,
+        "deaths": 46,
+        "drinks": 188,
+        "flights": 34,
+        "food": 40,
+        "health_potions": 16,
+        "hearths": 26,
         "honorable_kills": 412,
-        "killing_blows": 1342,
+        "killing_blows": 1403,
         "mana_potions": 7,
-        "mobs": 2927,
-        "quests": 122
+        "mobs": 3339,
+        "quests": 137
       },
-      "xp": 2984
+      "xp": 12665
     },
     "us:psalm-witch": {
       "achievements": {
@@ -5249,6 +5301,11 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 2,
+          "instance": "Stormwind Stockade"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -5274,6 +5331,10 @@
         },
         "1937": {
           "name": "Buzz Saw",
+          "quality": "RARE"
+        },
+        "2059": {
+          "name": "Sentry Cloak",
           "quality": "RARE"
         },
         "252491": {
@@ -5303,21 +5364,22 @@
       },
       "ilvl": 11,
       "last_explored": "Wetlands",
-      "last_login": 1796533580000,
-      "level": 25,
+      "last_login": 1796616699000,
+      "level": 27,
       "level_at": {
         "19": 1795096871,
         "20": 1795568473,
         "21": 1795895170,
         "22": 1795909957,
         "23": 1795925769,
-        "25": 1796250673
+        "25": 1796250673,
+        "27": 1796616970
       },
       "professions": {
         "Cooking": 200,
         "Fishing": 5,
         "Leatherworking": 180,
-        "Skinning": 174
+        "Skinning": 177
       },
       "race": "Night Elf",
       "raids": {},
@@ -5704,6 +5766,10 @@
             "name": "Mystic Heavy Armor Kit"
           },
           {
+            "id": 55172,
+            "name": "Stormrider's Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
           },
@@ -5748,6 +5814,11 @@
         ]
       },
       "reputations": {
+        "Azeroth Commerce Authority": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 625,
@@ -5755,7 +5826,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 15338,
+          "raw": 15628,
           "tier": 5
         },
         "Everlook": {
@@ -5770,12 +5841,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 5341,
+          "raw": 5631,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 5260,
+          "raw": 5850,
           "tier": 4
         },
         "Powderfuse": {
@@ -5790,7 +5861,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 5086,
+          "raw": 5946,
           "tier": 4
         }
       },
@@ -5798,17 +5869,17 @@
       "stats": {
         "critters": 52,
         "deaths": 45,
-        "drinks": 33,
-        "flights": 25,
-        "food": 37,
+        "drinks": 41,
+        "flights": 32,
+        "food": 38,
         "health_potions": 7,
         "hearths": 20,
-        "killing_blows": 1154,
-        "mana_potions": 2,
-        "mobs": 1742,
-        "quests": 169
+        "killing_blows": 1247,
+        "mana_potions": 3,
+        "mobs": 2010,
+        "quests": 187
       },
-      "xp": 3714
+      "xp": 5583
     },
     "us:sinner-latterday": {
       "achievements": {
@@ -8236,7 +8307,8 @@
         "us:pwanage-ownage",
         "us:aeri-moonglow",
         "us:whizz-aard",
-        "us:devil-latterday"
+        "us:devil-latterday",
+        "us:heretic-latterday"
       ],
       "40": [
         "us:steel-appeal",
@@ -8289,51 +8361,51 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796616071,
-    "11 25 adjustments balance druid": 1796616071,
+    "11 25 adjustments alterac valley": 1796616970,
+    "11 25 adjustments balance druid": 1796616970,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
-    "12 2026 4 forever hotfixes wow": 1796616071,
-    "12 4 7 class incoming tuning": 1796616071,
-    "12 4 issue purchase subscription": 1796616071,
-    "12 5 issue purchase subscription": 1796616071,
-    "12 9 forever go live of raids warcraft world": 1796616071,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796616071,
+    "12 2026 4 forever hotfixes wow": 1796616970,
+    "12 4 7 class incoming tuning": 1796616970,
+    "12 4 issue purchase subscription": 1796616970,
+    "12 5 issue purchase subscription": 1796616970,
+    "12 9 forever go live of raids warcraft world": 1796616970,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796616970,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796616071,
+    "8 catching classes episode forever on podcast the up wow": 1796616970,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796616071,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796616071,
-    "a explore forever gamepad with wow": 1796616071,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796616970,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796616970,
+    "a explore forever gamepad with wow": 1796616970,
     "a for friend invite issues players resolved": 1795459570,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796616071,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796616071,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796616071,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796616071,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796616071,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796616071,
-    "and economy exploit heuristic hold lockbox": 1796616071,
-    "and familiar feels forever new s what what wow": 1796616071,
-    "another exploit": 1796616071,
-    "azeroth forever in of return to warcraft world": 1796616071,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796616970,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796616970,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796616970,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796616970,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796616970,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796616970,
+    "and economy exploit heuristic hold lockbox": 1796616970,
+    "and familiar feels forever new s what what wow": 1796616970,
+    "another exploit": 1796616970,
+    "azeroth forever in of return to warcraft world": 1796616970,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796616071,
+    "bug epic mount riding skill": 1796616970,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
-    "catching classes forever on podcast the up watch wow": 1796616071,
-    "cost forever honor of short story the watch wow": 1796616071,
+    "catching classes forever on podcast the up watch wow": 1796616970,
+    "cost forever honor of short story the watch wow": 1796616970,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "for forever get podcast raiding ready the watch wow": 1796616071,
+    "for forever get podcast raiding ready the watch wow": 1796616970,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796616071,
-    "forever live now of warcraft world": 1796616071
+    "forever guide new of player s starter to warcraft welcome world": 1796616970,
+    "forever live now of warcraft world": 1796616970
   },
   "news_started": true,
   "owners": {
@@ -8608,7 +8680,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796616072,
+  "saved_at": 1796616972,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -9277,7 +9349,38 @@
         "xp": 46461
       }
     },
-    "clear_log": [],
+    "clear_log": [
+      [
+        1796616970,
+        "The Stockade",
+        "us:pharaoh-nuff",
+        2
+      ],
+      [
+        1796616970,
+        "Blackfathom Deeps",
+        "us:pharaoh-nuff",
+        1
+      ],
+      [
+        1796616970,
+        "The Stockade",
+        "us:ryo-lithandros",
+        2
+      ],
+      [
+        1796616970,
+        "The Stockade",
+        "us:heretic-latterday",
+        2
+      ],
+      [
+        1796616970,
+        "Blackfathom Deeps",
+        "us:heretic-latterday",
+        1
+      ]
+    ],
     "last_awards": [
       "honorable_kills",
       "potions",
