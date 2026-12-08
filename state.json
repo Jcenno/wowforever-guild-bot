@@ -6228,7 +6228,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1796691474000,
+      "last_login": 1796693955000,
       "level": 21,
       "level_at": {
         "13": 1795918570,
@@ -6240,8 +6240,8 @@
         "21": 1796275867
       },
       "professions": {
-        "Cooking": 106,
-        "First Aid": 80,
+        "Cooking": 145,
+        "First Aid": 115,
         "Fishing": 1,
         "Herbalism": 131,
         "Skinning": 128
@@ -6291,6 +6291,10 @@
             "name": "Rainbow Fin Albacore"
           },
           {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
             "id": 3964,
             "name": "Boiled Clams"
           },
@@ -6305,6 +6309,10 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
@@ -6313,12 +6321,32 @@
             "name": "Heavy Linen Bandage"
           },
           {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -6333,7 +6361,11 @@
             "name": "Herbalism"
           },
           {
-            "id": 54115,
+            "id": 2041,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54116,
             "name": "Herbalism"
           },
           {
@@ -6343,7 +6375,7 @@
         ],
         "Skinning": [
           {
-            "id": 4767,
+            "id": 4768,
             "name": "Skinning"
           },
           {
@@ -8723,52 +8755,52 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796693469,
-    "11 25 adjustments balance druid": 1796693469,
+    "11 25 adjustments alterac valley": 1796694372,
+    "11 25 adjustments balance druid": 1796694372,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
-    "12 2026 7 forever hotfixes wow": 1796693469,
-    "12 4 7 class incoming tuning": 1796693469,
-    "12 4 issue purchase subscription": 1796693469,
-    "12 5 issue purchase subscription": 1796693469,
-    "12 9 forever go live of raids warcraft world": 1796693469,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796693469,
+    "12 2026 7 forever hotfixes wow": 1796694372,
+    "12 4 7 class incoming tuning": 1796694372,
+    "12 4 issue purchase subscription": 1796694372,
+    "12 5 issue purchase subscription": 1796694372,
+    "12 9 forever go live of raids warcraft world": 1796694372,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796694372,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796693469,
+    "8 catching classes episode forever on podcast the up wow": 1796694372,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796693469,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796693469,
-    "a explore forever gamepad with wow": 1796693469,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796694372,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796694372,
+    "a explore forever gamepad with wow": 1796694372,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796693469,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796693469,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796693469,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796693469,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796693469,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796693469,
-    "and economy exploit heuristic hold lockbox": 1796693469,
-    "and familiar feels forever new s what what wow": 1796693469,
-    "another exploit": 1796693469,
-    "azeroth forever in of return to warcraft world": 1796693469,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796694372,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796694372,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796694372,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796694372,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796694372,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796694372,
+    "and economy exploit heuristic hold lockbox": 1796694372,
+    "and familiar feels forever new s what what wow": 1796694372,
+    "another exploit": 1796694372,
+    "azeroth forever in of return to warcraft world": 1796694372,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796693469,
+    "bug epic mount riding skill": 1796694372,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "cost forever honor of short story the watch wow": 1796693469,
+    "cost forever honor of short story the watch wow": 1796694372,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796693469,
-    "for forever get podcast raiding ready the watch wow": 1796693469,
+    "eternity forever road short story the the to watch wow": 1796694372,
+    "for forever get podcast raiding ready the watch wow": 1796694372,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796693469,
-    "forever live now of warcraft world": 1796693469
+    "forever guide new of player s starter to warcraft welcome world": 1796694372,
+    "forever live now of warcraft world": 1796694372
   },
   "news_started": true,
   "owners": {
@@ -9060,7 +9092,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796693471,
+  "saved_at": 1796694373,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
