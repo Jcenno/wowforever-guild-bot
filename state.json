@@ -149,7 +149,7 @@
       },
       "ilvl": 31,
       "last_explored": "Riverglades",
-      "last_login": 1796692017000,
+      "last_login": 1796693422000,
       "level": 43,
       "level_at": {
         "24": 1794895272,
@@ -300,7 +300,7 @@
         },
         "High Order": {
           "name": "Friendly",
-          "raw": 5885,
+          "raw": 5910,
           "tier": 4
         },
         "Ironforge": {
@@ -347,9 +347,9 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 42,
-        "deaths": 78,
+        "deaths": 79,
         "drinks": 31,
-        "flights": 88,
+        "flights": 89,
         "food": 45,
         "health_potions": 45,
         "hearths": 53,
@@ -357,9 +357,9 @@
         "killing_blows": 3422,
         "mana_potions": 5,
         "mobs": 5943,
-        "quests": 461
+        "quests": 463
       },
-      "xp": 42575
+      "xp": 45725
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -8694,6 +8694,10 @@
       "region": "eu",
       "ts": 1796436970
     },
+    "body:here you will find a list of hotfixes that address various issues related to world of warcraft forever this list will be updated as additional hotfixes are appl": {
+      "region": "us",
+      "ts": 1796693469
+    },
     "body:november 25 2026 classes druid hurricane now correctly lands its final hit balance improved wrath is now renamed starlight wrath starlight wrath also reduces th": {
       "region": "us",
       "ts": 1796436970
@@ -8704,7 +8708,7 @@
     },
     "wow forever hotfixes": {
       "region": "us",
-      "ts": 1796436970
+      "ts": 1796693469
     }
   },
   "news_seen": {
@@ -8719,51 +8723,52 @@
     "11 20 2026 forever hotfixes wow": 1795486569,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796692570,
-    "11 25 adjustments balance druid": 1796692570,
+    "11 25 adjustments alterac valley": 1796693469,
+    "11 25 adjustments balance druid": 1796693469,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
-    "12 4 7 class incoming tuning": 1796692570,
-    "12 4 issue purchase subscription": 1796692570,
-    "12 5 issue purchase subscription": 1796692570,
-    "12 9 forever go live of raids warcraft world": 1796692570,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796692570,
+    "12 2026 7 forever hotfixes wow": 1796693469,
+    "12 4 7 class incoming tuning": 1796693469,
+    "12 4 issue purchase subscription": 1796693469,
+    "12 5 issue purchase subscription": 1796693469,
+    "12 9 forever go live of raids warcraft world": 1796693469,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796693469,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796692570,
+    "8 catching classes episode forever on podcast the up wow": 1796693469,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796692570,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796692570,
-    "a explore forever gamepad with wow": 1796692570,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796693469,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796693469,
+    "a explore forever gamepad with wow": 1796693469,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796692570,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796692570,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796692570,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796692570,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796692570,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796692570,
-    "and economy exploit heuristic hold lockbox": 1796692570,
-    "and familiar feels forever new s what what wow": 1796692570,
-    "another exploit": 1796692570,
-    "azeroth forever in of return to warcraft world": 1796692570,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796693469,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796693469,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796693469,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796693469,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796693469,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796693469,
+    "and economy exploit heuristic hold lockbox": 1796693469,
+    "and familiar feels forever new s what what wow": 1796693469,
+    "another exploit": 1796693469,
+    "azeroth forever in of return to warcraft world": 1796693469,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796692570,
+    "bug epic mount riding skill": 1796693469,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "cost forever honor of short story the watch wow": 1796692570,
+    "cost forever honor of short story the watch wow": 1796693469,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796692570,
-    "for forever get podcast raiding ready the watch wow": 1796692570,
+    "eternity forever road short story the the to watch wow": 1796693469,
+    "for forever get podcast raiding ready the watch wow": 1796693469,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796692570,
-    "forever live now of warcraft world": 1796692570
+    "forever guide new of player s starter to warcraft welcome world": 1796693469,
+    "forever live now of warcraft world": 1796693469
   },
   "news_started": true,
   "owners": {
@@ -8788,6 +8793,7 @@
     },
     "ryo": {
       "mounts": {
+        "2958": "Stormy Galestrider",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -9054,7 +9060,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796692571,
+  "saved_at": 1796693471,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
