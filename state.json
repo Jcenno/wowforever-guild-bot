@@ -7838,15 +7838,16 @@
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 7746,
+        "id": 279850,
         "ilvl": null,
-        "name": "Explorers' League Commendation",
+        "name": "Curio-Adorned Necklace",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -7961,8 +7962,24 @@
           "name": "Thornweaver Drape",
           "quality": "RARE"
         },
+        "274998": {
+          "name": "Shadowlight Athame",
+          "quality": "RARE"
+        },
         "276898": {
           "name": "Salve and Salvation",
+          "quality": "RARE"
+        },
+        "279850": {
+          "name": "Curio-Adorned Necklace",
+          "quality": "RARE"
+        },
+        "279878": {
+          "name": "Apprentice Sorcerer's Slacks",
+          "quality": "RARE"
+        },
+        "279880": {
+          "name": "Ancient Voodoo Pouch",
           "quality": "RARE"
         },
         "281312": {
@@ -8004,8 +8021,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796672472000,
-      "level": 40,
+      "last_login": 1796705815000,
+      "level": 42,
       "level_at": {
         "18": 1794190280,
         "19": 1794193265,
@@ -8029,11 +8046,12 @@
         "37": 1796311870,
         "38": 1796357771,
         "39": 1796458571,
-        "40": 1796664666
+        "40": 1796664666,
+        "42": 1796706070
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 207,
+        "Enchanting": 208,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -8420,6 +8438,10 @@
             "name": "Bolt of Silk Cloth"
           },
           {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -8544,6 +8566,30 @@
             "name": "Filigreed Pearly Circlet"
           },
           {
+            "id": 55481,
+            "name": "Gilded Slippers"
+          },
+          {
+            "id": 55482,
+            "name": "Frothing Slippers"
+          },
+          {
+            "id": 55483,
+            "name": "Fiery Slippers"
+          },
+          {
+            "id": 55484,
+            "name": "Black Slippers"
+          },
+          {
+            "id": 55485,
+            "name": "Golden Slippers"
+          },
+          {
+            "id": 55486,
+            "name": "Radiant Slippers"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -8574,13 +8620,13 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2473,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3073,
+          "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
-          "raw": 3471,
+          "raw": 4531,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -8590,66 +8636,66 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10001,
+          "raw": 10270,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2050,
+          "raw": 2575,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2150,
+          "raw": 2675,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7606,
+          "raw": 7875,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9485,
+          "raw": 9791,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 3565,
+          "raw": 4115,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2305,
+          "raw": 2980,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2923,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3448,
+          "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16733,
+          "raw": 17771,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 90,
+        "critters": 106,
         "deaths": 88,
-        "drinks": 1488,
-        "flights": 73,
-        "food": 273,
+        "drinks": 1582,
+        "flights": 79,
+        "food": 274,
         "health_potions": 57,
-        "hearths": 29,
+        "hearths": 31,
         "honorable_kills": 1,
-        "killing_blows": 2902,
+        "killing_blows": 3046,
         "mana_potions": 25,
-        "mobs": 6164,
-        "quests": 423
+        "mobs": 6729,
+        "quests": 448
       },
-      "xp": 65725
+      "xp": 68762
     }
   },
   "group": {
@@ -8779,52 +8825,52 @@
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 23 forever hotfixes wow": 1795649473,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796705171,
-    "11 25 adjustments balance druid": 1796705171,
+    "11 25 adjustments alterac valley": 1796706070,
+    "11 25 adjustments balance druid": 1796706070,
     "11 5 forever issues known updated wow": 1795549574,
     "11 8 dungeon enemy increased xp": 1795549574,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
-    "12 2026 7 forever hotfixes wow": 1796705171,
-    "12 4 7 class incoming tuning": 1796705171,
-    "12 4 issue purchase subscription": 1796705171,
-    "12 5 issue purchase subscription": 1796705171,
-    "12 9 forever go live of raids warcraft world": 1796705171,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796705171,
+    "12 2026 7 forever hotfixes wow": 1796706070,
+    "12 4 7 class incoming tuning": 1796706070,
+    "12 4 issue purchase subscription": 1796706070,
+    "12 5 issue purchase subscription": 1796706070,
+    "12 9 forever go live of raids warcraft world": 1796706070,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796706070,
     "60 at for gold quests": 1795631469,
     "60 at from gold lvl no quests seriously": 1795635066,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
-    "8 catching classes episode forever on podcast the up wow": 1796705171,
+    "8 catching classes episode forever on podcast the up wow": 1796706070,
     "8 city do i inside main maybe people see the why": 1795543270,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796705171,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796705171,
-    "a explore forever gamepad with wow": 1796705171,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796706070,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796706070,
+    "a explore forever gamepad with wow": 1796706070,
     "about bug category forever report the wow": 1795549574,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796705171,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796705171,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796705171,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796705171,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796705171,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796705171,
-    "and economy exploit heuristic hold lockbox": 1796705171,
-    "and familiar feels forever new s what what wow": 1796705171,
-    "another exploit": 1796705171,
-    "azeroth forever in of return to warcraft world": 1796705171,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796706070,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796706070,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796706070,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796706070,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796706070,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796706070,
+    "and economy exploit heuristic hold lockbox": 1796706070,
+    "and familiar feels forever new s what what wow": 1796706070,
+    "another exploit": 1796706070,
+    "azeroth forever in of return to warcraft world": 1796706070,
     "beta from group issues persist phasing still with": 1795549574,
     "broken zeppelins": 1795543270,
-    "bug epic mount riding skill": 1796705171,
+    "bug epic mount riding skill": 1796706070,
     "bug forever forum guidelines report wow": 1795549574,
     "bugged chaos missing monday s server shaman since totems": 1795635066,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "cost forever honor of short story the watch wow": 1796705171,
+    "cost forever honor of short story the watch wow": 1796706070,
     "dungeon enough not still xp": 1795631469,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796705171,
-    "for forever get podcast raiding ready the watch wow": 1796705171,
+    "eternity forever road short story the the to watch wow": 1796706070,
+    "for forever get podcast raiding ready the watch wow": 1796706070,
     "forever forever forging watch wow": 1795549574,
-    "forever guide new of player s starter to warcraft welcome world": 1796705171,
-    "forever live now of warcraft world": 1796705171
+    "forever guide new of player s starter to warcraft welcome world": 1796706070,
+    "forever live now of warcraft world": 1796706070
   },
   "news_started": true,
   "owners": {
@@ -9116,7 +9162,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796705173,
+  "saved_at": 1796706072,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
