@@ -2848,6 +2848,11 @@
           "count": 2,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -2896,6 +2901,10 @@
           "name": "Blindwatcher's Sight",
           "quality": "RARE"
         },
+        "273827": {
+          "name": "Debt Collector",
+          "quality": "RARE"
+        },
         "281312": {
           "name": "Fallen Dragon's Scepter",
           "quality": "RARE"
@@ -2935,8 +2944,8 @@
       },
       "ilvl": 7,
       "last_explored": null,
-      "last_login": 1796788662000,
-      "level": 31,
+      "last_login": 1796878580000,
+      "level": 32,
       "level_at": {
         "12": 1795381268,
         "13": 1795395670,
@@ -2951,14 +2960,15 @@
         "26": 1796452267,
         "27": 1796530570,
         "30": 1796617868,
-        "31": 1796702471
+        "31": 1796702471,
+        "32": 1796878872
       },
       "professions": {
-        "Alchemy": 160,
+        "Alchemy": 175,
         "Cooking": 34,
-        "First Aid": 79,
-        "Fishing": 83,
-        "Herbalism": 198
+        "First Aid": 84,
+        "Fishing": 87,
+        "Herbalism": 205
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -2991,6 +3001,10 @@
           {
             "id": 1832,
             "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 1933,
+            "name": "Elixir of Lesser Fortitude"
           },
           {
             "id": 1378,
@@ -3121,15 +3135,15 @@
         ],
         "Herbalism": [
           {
+            "id": 6216,
+            "name": "Herbalism"
+          },
+          {
             "id": 1419,
             "name": "Herbalism"
           },
           {
-            "id": 2041,
-            "name": "Herbalism"
-          },
-          {
-            "id": 54116,
+            "id": 54117,
             "name": "Herbalism"
           },
           {
@@ -3151,27 +3165,27 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 625,
+          "raw": 700,
           "tier": 3
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3827,
+          "raw": 3883,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 625,
+          "raw": 700,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 725,
+          "raw": 800,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 5178,
+          "raw": 5235,
           "tier": 4
         },
         "High Order": {
@@ -3181,7 +3195,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7315,
+          "raw": 7371,
           "tier": 4
         },
         "Kirin Tor": {
@@ -3196,17 +3210,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 625,
+          "raw": 700,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 750,
+          "raw": 900,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10313,
+          "raw": 10538,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -3217,20 +3231,20 @@
       },
       "spec": "Frost",
       "stats": {
-        "critters": 87,
+        "critters": 89,
         "deaths": 21,
-        "drinks": 648,
-        "flights": 16,
-        "food": 222,
-        "health_potions": 22,
-        "hearths": 29,
+        "drinks": 684,
+        "flights": 18,
+        "food": 227,
+        "health_potions": 24,
+        "hearths": 30,
         "honorable_kills": 2,
-        "killing_blows": 1693,
-        "mana_potions": 24,
-        "mobs": 3971,
-        "quests": 289
+        "killing_blows": 1804,
+        "mana_potions": 25,
+        "mobs": 4257,
+        "quests": 298
       },
-      "xp": 49213
+      "xp": 39219
     },
     "us:leo-orion": {
       "achievements": {
@@ -8999,45 +9013,45 @@
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796877970,
-    "11 25 adjustments balance druid": 1796877970,
+    "11 25 adjustments alterac valley": 1796878872,
+    "11 25 adjustments balance druid": 1796878872,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
-    "12 2026 9 forever hotfixes wow": 1796877970,
-    "12 4 7 class incoming tuning": 1796877970,
-    "12 4 issue purchase subscription": 1796877970,
-    "12 5 issue purchase subscription": 1796877970,
+    "12 2026 9 forever hotfixes wow": 1796878872,
+    "12 4 7 class incoming tuning": 1796878872,
+    "12 4 issue purchase subscription": 1796878872,
+    "12 5 issue purchase subscription": 1796878872,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796877970,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796878872,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796877970,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796877970,
-    "a explore forever gamepad with wow": 1796877970,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796877970,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796877970,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796877970,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796877970,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796877970,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796877970,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796878872,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796878872,
+    "a explore forever gamepad with wow": 1796878872,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796878872,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796878872,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796878872,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796878872,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796878872,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796878872,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1796877970,
-    "another exploit": 1796877970,
-    "azeroth forever in of return to warcraft world": 1796877970,
-    "be cant darkmoon decks still used": 1796877970,
-    "bug epic mount riding skill": 1796877970,
+    "and familiar feels forever new s what what wow": 1796878872,
+    "another exploit": 1796878872,
+    "azeroth forever in of return to warcraft world": 1796878872,
+    "be cant darkmoon decks still used": 1796878872,
+    "bug epic mount riding skill": 1796878872,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1796877970,
-    "cost forever honor of short story the watch wow": 1796877970,
+    "character gone": 1796878872,
+    "cost forever honor of short story the watch wow": 1796878872,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796877970,
-    "for forever get podcast raiding ready the watch wow": 1796877970,
-    "forever guide new of player s starter to warcraft welcome world": 1796877970,
-    "forever live now of raids warcraft world": 1796877970,
-    "forever live now of warcraft world": 1796877970
+    "eternity forever road short story the the to watch wow": 1796878872,
+    "for forever get podcast raiding ready the watch wow": 1796878872,
+    "forever guide new of player s starter to warcraft welcome world": 1796878872,
+    "forever live now of raids warcraft world": 1796878872,
+    "forever live now of warcraft world": 1796878872
   },
   "news_started": true,
   "owners": {
@@ -9333,7 +9347,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796877971,
+  "saved_at": 1796878873,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -10102,6 +10116,12 @@
         1796877068,
         "Uldaman",
         "us:whizz-aard",
+        1
+      ],
+      [
+        1796878872,
+        "Razorfen Kraul",
+        "us:jetcar-stormblessed",
         1
       ]
     ],
