@@ -8049,11 +8049,6 @@
           "count": 1,
           "instance": "Scarlet Monastery"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -8221,7 +8216,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796926780000,
+      "last_login": 1796947458000,
       "level": 44,
       "level_at": {
         "18": 1794190280,
@@ -8253,7 +8248,7 @@
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 208,
+        "Enchanting": 222,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -8364,16 +8359,40 @@
             "name": "Enchant Boots - Lesser Stamina"
           },
           {
+            "id": 7510,
+            "name": "Enchant Bracer - Stamina"
+          },
+          {
             "id": 7513,
             "name": "Enchant Cloak - Fire Resistance"
+          },
+          {
+            "id": 7521,
+            "name": "Enchant Shield - Spirit"
           },
           {
             "id": 7426,
             "name": "Enchant Weapon - Lesser Striking"
           },
           {
+            "id": 7657,
+            "name": "Enchant Cloak - Greater Defense"
+          },
+          {
             "id": 7658,
             "name": "Enchant Cloak - Resistance"
+          },
+          {
+            "id": 7661,
+            "name": "Enchant Bracer - Intellect"
+          },
+          {
+            "id": 7662,
+            "name": "Enchant Boots - Stamina"
+          },
+          {
+            "id": 7529,
+            "name": "Enchant Weapon - Striking"
           },
           {
             "id": 7530,
@@ -8402,6 +8421,10 @@
           {
             "id": 13138,
             "name": "Minor Mana Oil"
+          },
+          {
+            "id": 13139,
+            "name": "Lesser Wizard Oil"
           },
           {
             "id": 4352,
@@ -8446,6 +8469,18 @@
           {
             "id": 7456,
             "name": "Enchant Bracer - Lesser Strength"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
+          },
+          {
+            "id": 7659,
+            "name": "Enchant Gloves - Agility"
+          },
+          {
+            "id": 7665,
+            "name": "Enchant Chest - Superior Stamina"
           },
           {
             "id": 7316,
@@ -9034,53 +9069,53 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "10 12 adjustments forever raid wow": 1796947271,
-    "10 and design development episode forever game philosophy podcast the wow": 1796947271,
+    "10 12 adjustments forever raid wow": 1796948171,
+    "10 and design development episode forever game philosophy podcast the wow": 1796948171,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796947271,
-    "11 25 adjustments balance druid": 1796947271,
+    "11 25 adjustments alterac valley": 1796948171,
+    "11 25 adjustments balance druid": 1796948171,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
-    "12 2026 9 forever hotfixes wow": 1796947271,
-    "12 4 7 class incoming tuning": 1796947271,
-    "12 4 issue purchase subscription": 1796947271,
-    "12 5 issue purchase subscription": 1796947271,
+    "12 2026 9 forever hotfixes wow": 1796948171,
+    "12 4 7 class incoming tuning": 1796948171,
+    "12 4 issue purchase subscription": 1796948171,
+    "12 5 issue purchase subscription": 1796948171,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796947271,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796948171,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796947271,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796947271,
-    "a explore forever gamepad with wow": 1796947271,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796947271,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796947271,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796947271,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796947271,
-    "and design forever more philosophy podcast the watch wow": 1796947271,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796947271,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796947271,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796948171,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796948171,
+    "a explore forever gamepad with wow": 1796948171,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796948171,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796948171,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796948171,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796948171,
+    "and design forever more philosophy podcast the watch wow": 1796948171,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796948171,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796948171,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1796947271,
+    "and familiar feels forever new s what what wow": 1796948171,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1796947271,
-    "be cant darkmoon decks still used": 1796947271,
+    "azeroth forever in of return to warcraft world": 1796948171,
+    "be cant darkmoon decks still used": 1796948171,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1796947271,
-    "cost forever honor of short story the watch wow": 1796947271,
+    "character gone": 1796948171,
+    "cost forever honor of short story the watch wow": 1796948171,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796947271,
-    "for forever get podcast raiding ready the watch wow": 1796947271,
-    "forever guide new of player s starter to warcraft welcome world": 1796947271,
-    "forever live now of raids warcraft world": 1796947271,
-    "forever live now of warcraft world": 1796947271
+    "eternity forever road short story the the to watch wow": 1796948171,
+    "for forever get podcast raiding ready the watch wow": 1796948171,
+    "forever guide new of player s starter to warcraft welcome world": 1796948171,
+    "forever live now of raids warcraft world": 1796948171,
+    "forever live now of warcraft world": 1796948171
   },
   "news_started": true,
   "owners": {
@@ -9376,7 +9411,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796947272,
+  "saved_at": 1796948172,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
