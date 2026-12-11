@@ -6835,11 +6835,6 @@
         "slot": "Chest"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -6878,7 +6873,7 @@
       },
       "ilvl": 12,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796417959000,
+      "last_login": 1797007789000,
       "level": 23,
       "level_at": {
         "19": 1795096871,
@@ -6892,7 +6887,7 @@
         "Cooking": 136,
         "First Aid": 113,
         "Fishing": 170,
-        "Herbalism": 139
+        "Herbalism": 140
       },
       "race": "Dwarf",
       "raids": {},
@@ -7009,6 +7004,10 @@
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 1546,
+            "name": "Redridge Goulash"
+          },
+          {
             "id": 1674,
             "name": "Beer Basted Boar Ribs"
           },
@@ -7100,7 +7099,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3990,
+          "raw": 4015,
           "tier": 4
         },
         "Gadgetzan": {
@@ -7110,12 +7109,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7143,
+          "raw": 7168,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8256,
+          "raw": 8281,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -7125,26 +7124,26 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 8090,
+          "raw": 8190,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 54,
-        "deaths": 34,
-        "drinks": 19,
+        "deaths": 35,
+        "drinks": 21,
         "flights": 20,
-        "food": 34,
-        "health_potions": 18,
-        "hearths": 29,
+        "food": 35,
+        "health_potions": 20,
+        "hearths": 30,
         "honorable_kills": 175,
-        "killing_blows": 1223,
+        "killing_blows": 1259,
         "mana_potions": 1,
-        "mobs": 2472,
-        "quests": 153
+        "mobs": 2508,
+        "quests": 154
       },
-      "xp": 13794
+      "xp": 22848
     },
     "us:steel-appeal": {
       "achievements": {
@@ -9309,54 +9308,54 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "10 12 2026 forever hotfixes wow": 1797007590,
-    "10 12 adjustments forever raid wow": 1797007590,
-    "10 and design development episode forever game philosophy podcast the wow": 1797007590,
+    "10 12 2026 forever hotfixes wow": 1797008470,
+    "10 12 adjustments forever raid wow": 1797008470,
+    "10 and design development episode forever game philosophy podcast the wow": 1797008470,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1797007590,
-    "11 25 adjustments balance druid": 1797007590,
+    "11 25 adjustments alterac valley": 1797008470,
+    "11 25 adjustments balance druid": 1797008470,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797007590,
-    "12 4 issue purchase subscription": 1797007590,
-    "12 5 issue purchase subscription": 1797007590,
+    "12 4 7 class incoming tuning": 1797008470,
+    "12 4 issue purchase subscription": 1797008470,
+    "12 5 issue purchase subscription": 1797008470,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797007590,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797008470,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797007590,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797007590,
-    "a explore forever gamepad with wow": 1797007590,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797007590,
-    "aketh al comic don forever miss of rising t the warcraft world": 1797007590,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797007590,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1797007590,
-    "and design forever more philosophy podcast the watch wow": 1797007590,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797007590,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797007590,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797008470,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797008470,
+    "a explore forever gamepad with wow": 1797008470,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797008470,
+    "aketh al comic don forever miss of rising t the warcraft world": 1797008470,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797008470,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1797008470,
+    "and design forever more philosophy podcast the watch wow": 1797008470,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797008470,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797008470,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1797007590,
+    "and familiar feels forever new s what what wow": 1797008470,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1797007590,
-    "be cant darkmoon decks still used": 1797007590,
+    "azeroth forever in of return to warcraft world": 1797008470,
+    "be cant darkmoon decks still used": 1797008470,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797007590,
-    "cost forever honor of short story the watch wow": 1797007590,
+    "character gone": 1797008470,
+    "cost forever honor of short story the watch wow": 1797008470,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797007590,
-    "for forever get podcast raiding ready the watch wow": 1797007590,
-    "forever guide new of player s starter to warcraft welcome world": 1797007590,
-    "forever live now of raids warcraft world": 1797007590,
-    "forever live now of warcraft world": 1797007590
+    "eternity forever road short story the the to watch wow": 1797008470,
+    "for forever get podcast raiding ready the watch wow": 1797008470,
+    "forever guide new of player s starter to warcraft welcome world": 1797008470,
+    "forever live now of raids warcraft world": 1797008470,
+    "forever live now of warcraft world": 1797008470
   },
   "news_started": true,
   "owners": {
@@ -9669,7 +9668,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797007591,
+  "saved_at": 1797008472,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
