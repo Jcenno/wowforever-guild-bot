@@ -2829,7 +2829,9 @@
     "us:jetcar-stormblessed": {
       "achievements": {
         "61994": "Novice Mage",
-        "62012": "Journeyman Alchemist"
+        "62012": "Journeyman Alchemist",
+        "62031": "Novice Spelunker",
+        "841": "Explore Wetlands"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/133/71602309-avatar.jpg",
       "best_item": {
@@ -2844,11 +2846,6 @@
           "boss": "Archmage Arugal",
           "count": 2,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -2880,6 +2877,11 @@
           "count": 1,
           "instance": "Ruins of Lordaeron"
         },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 2,
@@ -2900,6 +2902,10 @@
         },
         "271096": {
           "name": "Aetherwisp Bracers",
+          "quality": "RARE"
+        },
+        "273043": {
+          "name": "Wand of Mana Concentration",
           "quality": "RARE"
         },
         "273089": {
@@ -2960,9 +2966,9 @@
         }
       },
       "ilvl": 7,
-      "last_explored": null,
-      "last_login": 1796928270000,
-      "level": 32,
+      "last_explored": "Wetlands",
+      "last_login": 1796963353000,
+      "level": 33,
       "level_at": {
         "12": 1795381268,
         "13": 1795395670,
@@ -2978,14 +2984,15 @@
         "27": 1796530570,
         "30": 1796617868,
         "31": 1796702471,
-        "32": 1796878872
+        "32": 1796878872,
+        "33": 1796963468
       },
       "professions": {
         "Alchemy": 183,
         "Cooking": 59,
         "First Aid": 88,
         "Fishing": 87,
-        "Herbalism": 205
+        "Herbalism": 209
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -3102,8 +3109,20 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -3187,7 +3206,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3883,
+          "raw": 3988,
           "tier": 4
         },
         "Everlook": {
@@ -3202,7 +3221,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 5235,
+          "raw": 5340,
           "tier": 4
         },
         "High Order": {
@@ -3212,12 +3231,12 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7371,
+          "raw": 7678,
           "tier": 4
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 3200,
+          "raw": 4140,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -3235,9 +3254,14 @@
           "raw": 900,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10538,
+          "raw": 10756,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -3248,20 +3272,148 @@
       },
       "spec": "Frost",
       "stats": {
-        "critters": 89,
-        "deaths": 21,
-        "drinks": 684,
-        "flights": 18,
-        "food": 227,
+        "critters": 92,
+        "deaths": 22,
+        "drinks": 719,
+        "flights": 20,
+        "food": 229,
         "health_potions": 24,
-        "hearths": 30,
-        "honorable_kills": 2,
-        "killing_blows": 1804,
+        "hearths": 31,
+        "honorable_kills": 3,
+        "killing_blows": 1882,
         "mana_potions": 25,
-        "mobs": 4257,
-        "quests": 298
+        "mobs": 4545,
+        "quests": 313
       },
-      "xp": 39219
+      "xp": 51505
+    },
+    "us:klepta-manic": {
+      "achievements": {
+        "61499": "Novice Warrior",
+        "61500": "Experienced Warrior",
+        "61997": "Novice Paladin",
+        "62015": "Journeyman Blacksmith",
+        "62021": "Journeyman Engineer",
+        "62028": "Journeyman Tailor",
+        "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
+        "761": "Explore Arathi Highlands",
+        "841": "Explore Wetlands",
+        "842": "Explore Teldrassil",
+        "844": "Explore Darkshore"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/85/108729941-avatar.jpg",
+      "best_item": {
+        "id": 9757,
+        "ilvl": null,
+        "name": "Nomad Tunic of Power",
+        "quality": "UNCOMMON",
+        "slot": "Chest"
+      },
+      "boss_kills": {},
+      "class": "Rogue",
+      "dungeons": {},
+      "first_seen": 1796963468,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": "Wetlands",
+      "last_login": 1796963043000,
+      "level": 10,
+      "level_at": {
+        "10": 1796963468
+      },
+      "professions": {
+        "Engineering": 40,
+        "First Aid": 69,
+        "Skinning": 75
+      },
+      "race": "Gnome",
+      "raids": {},
+      "recipes": {
+        "Engineering": [
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
+            "id": 2414,
+            "name": "Rough Dynamite"
+          },
+          {
+            "id": 2415,
+            "name": "Crafted Light Shot"
+          },
+          {
+            "id": 2417,
+            "name": "Handful of Copper Bolts"
+          },
+          {
+            "id": 52650,
+            "name": "Reagent Bot"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          }
+        ],
+        "Skinning": [
+          {
+            "id": 4767,
+            "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
+          }
+        ]
+      },
+      "reputations": {
+        "Darnassus": {
+          "name": "Friendly",
+          "raw": 3137,
+          "tier": 4
+        },
+        "Gnomeregan Exiles": {
+          "name": "Friendly",
+          "raw": 6703,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Friendly",
+          "raw": 5703,
+          "tier": 4
+        },
+        "Stormwind": {
+          "name": "Friendly",
+          "raw": 3137,
+          "tier": 4
+        }
+      },
+      "spec": "Combat",
+      "stats": {
+        "critters": 21,
+        "deaths": 4,
+        "food": 9,
+        "health_potions": 2,
+        "killing_blows": 239,
+        "mobs": 221,
+        "quests": 36
+      },
+      "xp": 1476
     },
     "us:leo-orion": {
       "achievements": {
@@ -3969,7 +4121,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796928342000,
+      "last_login": 1796962990000,
       "level": 12,
       "level_at": {
         "10": 1796351469,
@@ -9073,54 +9225,54 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "10 12 2026 forever hotfixes wow": 1796962570,
-    "10 12 adjustments forever raid wow": 1796962570,
-    "10 and design development episode forever game philosophy podcast the wow": 1796962570,
+    "10 12 2026 forever hotfixes wow": 1796963468,
+    "10 12 adjustments forever raid wow": 1796963468,
+    "10 and design development episode forever game philosophy podcast the wow": 1796963468,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796962570,
-    "11 25 adjustments balance druid": 1796962570,
+    "11 25 adjustments alterac valley": 1796963468,
+    "11 25 adjustments balance druid": 1796963468,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1796962570,
-    "12 4 issue purchase subscription": 1796962570,
-    "12 5 issue purchase subscription": 1796962570,
+    "12 4 7 class incoming tuning": 1796963468,
+    "12 4 issue purchase subscription": 1796963468,
+    "12 5 issue purchase subscription": 1796963468,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796962570,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796963468,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796962570,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796962570,
-    "a explore forever gamepad with wow": 1796962570,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796962570,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796962570,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796962570,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796962570,
-    "and design forever more philosophy podcast the watch wow": 1796962570,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796962570,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796962570,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796963468,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796963468,
+    "a explore forever gamepad with wow": 1796963468,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796963468,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796963468,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796963468,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796963468,
+    "and design forever more philosophy podcast the watch wow": 1796963468,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796963468,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796963468,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1796962570,
+    "and familiar feels forever new s what what wow": 1796963468,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1796962570,
-    "be cant darkmoon decks still used": 1796962570,
+    "azeroth forever in of return to warcraft world": 1796963468,
+    "be cant darkmoon decks still used": 1796963468,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1796962570,
-    "cost forever honor of short story the watch wow": 1796962570,
+    "character gone": 1796963468,
+    "cost forever honor of short story the watch wow": 1796963468,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796962570,
-    "for forever get podcast raiding ready the watch wow": 1796962570,
-    "forever guide new of player s starter to warcraft welcome world": 1796962570,
-    "forever live now of raids warcraft world": 1796962570,
-    "forever live now of warcraft world": 1796962570
+    "eternity forever road short story the the to watch wow": 1796963468,
+    "for forever get podcast raiding ready the watch wow": 1796963468,
+    "forever guide new of player s starter to warcraft welcome world": 1796963468,
+    "forever live now of raids warcraft world": 1796963468,
+    "forever live now of warcraft world": 1796963468
   },
   "news_started": true,
   "owners": {
@@ -9175,6 +9327,13 @@
     },
     "us:jetcar-stormblessed": {
       "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
+    "us:klepta-manic": {
+      "mounts": {
+        "26": "Striped Frostsaber",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -9253,6 +9412,7 @@
       "devil-latterday": "Devil Latterday",
       "heretic-latterday": "Heretic Latterday",
       "jetcar-stormblessed": "Jetcar Stormblessed",
+      "klepta-manic": "Klepta Manic",
       "leo-orion": "Leo Orion",
       "pharaoh-nuff": "Pharaoh Nuff",
       "psalm-witch": "Psalm Witch",
@@ -9305,7 +9465,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 44,
+        "level": 45,
         "name": "Pwanage",
         "rank": 2,
         "region": "us",
@@ -9359,7 +9519,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 32,
+        "level": 33,
         "name": "Jetcar",
         "rank": 1,
         "region": "us",
@@ -9368,7 +9528,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Heretic",
         "rank": 3,
         "region": "us",
@@ -9409,6 +9569,15 @@
         "rank": 5,
         "region": "us",
         "surname": "Latterday"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 10,
+        "name": "Klepta",
+        "rank": 5,
+        "region": "us",
+        "surname": "Manic"
       }
     ],
     "message_ids": [
@@ -9416,7 +9585,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796962572,
+  "saved_at": 1796963470,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -9656,6 +9825,33 @@
           "quests": 211
         },
         "xp": 27620
+      },
+      "us:klepta-manic": {
+        "achievements": 12,
+        "clears": {},
+        "epics": [],
+        "level": 10,
+        "professions": {
+          "Engineering": 40,
+          "First Aid": 69,
+          "Skinning": 75
+        },
+        "rep": {
+          "Darnassus": 3137,
+          "Gnomeregan Exiles": 6703,
+          "Ironforge": 5703,
+          "Stormwind": 3137
+        },
+        "stats": {
+          "critters": 21,
+          "deaths": 4,
+          "food": 9,
+          "health_potions": 2,
+          "killing_blows": 239,
+          "mobs": 221,
+          "quests": 36
+        },
+        "xp": 1476
       },
       "us:leo-orion": {
         "achievements": 9,
@@ -10239,6 +10435,11 @@
         "3130"
       ],
       "us:jetcar-stormblessed": [
+        "3111",
+        "3130"
+      ],
+      "us:klepta-manic": [
+        "26",
         "3111",
         "3130"
       ],
