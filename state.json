@@ -4662,7 +4662,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797024592000,
+      "last_login": 1797026709000,
       "level": 46,
       "level_at": {
         "17": 1794274699,
@@ -5159,7 +5159,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18387,
+          "raw": 18400,
           "tier": 5
         },
         "Everlook": {
@@ -5179,12 +5179,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10101,
+          "raw": 10113,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10950,
+          "raw": 11000,
           "tier": 5
         },
         "Kirin Tor": {
@@ -5209,7 +5209,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14845,
+          "raw": 14857,
           "tier": 5
         }
       },
@@ -5219,17 +5219,17 @@
         "critters": 143,
         "deaths": 73,
         "drinks": 209,
-        "flights": 123,
+        "flights": 124,
         "food": 106,
         "health_potions": 95,
-        "hearths": 52,
+        "hearths": 53,
         "honorable_kills": 5,
         "killing_blows": 2000,
         "mana_potions": 80,
         "mobs": 7534,
-        "quests": 518
+        "quests": 520
       },
-      "xp": 55521
+      "xp": 61549
     },
     "us:rogue-latterday": {
       "achievements": {
@@ -9290,6 +9290,10 @@
     }
   },
   "news_recent": {
+    "adjustments to consumables are now live": {
+      "region": "us",
+      "ts": 1797027373
+    },
     "body:december 3 2026 classes fixed an issue where dire maul tribute buffs were persisting through death paladin retribution fixed an issue where eye for an eye was d": {
       "region": "us",
       "ts": 1796955367
@@ -9297,6 +9301,10 @@
     "body:it was a blast opening barrow deeps hyjal summit and onyxia s lair yesterday and seeing so many players take their best shot s at the new encounters we followed": {
       "region": "us",
       "ts": 1796945467
+    },
+    "body:over the first 48 hours of raids and the adjustments that we made to encounters yesterday we ve been keeping a close eye on raid consumable usage and costs we w": {
+      "region": "us",
+      "ts": 1797027373
     },
     "body:world of warcraft forever invites adventurers to journey deeper into azeroth where familiar places hold new challenges and stories waiting to be discovered put ": {
       "region": "us",
@@ -9317,55 +9325,56 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "10 12 2026 forever hotfixes wow": 1797026470,
-    "10 12 adjustments forever raid wow": 1797026470,
-    "10 and design development episode forever game philosophy podcast the wow": 1797026470,
+    "10 12 2026 forever hotfixes wow": 1797027373,
+    "10 12 adjustments forever raid wow": 1797027373,
+    "10 and design development episode forever game philosophy podcast the wow": 1797027373,
+    "11 12 adjustments are consumables live now to": 1797027373,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1797026470,
-    "11 25 adjustments balance druid": 1797026470,
+    "11 25 adjustments alterac valley": 1797027373,
+    "11 25 adjustments balance druid": 1797027373,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797026470,
-    "12 4 issue purchase subscription": 1797026470,
-    "12 5 issue purchase subscription": 1797026470,
+    "12 4 7 class incoming tuning": 1797027373,
+    "12 4 issue purchase subscription": 1797027373,
+    "12 5 issue purchase subscription": 1797027373,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797026470,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797026470,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797027373,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797027373,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797026470,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797026470,
-    "a explore forever gamepad with wow": 1797026470,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797027373,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797027373,
+    "a explore forever gamepad with wow": 1797027373,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "aketh al comic don forever miss of rising t the warcraft world": 1797026470,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797026470,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1797026470,
-    "and design forever more philosophy podcast the watch wow": 1797026470,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797026470,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797026470,
+    "aketh al comic don forever miss of rising t the warcraft world": 1797027373,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797027373,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1797027373,
+    "and design forever more philosophy podcast the watch wow": 1797027373,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797027373,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797027373,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1797026470,
+    "and familiar feels forever new s what what wow": 1797027373,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1797026470,
-    "be cant darkmoon decks still used": 1797026470,
+    "azeroth forever in of return to warcraft world": 1797027373,
+    "be cant darkmoon decks still used": 1797027373,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797026470,
-    "cost forever honor of short story the watch wow": 1797026470,
+    "character gone": 1797027373,
+    "cost forever honor of short story the watch wow": 1797027373,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797026470,
-    "for forever get podcast raiding ready the watch wow": 1797026470,
-    "forever guide new of player s starter to warcraft welcome world": 1797026470,
-    "forever live now of raids warcraft world": 1797026470,
-    "forever live now of warcraft world": 1797026470
+    "eternity forever road short story the the to watch wow": 1797027373,
+    "for forever get podcast raiding ready the watch wow": 1797027373,
+    "forever guide new of player s starter to warcraft welcome world": 1797027373,
+    "forever live now of raids warcraft world": 1797027373,
+    "forever live now of warcraft world": 1797027373
   },
   "news_started": true,
   "owners": {
@@ -9549,7 +9558,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Sparkee",
         "rank": 3,
         "region": "us",
@@ -9558,7 +9567,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 45,
+        "level": 46,
         "name": "Pwanage",
         "rank": 2,
         "region": "us",
@@ -9657,7 +9666,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 11,
+        "level": 12,
         "name": "Rogue",
         "rank": 5,
         "region": "us",
@@ -9678,7 +9687,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797026471,
+  "saved_at": 1797027375,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
