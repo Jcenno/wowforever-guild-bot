@@ -2445,6 +2445,11 @@
           "count": 3,
           "instance": "Deadmines"
         },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 2,
@@ -2483,6 +2488,14 @@
           "name": "Direhammer Leggings",
           "quality": "RARE"
         },
+        "273031": {
+          "name": "Runemender's Seal",
+          "quality": "RARE"
+        },
+        "273051": {
+          "name": "Violet Sorcerer's Mantle",
+          "quality": "RARE"
+        },
         "273289": {
           "name": "Ogre Loincloth",
           "quality": "RARE"
@@ -2493,6 +2506,10 @@
         },
         "274155": {
           "name": "Geomancer Headdress",
+          "quality": "RARE"
+        },
+        "279840": {
+          "name": "Renewing Footpads",
           "quality": "RARE"
         },
         "279895": {
@@ -2537,9 +2554,9 @@
         }
       },
       "ilvl": 3,
-      "last_explored": "Duskwood",
-      "last_login": 1796941959000,
-      "level": 33,
+      "last_explored": "Wetlands",
+      "last_login": 1796963643000,
+      "level": 34,
       "level_at": {
         "11": 1795418167,
         "12": 1795488371,
@@ -2560,14 +2577,15 @@
         "30": 1796616970,
         "31": 1796705171,
         "32": 1796797867,
-        "33": 1796870768
+        "33": 1796870768,
+        "34": 1796964373
       },
       "professions": {
         "Cooking": 149,
         "First Aid": 132,
         "Fishing": 150,
-        "Mining": 160,
-        "Skinning": 225
+        "Mining": 165,
+        "Skinning": 228
       },
       "race": "Dwarf",
       "raids": {},
@@ -2765,7 +2783,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 6891,
+          "raw": 6991,
           "tier": 4
         },
         "Everlook": {
@@ -2780,13 +2798,18 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10301,
+          "raw": 10401,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 14383,
+          "raw": 14671,
           "tier": 5
+        },
+        "Kirin Tor": {
+          "name": "Neutral",
+          "raw": 868,
+          "tier": 3
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -2800,31 +2823,31 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10623,
+          "raw": 10836,
           "tier": 5
         },
         "Wildhammer Clan": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1295,
           "tier": 3
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 183,
+        "critters": 188,
         "deaths": 27,
-        "drinks": 260,
-        "flights": 48,
+        "drinks": 283,
+        "flights": 50,
         "food": 53,
         "health_potions": 4,
         "hearths": 16,
         "honorable_kills": 1,
-        "killing_blows": 2171,
+        "killing_blows": 2261,
         "mana_potions": 5,
-        "mobs": 4313,
-        "quests": 305
+        "mobs": 4606,
+        "quests": 320
       },
-      "xp": 50421
+      "xp": 49611
     },
     "us:jetcar-stormblessed": {
       "achievements": {
@@ -5209,14 +5232,14 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1796831945000,
+      "last_login": 1796964023000,
       "level": 11,
       "level_at": {
         "10": 1796670071,
         "11": 1796697068
       },
       "professions": {
-        "Cooking": 1,
+        "Cooking": 31,
         "First Aid": 54,
         "Fishing": 86,
         "Herbalism": 75,
@@ -9225,54 +9248,54 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "10 12 2026 forever hotfixes wow": 1796963468,
-    "10 12 adjustments forever raid wow": 1796963468,
-    "10 and design development episode forever game philosophy podcast the wow": 1796963468,
+    "10 12 2026 forever hotfixes wow": 1796964373,
+    "10 12 adjustments forever raid wow": 1796964373,
+    "10 and design development episode forever game philosophy podcast the wow": 1796964373,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1796963468,
-    "11 25 adjustments balance druid": 1796963468,
+    "11 25 adjustments alterac valley": 1796964373,
+    "11 25 adjustments balance druid": 1796964373,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1796963468,
-    "12 4 issue purchase subscription": 1796963468,
-    "12 5 issue purchase subscription": 1796963468,
+    "12 4 7 class incoming tuning": 1796964373,
+    "12 4 issue purchase subscription": 1796964373,
+    "12 5 issue purchase subscription": 1796964373,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796963468,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1796964373,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796963468,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796963468,
-    "a explore forever gamepad with wow": 1796963468,
-    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796963468,
-    "aketh al comic don forever miss of rising t the warcraft world": 1796963468,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796963468,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1796963468,
-    "and design forever more philosophy podcast the watch wow": 1796963468,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796963468,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796963468,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1796964373,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1796964373,
+    "a explore forever gamepad with wow": 1796964373,
+    "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1796964373,
+    "aketh al comic don forever miss of rising t the warcraft world": 1796964373,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1796964373,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1796964373,
+    "and design forever more philosophy podcast the watch wow": 1796964373,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1796964373,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1796964373,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1796963468,
+    "and familiar feels forever new s what what wow": 1796964373,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1796963468,
-    "be cant darkmoon decks still used": 1796963468,
+    "azeroth forever in of return to warcraft world": 1796964373,
+    "be cant darkmoon decks still used": 1796964373,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1796963468,
-    "cost forever honor of short story the watch wow": 1796963468,
+    "character gone": 1796964373,
+    "cost forever honor of short story the watch wow": 1796964373,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1796963468,
-    "for forever get podcast raiding ready the watch wow": 1796963468,
-    "forever guide new of player s starter to warcraft welcome world": 1796963468,
-    "forever live now of raids warcraft world": 1796963468,
-    "forever live now of warcraft world": 1796963468
+    "eternity forever road short story the the to watch wow": 1796964373,
+    "for forever get podcast raiding ready the watch wow": 1796964373,
+    "forever guide new of player s starter to warcraft welcome world": 1796964373,
+    "forever live now of raids warcraft world": 1796964373,
+    "forever live now of warcraft world": 1796964373
   },
   "news_started": true,
   "owners": {
@@ -9585,7 +9608,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1796963470,
+  "saved_at": 1796964375,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
