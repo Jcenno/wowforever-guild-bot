@@ -3384,11 +3384,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/85/108729941-avatar.jpg",
       "best_item": {
-        "id": 279894,
+        "id": 2041,
         "ilvl": null,
-        "name": "Calibrated Blunderbuss",
+        "name": "Tunic of Westfall",
         "quality": "RARE",
-        "slot": "Ranged"
+        "slot": "Chest"
       },
       "boss_kills": {
         "63570": {
@@ -3406,6 +3406,10 @@
       "dungeons": {},
       "first_seen": 1796963468,
       "gear": {
+        "2041": {
+          "name": "Tunic of Westfall",
+          "quality": "RARE"
+        },
         "279894": {
           "name": "Calibrated Blunderbuss",
           "quality": "RARE"
@@ -3413,15 +3417,16 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1797130819000,
-      "level": 16,
+      "last_login": 1797133183000,
+      "level": 17,
       "level_at": {
         "10": 1796963468,
         "12": 1797045374,
         "13": 1797086768,
         "14": 1797111070,
         "15": 1797115569,
-        "16": 1797130874
+        "16": 1797130874,
+        "17": 1797133572
       },
       "professions": {
         "Engineering": 110,
@@ -3581,7 +3586,7 @@
       "reputations": {
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3450,
+          "raw": 3500,
           "tier": 4
         },
         "Gadgetzan": {
@@ -3591,17 +3596,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8485,
+          "raw": 8535,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8203,
+          "raw": 8253,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 3806,
+          "raw": 4006,
           "tier": 4
         }
       },
@@ -3609,15 +3614,15 @@
       "stats": {
         "critters": 52,
         "deaths": 6,
-        "flights": 7,
+        "flights": 8,
         "food": 30,
         "health_potions": 6,
         "hearths": 2,
         "killing_blows": 530,
         "mobs": 836,
-        "quests": 79
+        "quests": 80
       },
-      "xp": 11117
+      "xp": 1317
     },
     "us:leo-orion": {
       "achievements": {
@@ -5421,13 +5426,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/70/107892806-avatar.jpg",
       "best_item": {
-        "id": 279894,
+        "id": 10399,
         "ilvl": null,
-        "name": "Calibrated Blunderbuss",
+        "name": "Blackened Defias Armor",
         "quality": "RARE",
-        "slot": "Ranged"
+        "slot": "Chest"
       },
       "boss_kills": {
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 2,
+          "instance": "Deadmines"
+        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 1,
@@ -5438,29 +5448,46 @@
       "dungeons": {},
       "first_seen": 1796670071,
       "gear": {
+        "10399": {
+          "name": "Blackened Defias Armor",
+          "quality": "RARE"
+        },
+        "10400": {
+          "name": "Blackened Defias Leggings",
+          "quality": "RARE"
+        },
         "279894": {
           "name": "Calibrated Blunderbuss",
+          "quality": "RARE"
+        },
+        "285292": {
+          "name": "Dull Sawblade",
+          "quality": "RARE"
+        },
+        "5192": {
+          "name": "Thief's Blade",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1797124959000,
-      "level": 16,
+      "last_login": 1797133126000,
+      "level": 17,
       "level_at": {
         "10": 1796670071,
         "11": 1796697068,
         "12": 1796968872,
         "13": 1797057970,
         "14": 1797087672,
-        "16": 1797114673
+        "16": 1797114673,
+        "17": 1797133572
       },
       "professions": {
         "Cooking": 74,
         "First Aid": 71,
         "Fishing": 86,
-        "Herbalism": 92,
-        "Skinning": 92
+        "Herbalism": 99,
+        "Skinning": 95
       },
       "race": "Gnome",
       "raids": {},
@@ -5579,7 +5606,7 @@
       "reputations": {
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3368,
+          "raw": 3543,
           "tier": 4
         },
         "Gadgetzan": {
@@ -5589,33 +5616,33 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8303,
+          "raw": 8478,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8060,
+          "raw": 8235,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 3368,
+          "raw": 4143,
           "tier": 4
         }
       },
       "spec": "Combat",
       "stats": {
-        "critters": 54,
+        "critters": 72,
         "deaths": 4,
-        "flights": 3,
-        "food": 27,
-        "health_potions": 5,
+        "flights": 6,
+        "food": 29,
+        "health_potions": 6,
         "hearths": 1,
-        "killing_blows": 582,
-        "mobs": 740,
-        "quests": 82
+        "killing_blows": 659,
+        "mobs": 1109,
+        "quests": 92
       },
-      "xp": 5148
+      "xp": 13619
     },
     "us:runarii-lithandros": {
       "achievements": {
@@ -7431,7 +7458,7 @@
         },
         "63570": {
           "boss": "Edwin VanCleef",
-          "count": 2,
+          "count": 3,
           "instance": "Deadmines"
         },
         "63571": {
@@ -7694,7 +7721,7 @@
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1797124519000,
+      "last_login": 1797132877000,
       "level": 46,
       "level_at": {
         "10": 1794152175,
@@ -8441,16 +8468,16 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 311,
+        "critters": 316,
         "deaths": 43,
         "drinks": 27,
-        "flights": 231,
-        "food": 284,
+        "flights": 232,
+        "food": 285,
         "health_potions": 59,
-        "hearths": 132,
+        "hearths": 133,
         "honorable_kills": 5,
-        "killing_blows": 5469,
-        "mobs": 12738,
+        "killing_blows": 5611,
+        "mobs": 12900,
         "quests": 480
       },
       "xp": 58953
@@ -9627,59 +9654,59 @@
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797132674,
-    "10 and design development episode forever game philosophy podcast the wow": 1797132674,
-    "11 12 2026 forever hotfixes wow": 1797132674,
-    "11 12 adjustments are consumables live now to": 1797132674,
+    "10 12 adjustments forever raid wow": 1797133572,
+    "10 and design development episode forever game philosophy podcast the wow": 1797133572,
+    "11 12 2026 forever hotfixes wow": 1797133572,
+    "11 12 adjustments are consumables live now to": 1797133572,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1797132674,
-    "11 25 adjustments balance druid": 1797132674,
-    "12 15 class forever incoming tuning wow": 1797132674,
-    "12 16 class forever incoming tuning wow": 1797132674,
+    "11 25 adjustments alterac valley": 1797133572,
+    "11 25 adjustments balance druid": 1797133572,
+    "12 15 class forever incoming tuning wow": 1797133572,
+    "12 16 class forever incoming tuning wow": 1797133572,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797132674,
-    "12 4 issue purchase subscription": 1797132674,
-    "12 5 issue purchase subscription": 1797132674,
+    "12 4 7 class incoming tuning": 1797133572,
+    "12 4 issue purchase subscription": 1797133572,
+    "12 5 issue purchase subscription": 1797133572,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797132674,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797132674,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797133572,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797133572,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797132674,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797132674,
-    "a explore forever gamepad with wow": 1797132674,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797133572,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797133572,
+    "a explore forever gamepad with wow": 1797133572,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797132674,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1797132674,
-    "and design forever more philosophy podcast the watch wow": 1797132674,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797132674,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797132674,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797133572,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1797133572,
+    "and design forever more philosophy podcast the watch wow": 1797133572,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797133572,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797133572,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1797132674,
+    "and familiar feels forever new s what what wow": 1797133572,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1797132674,
-    "be cant darkmoon decks still used": 1797132674,
+    "azeroth forever in of return to warcraft world": 1797133572,
+    "be cant darkmoon decks still used": 1797133572,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797132674,
-    "cost forever honor of short story the watch wow": 1797132674,
+    "character gone": 1797133572,
+    "cost forever honor of short story the watch wow": 1797133572,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797132674,
-    "for forever get podcast raiding ready the watch wow": 1797132674,
-    "forever guide new of player s starter to warcraft welcome world": 1797132674,
-    "forever incoming items raid update wow": 1797132674,
-    "forever live now of raids warcraft world": 1797132674,
-    "forever live now of warcraft world": 1797132674
+    "eternity forever road short story the the to watch wow": 1797133572,
+    "for forever get podcast raiding ready the watch wow": 1797133572,
+    "forever guide new of player s starter to warcraft welcome world": 1797133572,
+    "forever incoming items raid update wow": 1797133572,
+    "forever live now of raids warcraft world": 1797133572,
+    "forever live now of warcraft world": 1797133572
   },
   "news_started": true,
   "owners": {
@@ -9992,7 +10019,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797132676,
+  "saved_at": 1797133573,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -10855,6 +10882,18 @@
         "The Deadmines",
         "us:klepta-manic",
         1
+      ],
+      [
+        1797133572,
+        "The Deadmines",
+        "us:steel-appeal",
+        1
+      ],
+      [
+        1797133572,
+        "The Deadmines",
+        "us:rogue-latterday",
+        2
       ]
     ],
     "last_awards": [
