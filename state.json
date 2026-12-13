@@ -2589,7 +2589,7 @@
       },
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1797180912000,
+      "last_login": 1797183374000,
       "level": 36,
       "level_at": {
         "11": 1795418167,
@@ -8566,7 +8566,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 3,
+          "count": 4,
           "instance": "Uldaman"
         },
         "63570": {
@@ -8718,8 +8718,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797138026000,
-      "level": 45,
+      "last_login": 1797183253000,
+      "level": 46,
       "level_at": {
         "18": 1794190280,
         "19": 1794193265,
@@ -8747,7 +8747,8 @@
         "42": 1796706070,
         "43": 1796780770,
         "44": 1796877068,
-        "45": 1797057970
+        "45": 1797057970,
+        "46": 1797183972
       },
       "professions": {
         "Cooking": 65,
@@ -9519,19 +9520,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 110,
-        "deaths": 99,
-        "drinks": 1823,
-        "flights": 102,
+        "deaths": 100,
+        "drinks": 1857,
+        "flights": 103,
         "food": 317,
         "health_potions": 61,
         "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 3475,
+        "killing_blows": 3557,
         "mana_potions": 31,
-        "mobs": 8213,
+        "mobs": 8483,
         "quests": 499
       },
-      "xp": 106237
+      "xp": 10683
     }
   },
   "group": {
@@ -9692,59 +9693,59 @@
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797183068,
-    "10 and design development episode forever game philosophy podcast the wow": 1797183068,
-    "11 12 2026 forever hotfixes wow": 1797183068,
-    "11 12 adjustments are consumables live now to": 1797183068,
+    "10 12 adjustments forever raid wow": 1797183972,
+    "10 and design development episode forever game philosophy podcast the wow": 1797183972,
+    "11 12 2026 forever hotfixes wow": 1797183972,
+    "11 12 adjustments are consumables live now to": 1797183972,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
     "11 2026 25 forever hotfixes wow": 1796162471,
-    "11 25 adjustments alterac valley": 1797183068,
-    "11 25 adjustments balance druid": 1797183068,
-    "12 15 class forever incoming tuning wow": 1797183068,
-    "12 16 class forever incoming tuning wow": 1797183068,
+    "11 25 adjustments alterac valley": 1797183972,
+    "11 25 adjustments balance druid": 1797183972,
+    "12 15 class forever incoming tuning wow": 1797183972,
+    "12 16 class forever incoming tuning wow": 1797183972,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797183068,
-    "12 4 issue purchase subscription": 1797183068,
-    "12 5 issue purchase subscription": 1797183068,
+    "12 4 7 class incoming tuning": 1797183972,
+    "12 4 issue purchase subscription": 1797183972,
+    "12 5 issue purchase subscription": 1797183972,
     "12 9 forever go live of raids warcraft world": 1796857273,
-    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797183068,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797183068,
+    "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797183972,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797183972,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797183068,
-    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797183068,
-    "a explore forever gamepad with wow": 1797183068,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797183972,
+    "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797183972,
+    "a explore forever gamepad with wow": 1797183972,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
-    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797183068,
-    "and class design echoes forever in more of the weekly worldcore wow wow": 1797183068,
-    "and design forever more philosophy podcast the watch wow": 1797183068,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797183068,
-    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797183068,
+    "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797183972,
+    "and class design echoes forever in more of the weekly worldcore wow wow": 1797183972,
+    "and design forever more philosophy podcast the watch wow": 1797183972,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797183972,
+    "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797183972,
     "and economy exploit heuristic hold lockbox": 1796850068,
-    "and familiar feels forever new s what what wow": 1797183068,
+    "and familiar feels forever new s what what wow": 1797183972,
     "another exploit": 1796922971,
-    "azeroth forever in of return to warcraft world": 1797183068,
-    "be cant darkmoon decks still used": 1797183068,
+    "azeroth forever in of return to warcraft world": 1797183972,
+    "be cant darkmoon decks still used": 1797183972,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797183068,
-    "cost forever honor of short story the watch wow": 1797183068,
+    "character gone": 1797183972,
+    "cost forever honor of short story the watch wow": 1797183972,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797183068,
-    "for forever get podcast raiding ready the watch wow": 1797183068,
-    "forever guide new of player s starter to warcraft welcome world": 1797183068,
-    "forever incoming items raid update wow": 1797183068,
-    "forever live now of raids warcraft world": 1797183068,
-    "forever live now of warcraft world": 1797183068
+    "eternity forever road short story the the to watch wow": 1797183972,
+    "for forever get podcast raiding ready the watch wow": 1797183972,
+    "forever guide new of player s starter to warcraft welcome world": 1797183972,
+    "forever incoming items raid update wow": 1797183972,
+    "forever live now of raids warcraft world": 1797183972,
+    "forever live now of warcraft world": 1797183972
   },
   "news_started": true,
   "owners": {
@@ -10058,7 +10059,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797183070,
+  "saved_at": 1797183973,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -10938,6 +10939,12 @@
         1797134474,
         "Zul'Farrak",
         "us:pwanage-ownage",
+        1
+      ],
+      [
+        1797183972,
+        "Uldaman",
+        "us:whizz-aard",
         1
       ]
     ],
