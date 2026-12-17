@@ -4895,7 +4895,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797461967000,
+      "last_login": 1797510133000,
       "level": 47,
       "level_at": {
         "17": 1794274699,
@@ -4932,199 +4932,51 @@
         "Cooking": 206,
         "First Aid": 260,
         "Fishing": 115,
-        "Herbalism": 283
+        "Herbalism": 284
       },
       "race": "Night Elf",
       "raids": {},
       "recipes": {
         "Alchemy": [
           {
+            "id": 5998,
+            "name": "Elixir of Defense"
+          },
+          {
             "id": 12322,
             "name": "Draught of Greater Water Breathing"
-          },
-          {
-            "id": 1814,
-            "name": "Elixir of Wisdom"
-          },
-          {
-            "id": 1816,
-            "name": "Lesser Mana Potion"
-          },
-          {
-            "id": 1819,
-            "name": "Lesser Troll's Blood Elixir"
-          },
-          {
-            "id": 1820,
-            "name": "Elixir of Lesser Defense"
-          },
-          {
-            "id": 1822,
-            "name": "Elixir of Ogre Strength"
-          },
-          {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1833,
-            "name": "Elixir of Minor Agility"
           },
           {
             "id": 1931,
             "name": "Lesser Invisibility Potion"
           },
           {
-            "id": 1933,
-            "name": "Elixir of Lesser Fortitude"
-          },
-          {
-            "id": 1935,
-            "name": "Mana Potion"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 1379,
-            "name": "Minor Mana Potion"
-          },
-          {
-            "id": 1380,
-            "name": "Minor Rejuvenation Potion"
-          },
-          {
-            "id": 1382,
-            "name": "Elixir of Minor Fortitude"
-          },
-          {
-            "id": 5997,
-            "name": "Elixir of Agility"
-          },
-          {
-            "id": 5998,
-            "name": "Elixir of Defense"
-          },
-          {
-            "id": 5999,
-            "name": "Oil of Immolation"
-          },
-          {
-            "id": 6000,
-            "name": "Greater Mana Potion"
-          },
-          {
-            "id": 6008,
-            "name": "Draught of Detect Undead"
-          },
-          {
-            "id": 6009,
-            "name": "Arcane Elixir"
-          },
-          {
-            "id": 6011,
-            "name": "Elixir of Greater Intellect"
-          },
-          {
-            "id": 6013,
-            "name": "Elixir of Greater Agility"
-          },
-          {
-            "id": 6019,
-            "name": "Draught of Detect Demon"
-          },
-          {
-            "id": 8596,
-            "name": "Dreamless Sleep Potion"
-          },
-          {
-            "id": 9936,
-            "name": "Stonescale Oil"
-          },
-          {
-            "id": 6848,
-            "name": "Catseye Draught"
-          },
-          {
-            "id": 4393,
-            "name": "Blackmouth Oil"
-          },
-          {
-            "id": 4394,
-            "name": "Fire Oil"
-          },
-          {
-            "id": 4395,
-            "name": "Swim Speed Potion"
-          },
-          {
-            "id": 4396,
-            "name": "Elixir of Fire Power"
-          },
-          {
-            "id": 9938,
-            "name": "Superior Mana Potion"
-          },
-          {
-            "id": 4004,
-            "name": "Free Action Potion"
-          },
-          {
-            "id": 4006,
-            "name": "Great Rage Potion"
-          },
-          {
-            "id": 4176,
-            "name": "Draught of Water Breathing"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
-          },
-          {
-            "id": 52646,
-            "name": "Mana Well"
-          },
-          {
-            "id": 54453,
-            "name": "Cerulean Dye"
-          },
-          {
-            "id": 54454,
-            "name": "Magenta Dye"
-          },
-          {
-            "id": 54455,
-            "name": "Viridian Dye"
-          },
-          {
-            "id": 54456,
-            "name": "Sulfuric Acid"
-          },
-          {
-            "id": 54537,
-            "name": "Minor Cleric's Elixir"
-          },
-          {
-            "id": 54538,
-            "name": "Lesser Cleric's Elixir"
-          },
-          {
-            "id": 54546,
-            "name": "Minor Mageblood Elixir"
+            "id": 1814,
+            "name": "Elixir of Wisdom"
           },
           {
             "id": 54547,
             "name": "Lesser Mageblood Elixir"
           },
           {
-            "id": 54656,
-            "name": "Lesser Spellblasting Potion"
+            "id": 52646,
+            "name": "Mana Well"
           },
           {
-            "id": 54667,
-            "name": "Minor Mender's Potion"
+            "id": 4176,
+            "name": "Draught of Water Breathing"
+          },
+          {
+            "id": 1380,
+            "name": "Minor Rejuvenation Potion"
+          },
+          {
+            "id": 54454,
+            "name": "Magenta Dye"
+          },
+          {
+            "id": 6019,
+            "name": "Draught of Detect Demon"
           },
           {
             "id": 54670,
@@ -5135,130 +4987,190 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 6009,
+            "name": "Arcane Elixir"
+          },
+          {
+            "id": 1933,
+            "name": "Elixir of Lesser Fortitude"
+          },
+          {
+            "id": 4004,
+            "name": "Free Action Potion"
+          },
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 1820,
+            "name": "Elixir of Lesser Defense"
+          },
+          {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
+            "id": 9936,
+            "name": "Stonescale Oil"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 9938,
+            "name": "Superior Mana Potion"
+          },
+          {
+            "id": 1833,
+            "name": "Elixir of Minor Agility"
+          },
+          {
+            "id": 54667,
+            "name": "Minor Mender's Potion"
+          },
+          {
+            "id": 6008,
+            "name": "Draught of Detect Undead"
+          },
+          {
+            "id": 54455,
+            "name": "Viridian Dye"
+          },
+          {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
+            "id": 54538,
+            "name": "Lesser Cleric's Elixir"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1816,
+            "name": "Lesser Mana Potion"
+          },
+          {
+            "id": 54537,
+            "name": "Minor Cleric's Elixir"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 6011,
+            "name": "Elixir of Greater Intellect"
+          },
+          {
+            "id": 54656,
+            "name": "Lesser Spellblasting Potion"
+          },
+          {
+            "id": 1822,
+            "name": "Elixir of Ogre Strength"
+          },
+          {
+            "id": 4393,
+            "name": "Blackmouth Oil"
+          },
+          {
+            "id": 5997,
+            "name": "Elixir of Agility"
+          },
+          {
+            "id": 1935,
+            "name": "Mana Potion"
+          },
+          {
+            "id": 1819,
+            "name": "Lesser Troll's Blood Elixir"
+          },
+          {
+            "id": 4396,
+            "name": "Elixir of Fire Power"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
+          },
+          {
+            "id": 4394,
+            "name": "Fire Oil"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 4006,
+            "name": "Great Rage Potion"
+          },
+          {
+            "id": 6013,
+            "name": "Elixir of Greater Agility"
+          },
+          {
+            "id": 54546,
+            "name": "Minor Mageblood Elixir"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
+          },
+          {
+            "id": 8596,
+            "name": "Dreamless Sleep Potion"
           }
         ],
         "Cooking": [
           {
-            "id": 1871,
-            "name": "Crocolisk Steak"
+            "id": 1546,
+            "name": "Redridge Goulash"
           },
           {
             "id": 1872,
             "name": "Blood Sausage"
           },
           {
-            "id": 1873,
-            "name": "Murloc Fin Soup"
-          },
-          {
-            "id": 1901,
-            "name": "Big Bear Steak"
-          },
-          {
-            "id": 1903,
-            "name": "Tasty Lion Steak"
-          },
-          {
-            "id": 1904,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1539,
-            "name": "Goretusk Liver Pie"
-          },
-          {
-            "id": 1540,
-            "name": "Westfall Stew"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
-            "id": 1544,
-            "name": "Cooked Crab Claw"
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
           },
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
           },
           {
-            "id": 1546,
-            "name": "Redridge Goulash"
-          },
-          {
-            "id": 1548,
-            "name": "Seasoned Wolf Kabob"
-          },
-          {
-            "id": 3926,
-            "name": "Kaldorei Spider Kabob"
-          },
-          {
-            "id": 1674,
-            "name": "Beer Basted Boar Ribs"
-          },
-          {
-            "id": 8620,
-            "name": "Jungle Stew"
-          },
-          {
-            "id": 3930,
-            "name": "Strider Stew"
-          },
-          {
-            "id": 3933,
-            "name": "Lean Venison"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
+            "id": 1901,
+            "name": "Big Bear Steak"
           },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
           },
           {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
+            "id": 54481,
+            "name": "Mrrggl Smrrthle"
           },
           {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
           },
           {
             "id": 4786,
@@ -5269,26 +5181,150 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 8620,
+            "name": "Jungle Stew"
+          },
+          {
+            "id": 1674,
+            "name": "Beer Basted Boar Ribs"
+          },
+          {
+            "id": 1540,
+            "name": "Westfall Stew"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 3926,
+            "name": "Kaldorei Spider Kabob"
+          },
+          {
+            "id": 1539,
+            "name": "Goretusk Liver Pie"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1548,
+            "name": "Seasoned Wolf Kabob"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1871,
+            "name": "Crocolisk Steak"
+          },
+          {
+            "id": 1544,
+            "name": "Cooked Crab Claw"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 3933,
+            "name": "Lean Venison"
+          },
+          {
             "id": 54475,
             "name": "Root Tea"
           },
           {
-            "id": 54481,
-            "name": "Mrrggl Smrrthle"
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1873,
+            "name": "Murloc Fin Soup"
+          },
+          {
+            "id": 1903,
+            "name": "Tasty Lion Steak"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 3930,
+            "name": "Strider Stew"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
+          {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
           {
             "id": 4414,
             "name": "Silk Bandage"
           },
           {
-            "id": 4415,
-            "name": "Heavy Silk Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 55742,
+            "name": "Leather Tourniquet"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
           },
           {
             "id": 4417,
             "name": "Anti-Venom"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
           },
           {
             "id": 4418,
@@ -5299,48 +5335,16 @@
             "name": "Linen Bandage"
           },
           {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
-          {
-            "id": 5767,
-            "name": "Mageweave Bandage"
-          },
-          {
-            "id": 5768,
-            "name": "Heavy Mageweave Bandage"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
             "id": 54191,
             "name": "Minor Healing Potion"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
-            "id": 54193,
-            "name": "Healing Potion"
-          },
-          {
-            "id": 55742,
-            "name": "Leather Tourniquet"
-          },
-          {
-            "id": 55743,
-            "name": "Woolen Tourniquet"
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 55747,
@@ -5349,15 +5353,19 @@
         ],
         "Fishing": [
           {
-            "id": 4345,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4345,
+            "name": "Fishing"
           }
         ],
         "Herbalism": [
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
           {
             "id": 6216,
             "name": "Herbalism"
@@ -5369,10 +5377,6 @@
           {
             "id": 54117,
             "name": "Herbalism"
-          },
-          {
-            "id": 52642,
-            "name": "Incense Candle"
           }
         ]
       },
@@ -5457,6 +5461,11 @@
           "raw": 2265,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
           "raw": 14941,
@@ -5467,19 +5476,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 143,
-        "deaths": 80,
-        "drinks": 212,
-        "flights": 131,
-        "food": 113,
+        "deaths": 84,
+        "drinks": 214,
+        "flights": 132,
+        "food": 114,
         "health_potions": 97,
-        "hearths": 56,
+        "hearths": 57,
         "honorable_kills": 5,
-        "killing_blows": 2024,
+        "killing_blows": 2032,
         "mana_potions": 83,
-        "mobs": 7932,
-        "quests": 537
+        "mobs": 7940,
+        "quests": 546
       },
-      "xp": 89422
+      "xp": 113397
     },
     "us:rogue-latterday": {
       "achievements": {
@@ -9949,71 +9958,71 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "1 2 60 about category forever patch ptr the wow": 1797509774,
-    "1 2 60 development notes patch ptr": 1797509774,
-    "1 2 60 forever patch public realm test the wow": 1797509774,
+    "1 2 60 about category forever patch ptr the wow": 1797510685,
+    "1 2 60 development notes patch ptr": 1797510685,
+    "1 2 60 forever patch public realm test the wow": 1797510685,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797509774,
-    "10 and design development episode forever game philosophy podcast the wow": 1797509774,
+    "10 12 adjustments forever raid wow": 1797510685,
+    "10 and design development episode forever game philosophy podcast the wow": 1797510685,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797509774,
+    "11 12 adjustments are consumables live now to": 1797510685,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
-    "11 25 adjustments alterac valley": 1797509774,
+    "11 25 adjustments alterac valley": 1797510685,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797509774,
-    "12 16 2026 forever hotfixes wow": 1797509774,
-    "12 16 additional adjustments forever raid wow": 1797509774,
-    "12 16 class forever incoming tuning wow": 1797509774,
+    "12 15 class forever incoming tuning wow": 1797510685,
+    "12 16 2026 forever hotfixes wow": 1797510685,
+    "12 16 additional adjustments forever raid wow": 1797510685,
+    "12 16 class forever incoming tuning wow": 1797510685,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797509774,
-    "12 4 issue purchase subscription": 1797509774,
-    "12 5 issue purchase subscription": 1797509774,
+    "12 4 7 class incoming tuning": 1797510685,
+    "12 4 issue purchase subscription": 1797510685,
+    "12 5 issue purchase subscription": 1797510685,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797509774,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797509774,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797510685,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797510685,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797509774,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797510685,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "accordingly also buffed gear get needs pvp to": 1797509774,
+    "accordingly also buffed gear get needs pvp to": 1797510685,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797509774,
+    "after didnt last lockouts maintenance raid reset": 1797510685,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797509774,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797509774,
+    "and design forever more philosophy podcast the watch wow": 1797510685,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797510685,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797509774,
+    "as be gear going is pvp to updated well": 1797510685,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797509774,
+    "be cant darkmoon decks still used": 1797510685,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797509774,
+    "character gone": 1797510685,
     "cost forever honor of short story the watch wow": 1797379272,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797509774,
-    "for forever get podcast raiding ready the watch wow": 1797509774,
+    "eternity forever road short story the the to watch wow": 1797510685,
+    "for forever get podcast raiding ready the watch wow": 1797510685,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797509774,
-    "forever live now of raids warcraft world": 1797509774,
+    "forever incoming items raid update wow": 1797510685,
+    "forever live now of raids warcraft world": 1797510685,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797509774
+    "hasn lockout raid reset t weekly yet": 1797510685
   },
   "news_started": true,
   "owners": {
@@ -10327,7 +10336,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797509776,
+  "saved_at": 1797510687,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
