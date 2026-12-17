@@ -6877,16 +6877,16 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/123/98360955-avatar.jpg",
       "best_item": {
-        "id": 1937,
+        "id": 273846,
         "ilvl": null,
-        "name": "Buzz Saw",
+        "name": "Twilight Lord Girdle",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Waist"
       },
       "boss_kills": {
         "6137": {
           "boss": "Aku'mai",
-          "count": 1,
+          "count": 2,
           "instance": "Blackfathom Deeps"
         },
         "63570": {
@@ -6904,6 +6904,10 @@
       "dungeons": {},
       "first_seen": 1795918570,
       "gear": {
+        "11121": {
+          "name": "Darkwater Talwar",
+          "quality": "RARE"
+        },
         "1937": {
           "name": "Buzz Saw",
           "quality": "RARE"
@@ -6914,6 +6918,10 @@
         },
         "273293": {
           "name": "Bandsaw Wristbands",
+          "quality": "RARE"
+        },
+        "273846": {
+          "name": "Twilight Lord Girdle",
           "quality": "RARE"
         },
         "5192": {
@@ -6931,7 +6939,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1797398865000,
+      "last_login": 1797488513000,
       "level": 29,
       "level_at": {
         "13": 1795918570,
@@ -6960,76 +6968,20 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1874,
-            "name": "Crocolisk Gumbo"
-          },
-          {
-            "id": 1875,
-            "name": "Curiously Tasty Omelet"
-          },
-          {
-            "id": 1901,
-            "name": "Big Bear Steak"
-          },
-          {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
           },
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
           },
           {
-            "id": 3933,
-            "name": "Lean Venison"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
+            "id": 1901,
+            "name": "Big Bear Steak"
           },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -7040,46 +6992,102 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1874,
+            "name": "Crocolisk Gumbo"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 3933,
+            "name": "Lean Venison"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1841,
             "name": "Heavy Wool Bandage"
           },
           {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
           },
           {
             "id": 54193,
             "name": "Healing Potion"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           },
           {
             "id": 55747,
@@ -7094,10 +7102,6 @@
         ],
         "Herbalism": [
           {
-            "id": 1419,
-            "name": "Herbalism"
-          },
-          {
             "id": 2041,
             "name": "Herbalism"
           },
@@ -7108,28 +7112,32 @@
           {
             "id": 52642,
             "name": "Incense Candle"
+          },
+          {
+            "id": 1419,
+            "name": "Herbalism"
           }
         ],
         "Skinning": [
           {
-            "id": 4768,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 4768,
+            "name": "Skinning"
           }
         ]
       },
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 350,
+          "raw": 700,
           "tier": 3
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 6196,
+          "raw": 6546,
           "tier": 4
         },
         "Gnomeregan Exiles": {
@@ -7150,19 +7158,19 @@
       },
       "spec": "Fury",
       "stats": {
-        "critters": 118,
+        "critters": 119,
         "deaths": 11,
         "drinks": 4,
         "flights": 27,
-        "food": 99,
+        "food": 103,
         "health_potions": 26,
         "hearths": 12,
         "honorable_kills": 1,
-        "killing_blows": 2012,
-        "mobs": 2823,
-        "quests": 197
+        "killing_blows": 2065,
+        "mobs": 2997,
+        "quests": 199
       },
-      "xp": 2102
+      "xp": 25906
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -9941,71 +9949,71 @@
   },
   "news_seen": {
     "1 12 2026 forever hotfixes wow": 1796343372,
-    "1 2 60 about category forever patch ptr the wow": 1797488173,
-    "1 2 60 development notes patch ptr": 1797488173,
-    "1 2 60 forever patch public realm test the wow": 1797488173,
+    "1 2 60 about category forever patch ptr the wow": 1797489070,
+    "1 2 60 development notes patch ptr": 1797489070,
+    "1 2 60 forever patch public realm test the wow": 1797489070,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797488173,
-    "10 and design development episode forever game philosophy podcast the wow": 1797488173,
+    "10 12 adjustments forever raid wow": 1797489070,
+    "10 and design development episode forever game philosophy podcast the wow": 1797489070,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797488173,
+    "11 12 adjustments are consumables live now to": 1797489070,
     "11 13 lost purchase refunds training": 1796328074,
     "11 14 adjustment dungeon level player xp": 1796407274,
     "11 15 adjustment dungeon level player xp": 1796412671,
     "11 17 abuse actions blackmaw for hold": 1796436071,
-    "11 25 adjustments alterac valley": 1797488173,
+    "11 25 adjustments alterac valley": 1797489070,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797488173,
-    "12 16 2026 forever hotfixes wow": 1797488173,
-    "12 16 additional adjustments forever raid wow": 1797488173,
-    "12 16 class forever incoming tuning wow": 1797488173,
+    "12 15 class forever incoming tuning wow": 1797489070,
+    "12 16 2026 forever hotfixes wow": 1797489070,
+    "12 16 additional adjustments forever raid wow": 1797489070,
+    "12 16 class forever incoming tuning wow": 1797489070,
     "12 2026 3 forever hotfixes wow": 1796436970,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797488173,
-    "12 4 issue purchase subscription": 1797488173,
-    "12 5 issue purchase subscription": 1797488173,
+    "12 4 7 class incoming tuning": 1797489070,
+    "12 4 issue purchase subscription": 1797489070,
+    "12 5 issue purchase subscription": 1797489070,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797488173,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797488173,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797489070,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797489070,
     "7 episode forever ft ing lore nerds nobbel87 out platinum podcast the turbo wow wow": 1796320872,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797488173,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797489070,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "accordingly also buffed gear get needs pvp to": 1797488173,
+    "accordingly also buffed gear get needs pvp to": 1797489070,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797488173,
+    "after didnt last lockouts maintenance raid reset": 1797489070,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797488173,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797488173,
+    "and design forever more philosophy podcast the watch wow": 1797489070,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797489070,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797488173,
+    "as be gear going is pvp to updated well": 1797489070,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797488173,
+    "be cant darkmoon decks still used": 1797489070,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797488173,
+    "character gone": 1797489070,
     "cost forever honor of short story the watch wow": 1797379272,
     "dungeon increased majority the wants xp": 1796407274,
     "episode forever lore podcast the the watch wow": 1796319071,
-    "eternity forever road short story the the to watch wow": 1797488173,
-    "for forever get podcast raiding ready the watch wow": 1797488173,
+    "eternity forever road short story the the to watch wow": 1797489070,
+    "for forever get podcast raiding ready the watch wow": 1797489070,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797488173,
-    "forever live now of raids warcraft world": 1797488173,
+    "forever incoming items raid update wow": 1797489070,
+    "forever live now of raids warcraft world": 1797489070,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797488173
+    "hasn lockout raid reset t weekly yet": 1797489070
   },
   "news_started": true,
   "owners": {
@@ -10319,7 +10327,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797488174,
+  "saved_at": 1797489071,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -11087,6 +11095,12 @@
         1797484572,
         "Zul'Farrak",
         "us:whizz-aard",
+        1
+      ],
+      [
+        1797489070,
+        "Blackfathom Deeps",
+        "us:sinner-latterday",
         1
       ]
     ],
