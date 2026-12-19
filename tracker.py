@@ -58,6 +58,7 @@ Usage:
 
 import argparse
 import base64
+import hashlib
 import json
 import time
 import os
@@ -1295,6 +1296,135 @@ def build_professions_board(entries, settings):
     }]
 
 
+# ---------------------------------------------------------------- Picture boards (#crew-roster)
+
+ROLE_SPEC = {("Healer", "Druid"): "Restoration", ("Healer", "Shaman"): "Restoration", ("Healer", "Priest"): "Holy",
+             ("Healer", "Paladin"): "Holy", ("Tank", "Druid"): "Feral", ("Tank", "Warrior"): "Protection",
+             ("Tank", "Paladin"): "Protection"}
+NEW_HIRES = "New Hires"
+
+
+def short_spec(cls, spec, role):
+    """Plain spec name for the board: 'Elemental Combat' -> 'Elemental'; a fixed raid role wins over the talent guess."""
+    want = ROLE_SPEC.get((role, cls))
+    key = (cls, spec)
+    if want and not (key in HEAL_SPECS if role == "Healer" else key in TANK_SPECS):
+        spec = want
+    return {"Elemental Combat": "Elemental", "Shadow Magic": "Shadow", "Feral Combat": "Feral"}.get(spec or "", spec or "")
+
+
+def guild_ranks(state, guild):
+    """{slug: (rank number, rank name)} from the last guild roster."""
+    names = {str(k): v for k, v in (guild.get("rank_names") or {}).items()}
+    out = {}
+    for m in (state.get("roster") or {}).get("members_full") or []:
+        if m.get("rank") is not None:
+            out[char_slug(m)] = (m["rank"], names.get(str(m["rank"]), ""))
+    return out
+
+
+def build_crews(entries, ranks):
+    """
+    Group characters by player ("crew"). The main is the character linked in Discord, else the highest level.
+    Crews sort by guild rank, then by their main's level; anyone with no owner goes in New Hires at the end.
+    """
+    now_ts = time.time()
+    crews = {}
+    for c, s in entries:
+        owner = c.get("owner") or ""
+        if c.get("discord") and c["discord"] in DISCORD_OWNER:
+            owner = DISCORD_OWNER[c["discord"]]
+        crews.setdefault(owner or NEW_HIRES, []).append((c, s))
+    out = []
+    for owner, rows in crews.items():
+        rows.sort(key=lambda cs: (-(cs[1].get("level") or 0), display_name(cs[0])))
+        if owner != NEW_HIRES:
+            linked = [cs for cs in rows if cs[0].get("discord")]
+            if linked:
+                rows.remove(linked[0])
+                rows.insert(0, linked[0])
+        best = min((ranks.get(char_slug(c), (99, ""))) for c, _ in rows)
+        chars = []
+        for c, s in rows:
+            role = raid_role(s)
+            cls = s.get("class") or ""
+            days = int((now_ts - s["last_login"] / 1000) // 86400) if s.get("last_login") else 0
+            chars.append({"level": s.get("level"), "name": display_name(c), "cls": cls,
+                          "spec": short_spec(cls, s.get("spec"), role),
+                          "role": {"Tank": "TANK", "Healer": "HEAL"}.get(role, ""),
+                          "away": days if days >= 7 else 0, "url": armory_url(c)})
+        out.append({"name": owner, "rank": "" if owner == NEW_HIRES else best[1], "sort": (owner == NEW_HIRES, best[0], -(chars[0]["level"] or 0)),
+                    "chars": chars})
+    out.sort(key=lambda cr: cr["sort"])
+    return out
+
+
+def roster_stats(entries, crews):
+    levels = [s.get("level") or 0 for _, s in entries]
+    roles = [raid_role(s) for _, s in entries]
+    players = sum(1 for cr in crews if cr["name"] != NEW_HIRES) + sum(len(cr["chars"]) for cr in crews if cr["name"] == NEW_HIRES)
+    return [(len(entries), "miners"), (players, "players"), (round(sum(levels) / len(levels)) if levels else 0, "avg level"),
+            (roles.count("Tank"), "tanks"), (roles.count("Healer"), "healers"), (roles.count("DPS"), "dps")]
+
+
+def profession_groups(entries):
+    groups = {"Crafting": {}, "Gathering": {}, "Secondary": {}}
+    for c, snap in entries:
+        for prof, skill in (snap.get("professions") or {}).items():
+            if not skill or skill < 5 or prof.lower() == "riding":
+                continue
+            group = "Secondary" if prof.lower() in SECONDARY_PROFS else "Gathering" if prof.lower() in GATHERING else "Crafting"
+            groups[group].setdefault(prof, []).append((c["name"], skill))
+    out = []
+    for g in ("Crafting", "Gathering", "Secondary"):
+        profs = [(p, sorted(people, key=lambda r: (-r[1], r[0]))) for p, people in sorted(groups[g].items())]
+        out.append((g, profs))
+    return out
+
+
+def build_picture_boards(entries, settings, state, guild):
+    """
+    The #crew-roster cards as pictures: [{"embeds": [...], "file": (filename, png bytes)}].
+    Each picture sits in its own embed with a small line of Armory links under it.
+    Returns None when Pillow is not installed, so the caller keeps the text cards.
+    """
+    import boards
+    if not boards.available():
+        return None
+    crews = build_crews(entries, guild_ranks(state, guild))
+    links = []
+    for cr in crews:
+        names = " · ".join(f"[{ch['name']}]({ch['url']})" for ch in cr["chars"])
+        links.append(f"-# **{cr['name']}** · {names}")
+    roster = {"embeds": [
+        {"color": ROSTER_COLOR, "image": {"url": "attachment://crew-roster.png"}},
+        {"color": ROSTER_COLOR, "description": "-# Armory pages:\n" + "\n".join(links)},
+    ], "file": ("crew-roster.png", boards.render_roster(crews, roster_stats(entries, crews)))}
+    groups = profession_groups(entries)
+    count = sum(len(p) for _, profs in groups for _, p in profs)
+    prof_stats = [(sum(len(profs) for g, profs in groups if g != "Secondary"), "trades"), (count, "skills on record")]
+    workshop = {"embeds": [
+        {"color": 0x9B59B6, "image": {"url": "attachment://workshop.png"}},
+        {"color": 0x9B59B6, "description": "-# Recipes, mat costs and what sells: [AH tracker](https://ah-watcher.jcenno.workers.dev/?tab=craft), under **Crafting**."},
+    ], "file": ("workshop.png", boards.render_professions(groups, prof_stats))}
+    return [roster, workshop]
+
+
+def multipart(payload, file):
+    """A Discord webhook body with one attached file (payload_json plus files[0])."""
+    import uuid
+    b = uuid.uuid4().hex
+    name, data = file
+    parts = [
+        f"--{b}\r\nContent-Disposition: form-data; name=\"payload_json\"\r\nContent-Type: application/json\r\n\r\n".encode()
+        + json.dumps(payload).encode() + b"\r\n",
+        f"--{b}\r\nContent-Disposition: form-data; name=\"files[0]\"; filename=\"{name}\"\r\nContent-Type: image/png\r\n\r\n".encode()
+        + data + b"\r\n",
+        f"--{b}--\r\n".encode(),
+    ]
+    return {"Content-Type": f"multipart/form-data; boundary={b}"}, b"".join(parts)
+
+
 def upsert_roster_board(webhook, embeds_list, state):
     """
     One Discord message per board card (Roster, Crafting, Gathering, Secondary),
@@ -1306,18 +1436,33 @@ def upsert_roster_board(webhook, embeds_list, state):
     roster_state = state.setdefault("roster", {})
     ids = list(roster_state.get("message_ids") or ([roster_state["message_id"]] if roster_state.get("message_id") else []))
     new_ids = []
-    for i, embed in enumerate(embeds_list):
-        embed = fit_embed(embed)
-        payload = {"embeds": [embed], "allowed_mentions": {"parse": []}}
+    hashes = list(roster_state.get("hashes") or [])
+    new_hashes = []
+    for i, card in enumerate(embeds_list):
+        # a card is either one embed (text board) or {"embeds": [...], "file": (name, png)} (picture board)
+        if "embeds" in card:
+            embeds, file = [fit_embed(e) for e in card["embeds"]], card.get("file")
+        else:
+            embeds, file = [fit_embed(card)], None
+        payload = {"embeds": embeds, "allowed_mentions": {"parse": []}}
+        stamp = hashlib.sha1(json.dumps([{k: v for k, v in e.items() if k != "timestamp"} for e in embeds], sort_keys=True).encode()
+                             + (file[1] if file else b"")).hexdigest()
+        new_hashes.append(stamp)
         msg_id = ids[i] if i < len(ids) else None
+        if msg_id and i < len(hashes) and hashes[i] == stamp:
+            new_ids.append(msg_id)  # nothing changed: leave the message alone
+            continue
         if msg_id:
-            status, _ = http("PATCH", f"{base}/messages/{msg_id}", {"Content-Type": "application/json"}, json.dumps(payload).encode())
+            edit = {**payload, "attachments": []} if file else payload
+            headers, data = multipart(edit, file) if file else ({"Content-Type": "application/json"}, json.dumps(edit).encode())
+            status, _ = http("PATCH", f"{base}/messages/{msg_id}", headers, data)
             if status in (200, 204):
                 new_ids.append(msg_id)
                 continue
             print(f"[info] board message {msg_id} not editable (HTTP {status}); posting a new one")
-        status, body = http("POST", f"{base}?wait=true", {"Content-Type": "application/json"},
-                            json.dumps({"username": "The Canary", "avatar_url": CANARY_AVATAR, "flags": 4096, **payload}).encode())
+        post = {"username": "The Canary", "avatar_url": CANARY_AVATAR, "flags": 4096, **payload}
+        headers, data = multipart(post, file) if file else ({"Content-Type": "application/json"}, json.dumps(post).encode())
+        status, body = http("POST", f"{base}?wait=true", headers, data)
         if status not in (200, 204) or not isinstance(body, dict):
             roster_state["message_ids"] = new_ids + ids[len(new_ids):]
             raise RuntimeError(f"Roster board post failed (HTTP {status}): {body}")
@@ -1325,6 +1470,7 @@ def upsert_roster_board(webhook, embeds_list, state):
     for old in ids[len(embeds_list):]:  # fewer cards than before: remove the leftovers
         http("DELETE", f"{base}/messages/{old}", {}, None)
     roster_state["message_ids"] = new_ids
+    roster_state["hashes"] = new_hashes
     roster_state.pop("message_id", None)
     return new_ids
 
@@ -1870,7 +2016,22 @@ def main():
         for c in characters:
             key = f"{(c.get('region') or default_region).lower()}:{char_slug(c)}"
             if key in state["characters"]:
-                entries.append((c, state["characters"][key]))
+                snap = dict(state["characters"][key])
+                if c.get("role"):
+                    snap["role"] = c["role"]
+                entries.append((c, snap))
+        cards = build_picture_boards(entries, settings, state, guild)
+        if cards:
+            os.makedirs("preview", exist_ok=True)
+            for card in cards:
+                name, png = card["file"]
+                Path("preview", name).write_bytes(png)
+                if hook:
+                    headers, data = multipart({"username": "The Canary", "avatar_url": CANARY_AVATAR, "embeds": card["embeds"],
+                                               "allowed_mentions": {"parse": []}}, card["file"])
+                    status, body = http("POST", hook.split("?")[0] + "?wait=true", headers, data)
+                    print(f"preview {name}: HTTP {status}")
+            return
         cards = [build_roster_board(entries, settings, settings["max_level"])] + build_professions_board(entries, settings)
         if hook and cards:
             post_to_discord(hook, cards)
@@ -2179,7 +2340,14 @@ def main():
     if settings.get("roster_board"):
         entries = [(c, state["characters"][key]) for c, key in keyed if key in state["characters"]]
         if entries:
-            roster_embed = [build_roster_board(entries, settings, settings["max_level"])] + build_professions_board(entries, settings)
+            roster_embed = None
+            if settings.get("picture_boards"):
+                try:
+                    roster_embed = build_picture_boards(entries, settings, state, guild)
+                except Exception as err:  # a drawing bug must never take the board down: fall back to text
+                    print(f"[warn] picture boards: {err}")
+            if not roster_embed:
+                roster_embed = [build_roster_board(entries, settings, settings["max_level"])] + build_professions_board(entries, settings)
 
     if args.dry_run:
         print("== hype ==")
@@ -2191,7 +2359,7 @@ def main():
         print("== officers: inactive ==")
         print(json.dumps(inactive, indent=2, ensure_ascii=False) if inactive else "[dry run] Nobody inactive / no recap this run.")
         print("== roster board ==")
-        print(json.dumps(roster_embed, indent=2, ensure_ascii=False) if roster_embed else "[dry run] No roster.")
+        print(json.dumps(roster_embed, indent=2, ensure_ascii=False, default=lambda o: f"<{len(o)} bytes>") if roster_embed else "[dry run] No roster.")
         return
 
     # Everything to post goes into state["pending"] and is saved to disk

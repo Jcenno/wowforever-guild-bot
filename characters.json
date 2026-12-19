@@ -110,6 +110,14 @@
         {
           "name": "Pharaoh",
           "surname": "Nuff"
+        },
+        {
+          "name": "Klepta",
+          "surname": "Manic"
+        },
+        {
+          "name": "Psalm",
+          "surname": "Witch"
         }
       ]
     },
@@ -146,6 +154,14 @@
         {
           "name": "Runarii",
           "surname": "Lithandros"
+        },
+        {
+          "name": "Alondaar",
+          "surname": "Lithandros"
+        },
+        {
+          "name": "Leo",
+          "surname": "Orion"
         }
       ]
     },
@@ -159,6 +175,32 @@
         {
           "name": "Heretic",
           "surname": "Latterday"
+        },
+        {
+          "name": "Sinner",
+          "surname": "Latterday"
+        },
+        {
+          "name": "Rogue",
+          "surname": "Latterday"
+        }
+      ]
+    },
+    {
+      "owner": "Jetcar",
+      "characters": [
+        {
+          "name": "Jetcar",
+          "surname": "Stormblessed"
+        }
+      ]
+    },
+    {
+      "owner": "Scott",
+      "characters": [
+        {
+          "name": "Sparkee",
+          "surname": "Runebrew"
         }
       ]
     }
