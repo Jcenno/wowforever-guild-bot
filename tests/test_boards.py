@@ -16,7 +16,7 @@ def test_crews_main_first_and_new_hires_last():
          ({"name": "Solo"}, {"level": 60, "class": "Rogue", "last_login": now})]
     crews = tracker.build_crews(e, {"main": (0, "The Big Shaft")})
     assert [c["name"] for c in crews] == ["Joe", tracker.NEW_HIRES]
-    assert crews[0]["chars"][0]["name"] == "Main" and crews[0]["chars"][0]["role"] == "TANK"
+    assert crews[0]["chars"][0]["name"] == "Alt" and crews[0]["chars"][1]["role"] == "TANK"
     assert crews[0]["rank"] == "The Big Shaft"
 
 

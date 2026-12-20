@@ -1325,7 +1325,7 @@ def guild_ranks(state, guild):
 
 def build_crews(entries, ranks):
     """
-    Group characters by player ("crew"). The main is the character linked in Discord, else the highest level.
+    Group characters by player ("crew"). The main is the highest-level character.
     Crews sort by guild rank, then by their main's level; anyone with no owner goes in New Hires at the end.
     """
     now_ts = time.time()
@@ -1338,11 +1338,6 @@ def build_crews(entries, ranks):
     out = []
     for owner, rows in crews.items():
         rows.sort(key=lambda cs: (-(cs[1].get("level") or 0), display_name(cs[0])))
-        if owner != NEW_HIRES:
-            linked = [cs for cs in rows if cs[0].get("discord")]
-            if linked:
-                rows.remove(linked[0])
-                rows.insert(0, linked[0])
         best = min((ranks.get(char_slug(c), (99, ""))) for c, _ in rows)
         chars = []
         for c, s in rows:
