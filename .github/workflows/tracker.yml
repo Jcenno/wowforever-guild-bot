@@ -42,9 +42,6 @@ jobs:
           # otherwise re-post updates the previous run already posted.
           ref: main
 
-      - name: Install Pillow (draws the #crew-roster pictures; the tracker falls back to text cards without it)
-        run: pip install --quiet --disable-pip-version-check pillow || true
-
       - name: Check guild and post milestones
         env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}

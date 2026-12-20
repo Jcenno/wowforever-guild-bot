@@ -20,9 +20,12 @@ def test_crews_main_first_and_new_hires_last():
     assert crews[0]["rank"] == "The Big Shaft"
 
 
-def test_pictures_render():
-    import boards
-    if not boards.available():
-        return
-    png = boards.render_roster([{"name": "Joe", "rank": "", "chars": [{"level": 5, "name": "A", "cls": "Mage"}]}], [(1, "miners")])
-    assert png[:4] == b"\x89PNG"
+def test_crew_board_shape():
+    now = int(time.time() * 1000)
+    tracker.DISCORD_OWNER.clear()
+    e = [({"name": "Steel", "surname": "Appeal", "owner": "Joe", "discord": "1"}, {"level": 46, "class": "Warrior", "spec": "Protection", "last_login": now}),
+         ({"name": "Psalm", "surname": "Witch", "owner": "Joe"}, {"level": 12, "class": "Priest", "spec": "Shadow Magic", "last_login": now - 9 * 86400000})]
+    card = tracker.build_crew_board(e, {}, {}, {})
+    f = card["fields"][0]
+    assert f["inline"] and f["name"].startswith("⛏️ Joe")
+    assert "**46 [Steel Appeal]" in f["value"] and "🪖" in f["value"] and "💤" in f["value"]

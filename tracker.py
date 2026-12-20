@@ -1296,7 +1296,7 @@ def build_professions_board(entries, settings):
     }]
 
 
-# ---------------------------------------------------------------- Picture boards (#crew-roster)
+# ---------------------------------------------------------------- Crew boards (#crew-roster)
 
 ROLE_SPEC = {("Healer", "Druid"): "Restoration", ("Healer", "Shaman"): "Restoration", ("Healer", "Priest"): "Holy",
              ("Healer", "Paladin"): "Holy", ("Tank", "Druid"): "Feral", ("Tank", "Warrior"): "Protection",
@@ -1382,32 +1382,64 @@ def profession_groups(entries):
     return out
 
 
-def build_picture_boards(entries, settings, state, guild):
+ROLE_MARK = {"TANK": " 🪖", "HEAL": " 💚"}
+
+
+def build_crew_board(entries, settings, state, guild):
     """
-    The #crew-roster cards as pictures: [{"embeds": [...], "file": (filename, png bytes)}].
-    Each picture sits in its own embed with a small line of Armory links under it.
-    Returns None when Pillow is not installed, so the caller keeps the text cards.
+    The roster card, grouped by player ("crew"): one inline field per crew, main first with its spec,
+    alts underneath. Tank and healer marks and an away mark only where they apply.
     """
-    import boards
-    if not boards.available():
-        return None
     crews = build_crews(entries, guild_ranks(state, guild))
-    links = []
+    stats = dict((label, val) for val, label in roster_stats(entries, crews))
+    emojis = settings.get("class_emojis") or {}
+    fields = []
     for cr in crews:
-        names = " · ".join(f"[{ch['name']}]({ch['url']})" for ch in cr["chars"])
-        links.append(f"-# **{cr['name']}** · {names}")
-    roster = {"embeds": [
-        {"color": ROSTER_COLOR, "image": {"url": "attachment://crew-roster.png"}},
-        {"color": ROSTER_COLOR, "description": "-# Armory pages:\n" + "\n".join(links)},
-    ], "file": ("crew-roster.png", boards.render_roster(crews, roster_stats(entries, crews)))}
-    groups = profession_groups(entries)
-    count = sum(len(p) for _, profs in groups for _, p in profs)
-    prof_stats = [(sum(len(profs) for g, profs in groups if g != "Secondary"), "trades"), (count, "skills on record")]
-    workshop = {"embeds": [
-        {"color": 0x9B59B6, "image": {"url": "attachment://workshop.png"}},
-        {"color": 0x9B59B6, "description": "-# Recipes, mat costs and what sells: [AH tracker](https://ah-watcher.jcenno.workers.dev/?tab=craft), under **Crafting**."},
-    ], "file": ("workshop.png", boards.render_professions(groups, prof_stats))}
-    return [roster, workshop]
+        lines = []
+        for j, ch in enumerate(cr["chars"]):
+            icon = emojis.get(ch["cls"].lower()) or CLASS_ICON.get(ch["cls"], "")
+            mark = ROLE_MARK.get(ch["role"], "") + (" 💤" if ch["away"] else "")
+            if j == 0:
+                lines.append(f"{icon} **{ch['level'] or '?'} [{ch['name']}]({ch['url']})**{mark}".strip())
+                lines.append(f"-# {' '.join(p for p in (ch['spec'], ch['cls']) if p)}")
+            else:
+                lines.append(f"{icon} {ch['level'] or '?'} [{ch['name']}]({ch['url']}){mark}".strip())
+        name = f"⛏️ {cr['name']}" + (f" · {cr['rank']}" if cr["rank"] else "")
+        fields.append({"name": name[:256], "value": "\n".join(lines)[:1024], "inline": True})
+    desc = (f"**{stats['miners']}** miners · **{stats['players']}** players · average level **{stats['avg level']}**\n"
+            f"🪖 **{stats['tanks']}** tanks · 💚 **{stats['healers']}** healers · ⚔️ **{stats['dps']}** dps")
+    return {
+        "title": "📋 Crew Roster",
+        "description": desc,
+        "color": ROSTER_COLOR,
+        "fields": fields[:25],
+        "footer": {"text": "Main first, alts below · 🪖 tank · 💚 healer · 💤 away a week or more"},
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+
+
+def build_workshop_board(entries, settings):
+    """Who can make what: one line per profession, first names and skill, highest first."""
+    caps = {"Crafting": 5, "Gathering": 5, "Secondary": 3}
+    fields = []
+    for group, profs in profession_groups(entries):
+        lines = []
+        for prof, people in profs:
+            cap = caps[group]
+            who = " · ".join(f"{n} **{sk}**" for n, sk in people[:cap])
+            if len(people) > cap:
+                who += f" · +{len(people) - cap}"
+            lines.append(f"{PROF_ICON.get(prof, '')} {prof}: {who}".strip())
+        if lines:
+            fields += split_fields({"Crafting": "⚒️ Crafting", "Gathering": "⛏️ Gathering", "Secondary": "🍖 Secondary"}[group], lines)
+    return {
+        "title": "⚒️ Workshop",
+        "description": "-# Recipes, mat costs and what sells: [AH tracker](https://ah-watcher.jcenno.workers.dev/?tab=craft), under **Crafting**.",
+        "color": 0x9B59B6,
+        "fields": fields[:25] or [{"name": "Nothing yet", "value": "Professions appear here as people learn them.", "inline": False}],
+        "footer": {"text": "Highest skill first"},
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
 
 
 def multipart(payload, file):
@@ -2020,19 +2052,7 @@ def main():
                 if c.get("role"):
                     snap["role"] = c["role"]
                 entries.append((c, snap))
-        cards = build_picture_boards(entries, settings, state, guild)
-        if cards:
-            os.makedirs("preview", exist_ok=True)
-            for card in cards:
-                name, png = card["file"]
-                Path("preview", name).write_bytes(png)
-                if hook:
-                    headers, data = multipart({"username": "The Canary", "avatar_url": CANARY_AVATAR, "embeds": card["embeds"],
-                                               "allowed_mentions": {"parse": []}}, card["file"])
-                    status, body = http("POST", hook.split("?")[0] + "?wait=true", headers, data)
-                    print(f"preview {name}: HTTP {status}")
-            return
-        cards = [build_roster_board(entries, settings, settings["max_level"])] + build_professions_board(entries, settings)
+        cards = [build_crew_board(entries, settings, state, guild), build_workshop_board(entries, settings)]
         if hook and cards:
             post_to_discord(hook, cards)
         print(json.dumps(cards, indent=1, ensure_ascii=False))
@@ -2340,13 +2360,9 @@ def main():
     if settings.get("roster_board"):
         entries = [(c, state["characters"][key]) for c, key in keyed if key in state["characters"]]
         if entries:
-            roster_embed = None
-            if settings.get("picture_boards"):
-                try:
-                    roster_embed = build_picture_boards(entries, settings, state, guild)
-                except Exception as err:  # a drawing bug must never take the board down: fall back to text
-                    print(f"[warn] picture boards: {err}")
-            if not roster_embed:
+            if settings.get("crew_board"):
+                roster_embed = [build_crew_board(entries, settings, state, guild), build_workshop_board(entries, settings)]
+            else:
                 roster_embed = [build_roster_board(entries, settings, settings["max_level"])] + build_professions_board(entries, settings)
 
     if args.dry_run:
