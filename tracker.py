@@ -1405,6 +1405,10 @@ def build_crew_board(entries, settings, state, guild):
             else:
                 lines.append(f"{icon} {ch['level'] or '?'} [{ch['name']}]({ch['url']}){mark}".strip())
         name = f"⛏️ {cr['name']}" + (f" · {cr['rank']}" if cr["rank"] else "")
+        if fields and len([f for f in fields if f["inline"]]) % 2 == 0:
+            # Discord packs up to 3 inline fields per row; a blank full-width field after every pair keeps it
+            # to 2 wider columns, so names and marks stay on one line
+            fields.append({"name": "\u200b", "value": "\u200b", "inline": False})
         fields.append({"name": name[:256], "value": "\n".join(lines)[:1024], "inline": True})
     desc = (f"**{stats['miners']}** miners · **{stats['players']}** players · average level **{stats['avg level']}**\n"
             f"🪖 **{stats['tanks']}** tanks · 💚 **{stats['healers']}** healers · ⚔️ **{stats['dps']}** dps")
