@@ -2548,7 +2548,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1797870417000,
+      "last_login": 1797871505000,
       "level": 37,
       "level_at": {
         "10": 1794895272,
@@ -7133,6 +7133,7 @@
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "765": "Explore Badlands",
+        "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
@@ -7214,8 +7215,8 @@
         }
       },
       "ilvl": 11,
-      "last_explored": "Badlands",
-      "last_login": 1796950184000,
+      "last_explored": "Redridge Mountains",
+      "last_login": 1797871494000,
       "level": 27,
       "level_at": {
         "19": 1795096871,
@@ -7237,64 +7238,20 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1874,
-            "name": "Crocolisk Gumbo"
-          },
-          {
-            "id": 1875,
-            "name": "Curiously Tasty Omelet"
+            "id": 1545,
+            "name": "Dry Pork Ribs"
           },
           {
             "id": 1901,
             "name": "Big Bear Steak"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
-            "id": 1544,
-            "name": "Cooked Crab Claw"
-          },
-          {
-            "id": 1545,
-            "name": "Dry Pork Ribs"
-          },
-          {
-            "id": 3926,
-            "name": "Kaldorei Spider Kabob"
-          },
-          {
-            "id": 3933,
-            "name": "Lean Venison"
+            "id": 56882,
+            "name": "Pincer Bites"
           },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -7305,8 +7262,52 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 56882,
-            "name": "Pincer Bites"
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1874,
+            "name": "Crocolisk Gumbo"
+          },
+          {
+            "id": 3926,
+            "name": "Kaldorei Spider Kabob"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1544,
+            "name": "Cooked Crab Claw"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 3933,
+            "name": "Lean Venison"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Fishing": [
@@ -7317,256 +7318,108 @@
         ],
         "Leatherworking": [
           {
-            "id": 4419,
-            "name": "Deviate Scale Belt"
-          },
-          {
-            "id": 4420,
-            "name": "Deviate Scale Cloak"
-          },
-          {
-            "id": 4421,
-            "name": "Deviate Scale Gloves"
-          },
-          {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
-          },
-          {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 1360,
-            "name": "Fine Leather Cloak"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 1363,
-            "name": "Embossed Leather Boots"
-          },
-          {
-            "id": 1364,
-            "name": "Embossed Leather Cloak"
-          },
-          {
-            "id": 1366,
-            "name": "Fine Leather Gloves"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 1368,
-            "name": "Toughened Leather Armor"
-          },
-          {
-            "id": 1369,
-            "name": "Gray Leather Boots"
-          },
-          {
-            "id": 1370,
-            "name": "Dark Leather Cloak"
-          },
-          {
-            "id": 1708,
-            "name": "Light Leather"
-          },
-          {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
-          },
-          {
-            "id": 2164,
-            "name": "Embossed Leather Gloves"
-          },
-          {
-            "id": 2167,
-            "name": "Embossed Leather Pants"
-          },
-          {
-            "id": 2168,
-            "name": "Hillman's Cloak"
-          },
-          {
-            "id": 2170,
-            "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 2171,
-            "name": "Hillman's Leather Vest"
-          },
-          {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
-          },
-          {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 4989,
-            "name": "Light Leather Quiver"
-          },
-          {
-            "id": 4990,
-            "name": "Small Leather Ammo Pouch"
-          },
-          {
-            "id": 4991,
-            "name": "Rugged Leather Pants"
-          },
-          {
-            "id": 4992,
-            "name": "Light Leather Bracers"
-          },
-          {
-            "id": 4993,
-            "name": "Light Leather Pants"
-          },
-          {
-            "id": 4996,
-            "name": "Nimble Leather Gloves"
-          },
-          {
-            "id": 5026,
-            "name": "Fletcher's Gloves"
-          },
-          {
-            "id": 5030,
-            "name": "Heavy Earthen Gloves"
-          },
-          {
-            "id": 5047,
-            "name": "Heavy Quiver"
-          },
-          {
             "id": 5048,
             "name": "Heavy Leather Ammo Pouch"
           },
           {
-            "id": 5054,
-            "name": "Green Whelp Bracers"
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
           },
           {
-            "id": 5057,
-            "name": "Swift Boots"
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
           },
           {
-            "id": 2172,
-            "name": "Fine Leather Belt"
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
           },
           {
-            "id": 2173,
-            "name": "Hillman's Leather Gloves"
-          },
-          {
-            "id": 2175,
-            "name": "Dark Leather Belt"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 2178,
-            "name": "Dark Leather Shoulders"
-          },
-          {
-            "id": 2179,
-            "name": "Toughened Leather Gloves"
-          },
-          {
-            "id": 2180,
-            "name": "Barbaric Gloves"
-          },
-          {
-            "id": 2183,
-            "name": "Green Leather Belt"
-          },
-          {
-            "id": 2185,
-            "name": "Green Leather Bracers"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 2197,
-            "name": "Cured Heavy Hide"
-          },
-          {
-            "id": 2199,
-            "name": "Heavy Armor Kit"
-          },
-          {
-            "id": 11756,
-            "name": "Medium Leather"
-          },
-          {
-            "id": 11757,
-            "name": "Heavy Leather"
-          },
-          {
-            "id": 11758,
-            "name": "Thick Leather"
-          },
-          {
-            "id": 4589,
-            "name": "Moonglow Vest"
+            "id": 55153,
+            "name": "Trapper's Leather Helm"
           },
           {
             "id": 5049,
             "name": "Dusky Leather Leggings"
           },
           {
+            "id": 55157,
+            "name": "Mystic Heavy Armor Kit"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
+          },
+          {
+            "id": 2185,
+            "name": "Green Leather Bracers"
+          },
+          {
+            "id": 55156,
+            "name": "Forceful Heavy Armor Kit"
+          },
+          {
             "id": 5666,
             "name": "Cured Thick Hide"
           },
           {
-            "id": 5667,
-            "name": "Thick Armor Kit"
+            "id": 5047,
+            "name": "Heavy Quiver"
           },
           {
-            "id": 5050,
-            "name": "Dusky Leather Armor"
+            "id": 55207,
+            "name": "Black Whelp Slippers"
           },
           {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
           },
           {
-            "id": 4159,
-            "name": "Dark Leather Pants"
+            "id": 1708,
+            "name": "Light Leather"
           },
           {
-            "id": 4160,
-            "name": "Guardian Pants"
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
           },
           {
             "id": 4161,
             "name": "Barbaric Leggings"
           },
           {
-            "id": 4163,
-            "name": "Barbaric Shoulders"
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
           },
           {
-            "id": 4165,
-            "name": "Guardian Gloves"
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
           },
           {
             "id": 52647,
@@ -7577,90 +7430,238 @@
             "name": "Mender's Leather Belt"
           },
           {
-            "id": 55137,
-            "name": "Skycaller's Leather Belt"
-          },
-          {
-            "id": 55138,
-            "name": "Skirmisher's Leather Belt"
-          },
-          {
-            "id": 55139,
-            "name": "Warden's Leather Belt"
-          },
-          {
-            "id": 55140,
-            "name": "Stalker's Leather Belt"
-          },
-          {
-            "id": 55141,
-            "name": "Skulker's Leather Belt"
-          },
-          {
-            "id": 55142,
-            "name": "Prowler's Leather Belt"
-          },
-          {
             "id": 55150,
             "name": "Stormrider's Leather Helm"
           },
           {
-            "id": 55153,
-            "name": "Trapper's Leather Helm"
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
           },
           {
-            "id": 55156,
-            "name": "Forceful Heavy Armor Kit"
+            "id": 2167,
+            "name": "Embossed Leather Pants"
           },
           {
-            "id": 55157,
-            "name": "Mystic Heavy Armor Kit"
+            "id": 4160,
+            "name": "Guardian Pants"
           },
           {
-            "id": 55172,
-            "name": "Stormrider's Leather Pants"
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
           },
           {
-            "id": 55184,
-            "name": "Forceful Medium Armor Kit"
+            "id": 4991,
+            "name": "Rugged Leather Pants"
           },
           {
-            "id": 55185,
-            "name": "Mystic Medium Armor Kit"
+            "id": 11758,
+            "name": "Thick Leather"
           },
           {
-            "id": 55196,
-            "name": "Trapper's Leather Armor"
+            "id": 4420,
+            "name": "Deviate Scale Cloak"
           },
           {
-            "id": 55204,
-            "name": "Moonglow Boots"
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
           },
           {
-            "id": 55205,
-            "name": "Murloc Scale Shoes"
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
           },
           {
             "id": 55206,
             "name": "Dark Leather Boots"
           },
           {
-            "id": 55207,
-            "name": "Black Whelp Slippers"
+            "id": 55196,
+            "name": "Trapper's Leather Armor"
           },
           {
-            "id": 58812,
-            "name": "Light Leather Reagent Bag"
+            "id": 1366,
+            "name": "Fine Leather Gloves"
+          },
+          {
+            "id": 5054,
+            "name": "Green Whelp Bracers"
+          },
+          {
+            "id": 5057,
+            "name": "Swift Boots"
+          },
+          {
+            "id": 2170,
+            "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 4993,
+            "name": "Light Leather Pants"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 4589,
+            "name": "Moonglow Vest"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1363,
+            "name": "Embossed Leather Boots"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 5030,
+            "name": "Heavy Earthen Gloves"
+          },
+          {
+            "id": 2183,
+            "name": "Green Leather Belt"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2178,
+            "name": "Dark Leather Shoulders"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 55172,
+            "name": "Stormrider's Leather Pants"
+          },
+          {
+            "id": 4421,
+            "name": "Deviate Scale Gloves"
+          },
+          {
+            "id": 1360,
+            "name": "Fine Leather Cloak"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2180,
+            "name": "Barbaric Gloves"
+          },
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 4990,
+            "name": "Small Leather Ammo Pouch"
+          },
+          {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 4992,
+            "name": "Light Leather Bracers"
+          },
+          {
+            "id": 4165,
+            "name": "Guardian Gloves"
+          },
+          {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
+          },
+          {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
+            "id": 2171,
+            "name": "Hillman's Leather Vest"
           }
         ],
         "Skinning": [
           {
-            "id": 4768,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 4768,
+            "name": "Skinning"
           }
         ]
       },
@@ -11137,69 +11138,69 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797870679,
-    "1 2 60 development notes patch ptr": 1797870679,
-    "1 2 60 forever patch public realm test the wow": 1797870679,
+    "1 2 60 about category forever patch ptr the wow": 1797871578,
+    "1 2 60 development notes patch ptr": 1797871578,
+    "1 2 60 forever patch public realm test the wow": 1797871578,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797870679,
-    "10 and design development episode forever game philosophy podcast the wow": 1797870679,
+    "10 12 adjustments forever raid wow": 1797871578,
+    "10 and design development episode forever game philosophy podcast the wow": 1797871578,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797870679,
+    "11 12 adjustments are consumables live now to": 1797871578,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797870679,
+    "12 15 class forever incoming tuning wow": 1797871578,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797870679,
-    "12 16 class forever incoming tuning wow": 1797870679,
+    "12 16 additional adjustments forever raid wow": 1797871578,
+    "12 16 class forever incoming tuning wow": 1797871578,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797870679,
+    "12 18 2026 forever hotfixes wow": 1797871578,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797870679,
-    "12 4 issue purchase subscription": 1797870679,
-    "12 5 issue purchase subscription": 1797870679,
+    "12 4 7 class incoming tuning": 1797871578,
+    "12 4 issue purchase subscription": 1797871578,
+    "12 5 issue purchase subscription": 1797871578,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797870679,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797870679,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797870679,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797871578,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797871578,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797871578,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797870679,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797871578,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797870679,
-    "accordingly also buffed gear get needs pvp to": 1797870679,
+    "a forever from letter team the wow": 1797871578,
+    "accordingly also buffed gear get needs pvp to": 1797871578,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797870679,
+    "after didnt last lockouts maintenance raid reset": 1797871578,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797870679,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797870679,
+    "and design forever more philosophy podcast the watch wow": 1797871578,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797871578,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797870679,
+    "as be gear going is pvp to updated well": 1797871578,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797870679,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797870679,
+    "be cant darkmoon decks still used": 1797871578,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797871578,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797870679,
+    "character gone": 1797871578,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797870679,
+    "eternity forever road short story the the to watch wow": 1797871578,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797870679,
-    "forever live now of raids warcraft world": 1797870679,
+    "forever incoming items raid update wow": 1797871578,
+    "forever live now of raids warcraft world": 1797871578,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797870679
+    "hasn lockout raid reset t weekly yet": 1797871578
   },
   "news_started": true,
   "owners": {
@@ -11359,7 +11360,7 @@
   },
   "roster": {
     "hashes": [
-      "5f802b5cc0e8df6d7e17a964130cfa058c6ece39",
+      "30aa41fde3785eaaaa96a597062916e2878ae582",
       "001bbb60071c2fb95156eca68a8134c3b2bef8da"
     ],
     "members": {
@@ -11561,7 +11562,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797870680,
+  "saved_at": 1797871579,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
