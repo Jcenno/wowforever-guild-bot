@@ -11,6 +11,7 @@
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "765": "Explore Badlands",
+        "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
@@ -18,9 +19,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/218/29133018-avatar.jpg",
       "best_item": {
-        "id": 7746,
+        "id": 7673,
         "ilvl": null,
-        "name": "Explorers' League Commendation",
+        "name": "Talvash's Enhancing Necklace",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -35,6 +36,11 @@
           "count": 1,
           "instance": "Scarlet Monastery"
         },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
         "15029": {
           "boss": "Bazil Thredd",
           "count": 3,
@@ -42,7 +48,7 @@
         },
         "6137": {
           "boss": "Aku'mai",
-          "count": 2,
+          "count": 3,
           "instance": "Blackfathom Deeps"
         },
         "6139": {
@@ -57,7 +63,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 1,
+          "count": 2,
           "instance": "Uldaman"
         },
         "63572": {
@@ -140,8 +146,16 @@
           "name": "Malignant Root",
           "quality": "RARE"
         },
+        "286646": {
+          "name": "Gill's Gills",
+          "quality": "RARE"
+        },
         "3230": {
           "name": "Black Wolf Bracers",
+          "quality": "RARE"
+        },
+        "7673": {
+          "name": "Talvash's Enhancing Necklace",
           "quality": "RARE"
         },
         "7723": {
@@ -152,15 +166,19 @@
           "name": "Explorers' League Commendation",
           "quality": "RARE"
         },
+        "9533": {
+          "name": "Masons Fraternity Ring",
+          "quality": "RARE"
+        },
         "9624": {
           "name": "Triprunner Dungarees",
           "quality": "RARE"
         }
       },
       "ilvl": 31,
-      "last_explored": "Badlands",
-      "last_login": 1797114799000,
-      "level": 46,
+      "last_explored": "Redridge Mountains",
+      "last_login": 1797824187000,
+      "level": 47,
       "level_at": {
         "24": 1794895272,
         "26": 1794902472,
@@ -183,33 +201,18 @@
         "43": 1796692570,
         "44": 1796706970,
         "45": 1796925671,
-        "46": 1796941871
+        "46": 1796941871,
+        "47": 1797824573
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 281,
-        "Skinning": 265
+        "Herbalism": 282,
+        "Skinning": 266
       },
       "race": "High Order Skyborne",
       "raids": {},
       "recipes": {
         "Cooking": [
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
@@ -223,15 +226,35 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 54504,
-            "name": "Tasty Raptor Bites"
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
           },
           {
             "id": 56881,
             "name": "Skywall Souffle"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Herbalism": [
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
           {
             "id": 6216,
             "name": "Herbalism"
@@ -243,20 +266,16 @@
           {
             "id": 54117,
             "name": "Herbalism"
-          },
-          {
-            "id": 52642,
-            "name": "Incense Candle"
           }
         ],
         "Skinning": [
           {
-            "id": 5746,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 5746,
+            "name": "Skinning"
           }
         ]
       },
@@ -278,7 +297,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2118,
+          "raw": 2268,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -293,17 +312,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9430,
+          "raw": 9573,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1968,
+          "raw": 2118,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2068,
+          "raw": 2368,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -313,7 +332,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7672,
+          "raw": 7966,
           "tier": 4
         },
         "High Order": {
@@ -323,12 +342,12 @@
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10993,
+          "raw": 11418,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 6072,
+          "raw": 6372,
           "tier": 4
         },
         "Magram Clan Centaur": {
@@ -342,18 +361,18 @@
           "tier": 4
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2910,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3060,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2043,
+          "raw": 2193,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12348,
+          "raw": 12492,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -364,20 +383,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 58,
-        "deaths": 84,
+        "critters": 83,
+        "deaths": 85,
         "drinks": 32,
-        "flights": 109,
+        "flights": 115,
         "food": 55,
         "health_potions": 56,
-        "hearths": 55,
+        "hearths": 59,
         "honorable_kills": 3,
-        "killing_blows": 3946,
+        "killing_blows": 4177,
         "mana_potions": 5,
-        "mobs": 6927,
-        "quests": 541
+        "mobs": 7659,
+        "quests": 551
       },
-      "xp": 65102
+      "xp": 89044
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -11008,69 +11027,69 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797823871,
-    "1 2 60 development notes patch ptr": 1797823871,
-    "1 2 60 forever patch public realm test the wow": 1797823871,
+    "1 2 60 about category forever patch ptr the wow": 1797824573,
+    "1 2 60 development notes patch ptr": 1797824573,
+    "1 2 60 forever patch public realm test the wow": 1797824573,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797823871,
-    "10 and design development episode forever game philosophy podcast the wow": 1797823871,
+    "10 12 adjustments forever raid wow": 1797824573,
+    "10 and design development episode forever game philosophy podcast the wow": 1797824573,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797823871,
+    "11 12 adjustments are consumables live now to": 1797824573,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797823871,
+    "12 15 class forever incoming tuning wow": 1797824573,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797823871,
-    "12 16 class forever incoming tuning wow": 1797823871,
+    "12 16 additional adjustments forever raid wow": 1797824573,
+    "12 16 class forever incoming tuning wow": 1797824573,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797823871,
+    "12 18 2026 forever hotfixes wow": 1797824573,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797823871,
-    "12 4 issue purchase subscription": 1797823871,
-    "12 5 issue purchase subscription": 1797823871,
+    "12 4 7 class incoming tuning": 1797824573,
+    "12 4 issue purchase subscription": 1797824573,
+    "12 5 issue purchase subscription": 1797824573,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797823871,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797823871,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797823871,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797824573,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797824573,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797824573,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797823871,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797824573,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797823871,
-    "accordingly also buffed gear get needs pvp to": 1797823871,
+    "a forever from letter team the wow": 1797824573,
+    "accordingly also buffed gear get needs pvp to": 1797824573,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797823871,
+    "after didnt last lockouts maintenance raid reset": 1797824573,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797823871,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797823871,
+    "and design forever more philosophy podcast the watch wow": 1797824573,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797824573,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797823871,
+    "as be gear going is pvp to updated well": 1797824573,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797823871,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797823871,
+    "be cant darkmoon decks still used": 1797824573,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797824573,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797823871,
+    "character gone": 1797824573,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797823871,
+    "eternity forever road short story the the to watch wow": 1797824573,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797823871,
-    "forever live now of raids warcraft world": 1797823871,
+    "forever incoming items raid update wow": 1797824573,
+    "forever live now of raids warcraft world": 1797824573,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797823871
+    "hasn lockout raid reset t weekly yet": 1797824573
   },
   "news_started": true,
   "owners": {
@@ -11229,8 +11248,8 @@
   },
   "roster": {
     "hashes": [
-      "062957c0ba86433c7d4c72e8318ae28ea7df860c",
-      "a49f3a467b2b454f028384a2282ec5cc2f97f7fe"
+      "8f536d247fe58f8eda39b25c62a745b3893b9a53",
+      "b0021cdc95a35ecc8e68cce9a11b9b924573a420"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -11431,7 +11450,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797823873,
+  "saved_at": 1797824575,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12328,6 +12347,24 @@
         1797823871,
         "Zul'Farrak",
         "us:pwanage-ownage",
+        1
+      ],
+      [
+        1797824573,
+        "Blackfathom Deeps",
+        "us:aeri-moonglow",
+        1
+      ],
+      [
+        1797824573,
+        "Uldaman",
+        "us:aeri-moonglow",
+        1
+      ],
+      [
+        1797824573,
+        "Zul'Farrak",
+        "us:aeri-moonglow",
         1
       ]
     ],
