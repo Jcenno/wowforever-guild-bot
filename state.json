@@ -409,6 +409,7 @@
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "765": "Explore Badlands",
+        "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
@@ -433,8 +434,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Badlands",
-      "last_login": 1797118186000,
+      "last_explored": "Redridge Mountains",
+      "last_login": 1797871640000,
       "level": 15,
       "level_at": {
         "14": 1796185869,
@@ -452,108 +453,8 @@
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1849,
-            "name": "Heavy Copper Broadsword"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1851,
-            "name": "Thick War Axe"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 1860,
-            "name": "Gemmed Copper Gauntlets"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1635,
-            "name": "Runed Copper Bracers"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 4389,
-            "name": "Rough Bronze Boots"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
+            "id": 54212,
+            "name": "Copper Rod"
           },
           {
             "id": 5338,
@@ -564,50 +465,134 @@
             "name": "Heavy Copper Maul"
           },
           {
-            "id": 52645,
-            "name": "Sharpening Wheel"
+            "id": 4390,
+            "name": "Silver Rod"
           },
           {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
+            "id": 1855,
+            "name": "Copper Chain Boots"
           },
           {
-            "id": 54693,
-            "name": "Strange Copper Boots"
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
           },
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
           },
           {
-            "id": 54212,
-            "name": "Copper Rod"
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
           }
         ],
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
+            "id": 56882,
+            "name": "Pincer Bites"
           },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -618,19 +603,31 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
             "id": 56881,
             "name": "Skywall Souffle"
           },
           {
-            "id": 56882,
-            "name": "Pincer Bites"
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
@@ -640,24 +637,28 @@
             "name": "First Aid Kit"
           },
           {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
           {
-            "id": 4345,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4345,
+            "name": "Fishing"
           }
         ],
         "Mining": [
           {
-            "id": 1848,
-            "name": "Smelt Tin"
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 1570,
@@ -668,8 +669,8 @@
             "name": "Smelt Bronze"
           },
           {
-            "id": 3324,
-            "name": "Smelt Copper"
+            "id": 1848,
+            "name": "Smelt Tin"
           },
           {
             "id": 52643,
@@ -678,11 +679,6 @@
         ]
       },
       "reputations": {
-        "Azeroth Commerce Authority": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darnassus": {
           "name": "Neutral",
           "raw": 506,
@@ -4486,6 +4482,7 @@
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "765": "Explore Badlands",
+        "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
@@ -4505,8 +4502,8 @@
       "first_seen": 1795389369,
       "gear": {},
       "ilvl": 3,
-      "last_explored": "Badlands",
-      "last_login": 1796927091000,
+      "last_explored": "Redridge Mountains",
+      "last_login": 1797871670000,
       "level": 10,
       "level_at": {
         "10": 1795389369
@@ -4521,84 +4518,8 @@
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1851,
-            "name": "Thick War Axe"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
+            "id": 54212,
+            "name": "Copper Rod"
           },
           {
             "id": 5338,
@@ -4609,35 +4530,103 @@
             "name": "Heavy Copper Maul"
           },
           {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
-          {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
-          },
-          {
-            "id": 54693,
-            "name": "Strange Copper Boots"
+            "id": 1855,
+            "name": "Copper Chain Boots"
           },
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
           },
           {
-            "id": 54212,
-            "name": "Copper Rod"
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
           }
         ],
         "Cooking": [
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
@@ -4645,16 +4634,24 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Mining": [
           {
-            "id": 1569,
-            "name": "Mining"
-          },
-          {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 1569,
+            "name": "Mining"
           }
         ]
       },
@@ -11138,69 +11135,69 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797871578,
-    "1 2 60 development notes patch ptr": 1797871578,
-    "1 2 60 forever patch public realm test the wow": 1797871578,
+    "1 2 60 about category forever patch ptr the wow": 1797872475,
+    "1 2 60 development notes patch ptr": 1797872475,
+    "1 2 60 forever patch public realm test the wow": 1797872475,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797871578,
-    "10 and design development episode forever game philosophy podcast the wow": 1797871578,
+    "10 12 adjustments forever raid wow": 1797872475,
+    "10 and design development episode forever game philosophy podcast the wow": 1797872475,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797871578,
+    "11 12 adjustments are consumables live now to": 1797872475,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797871578,
+    "12 15 class forever incoming tuning wow": 1797872475,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797871578,
-    "12 16 class forever incoming tuning wow": 1797871578,
+    "12 16 additional adjustments forever raid wow": 1797872475,
+    "12 16 class forever incoming tuning wow": 1797872475,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797871578,
+    "12 18 2026 forever hotfixes wow": 1797872475,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797871578,
-    "12 4 issue purchase subscription": 1797871578,
-    "12 5 issue purchase subscription": 1797871578,
+    "12 4 7 class incoming tuning": 1797872475,
+    "12 4 issue purchase subscription": 1797872475,
+    "12 5 issue purchase subscription": 1797872475,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797871578,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797871578,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797871578,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797872475,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797872475,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797872475,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797871578,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797872475,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797871578,
-    "accordingly also buffed gear get needs pvp to": 1797871578,
+    "a forever from letter team the wow": 1797872475,
+    "accordingly also buffed gear get needs pvp to": 1797872475,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797871578,
+    "after didnt last lockouts maintenance raid reset": 1797872475,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797871578,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797871578,
+    "and design forever more philosophy podcast the watch wow": 1797872475,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797872475,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797871578,
+    "as be gear going is pvp to updated well": 1797872475,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797871578,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797871578,
+    "be cant darkmoon decks still used": 1797872475,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797872475,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797871578,
+    "character gone": 1797872475,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797871578,
+    "eternity forever road short story the the to watch wow": 1797872475,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797871578,
-    "forever live now of raids warcraft world": 1797871578,
+    "forever incoming items raid update wow": 1797872475,
+    "forever live now of raids warcraft world": 1797872475,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797871578
+    "hasn lockout raid reset t weekly yet": 1797872475
   },
   "news_started": true,
   "owners": {
@@ -11360,7 +11357,7 @@
   },
   "roster": {
     "hashes": [
-      "30aa41fde3785eaaaa96a597062916e2878ae582",
+      "a999129cff78fd2267cc77b3ac37d2ee06c02c4a",
       "001bbb60071c2fb95156eca68a8134c3b2bef8da"
     ],
     "members": {
@@ -11562,7 +11559,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797871579,
+  "saved_at": 1797872477,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
