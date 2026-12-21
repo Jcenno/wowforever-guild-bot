@@ -1780,6 +1780,7 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62007": "Experienced Shaman",
+        "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "778": "Explore Duskwood",
         "779": "Explore Loch Modan",
@@ -1795,6 +1796,11 @@
         "slot": "Head"
       },
       "boss_kills": {
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
           "count": 2,
@@ -1827,7 +1833,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 1,
+          "count": 2,
           "instance": "Uldaman"
         },
         "63570": {
@@ -1849,12 +1855,21 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Shaman",
       "dungeons": {},
       "first_seen": 1797820279,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "11118": {
           "name": "Archaedic Stone of the Knight",
           "quality": "RARE"
@@ -1891,6 +1906,14 @@
           "name": "Seal of Wrynn",
           "quality": "RARE"
         },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
+        },
+        "7756": {
+          "name": "Dog Training Gloves",
+          "quality": "RARE"
+        },
         "9473": {
           "name": "Jinxed Hoodoo Skin",
           "quality": "RARE"
@@ -1902,17 +1925,17 @@
       },
       "ilvl": null,
       "last_explored": "Riverglades",
-      "last_login": 1797821434000,
+      "last_login": 1797841301000,
       "level": 51,
       "level_at": {
         "51": 1797820279
       },
       "professions": {
-        "Cooking": 137,
+        "Cooking": 148,
         "First Aid": 150,
-        "Fishing": 133,
+        "Fishing": 136,
         "Leatherworking": 104,
-        "Skinning": 229
+        "Skinning": 232
       },
       "race": "Dwarf",
       "raids": {},
@@ -1975,6 +1998,10 @@
             "name": "Goretusk Liver Pie"
           },
           {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
             "id": 3964,
             "name": "Boiled Clams"
           },
@@ -2013,6 +2040,14 @@
           {
             "id": 4359,
             "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 54480,
+            "name": "Slimy Smoothie"
           },
           {
             "id": 4355,
@@ -2289,7 +2324,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 13126,
+          "raw": 13370,
           "tier": 5
         },
         "Everlook": {
@@ -2309,17 +2344,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 15208,
+          "raw": 15651,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21762,
+          "raw": 22343,
           "tier": 6
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 1599,
+          "raw": 1699,
           "tier": 3
         },
         "Magram Clan Centaur": {
@@ -2338,9 +2373,9 @@
           "tier": 4
         },
         "Stormwind": {
-          "name": "Honored",
-          "raw": 20662,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21048,
+          "tier": 6
         },
         "Wildhammer Clan": {
           "name": "Neutral",
@@ -2350,20 +2385,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 39,
+        "critters": 40,
         "deaths": 101,
-        "drinks": 260,
-        "flights": 161,
-        "food": 176,
-        "health_potions": 58,
+        "drinks": 273,
+        "flights": 167,
+        "food": 178,
+        "health_potions": 61,
         "hearths": 8,
         "honorable_kills": 4,
-        "killing_blows": 5057,
+        "killing_blows": 5266,
         "mana_potions": 25,
-        "mobs": 7871,
-        "quests": 792
+        "mobs": 8357,
+        "quests": 806
       },
-      "xp": 80048
+      "xp": 132951
     },
     "us:devil-latterday": {
       "achievements": {
@@ -2512,7 +2547,7 @@
         }
       },
       "ilvl": 23,
-      "last_explored": null,
+      "last_explored": "Duskwood",
       "last_login": 1797813372000,
       "level": 37,
       "level_at": {
@@ -6345,7 +6380,7 @@
         }
       },
       "ilvl": null,
-      "last_explored": null,
+      "last_explored": "Duskwood",
       "last_login": 1797307889000,
       "level": 17,
       "level_at": {
@@ -10813,7 +10848,7 @@
       "first_seen": 1797796874,
       "gear": {},
       "ilvl": null,
-      "last_explored": null,
+      "last_explored": "Elwynn Forest",
       "last_login": 1797812716000,
       "level": 13,
       "level_at": {
@@ -11086,69 +11121,69 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797840983,
-    "1 2 60 development notes patch ptr": 1797840983,
-    "1 2 60 forever patch public realm test the wow": 1797840983,
+    "1 2 60 about category forever patch ptr the wow": 1797841878,
+    "1 2 60 development notes patch ptr": 1797841878,
+    "1 2 60 forever patch public realm test the wow": 1797841878,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797840983,
-    "10 and design development episode forever game philosophy podcast the wow": 1797840983,
+    "10 12 adjustments forever raid wow": 1797841878,
+    "10 and design development episode forever game philosophy podcast the wow": 1797841878,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797840983,
+    "11 12 adjustments are consumables live now to": 1797841878,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797840983,
+    "12 15 class forever incoming tuning wow": 1797841878,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797840983,
-    "12 16 class forever incoming tuning wow": 1797840983,
+    "12 16 additional adjustments forever raid wow": 1797841878,
+    "12 16 class forever incoming tuning wow": 1797841878,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797840983,
+    "12 18 2026 forever hotfixes wow": 1797841878,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797840983,
-    "12 4 issue purchase subscription": 1797840983,
-    "12 5 issue purchase subscription": 1797840983,
+    "12 4 7 class incoming tuning": 1797841878,
+    "12 4 issue purchase subscription": 1797841878,
+    "12 5 issue purchase subscription": 1797841878,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797840983,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797840983,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797840983,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797841878,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797841878,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797841878,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797840983,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797841878,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797840983,
-    "accordingly also buffed gear get needs pvp to": 1797840983,
+    "a forever from letter team the wow": 1797841878,
+    "accordingly also buffed gear get needs pvp to": 1797841878,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797840983,
+    "after didnt last lockouts maintenance raid reset": 1797841878,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797840983,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797840983,
+    "and design forever more philosophy podcast the watch wow": 1797841878,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797841878,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797840983,
+    "as be gear going is pvp to updated well": 1797841878,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797840983,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797840983,
+    "be cant darkmoon decks still used": 1797841878,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797841878,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797840983,
+    "character gone": 1797841878,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797840983,
+    "eternity forever road short story the the to watch wow": 1797841878,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797840983,
-    "forever live now of raids warcraft world": 1797840983,
+    "forever incoming items raid update wow": 1797841878,
+    "forever live now of raids warcraft world": 1797841878,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797840983
+    "hasn lockout raid reset t weekly yet": 1797841878
   },
   "news_started": true,
   "owners": {
@@ -11309,7 +11344,7 @@
   "roster": {
     "hashes": [
       "5f802b5cc0e8df6d7e17a964130cfa058c6ece39",
-      "05e548fdbdaddfae2e66da93b9036ba7f8de2f8d"
+      "b72325f0a4ebdc1d2e29d75d12351e3c79309a42"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -11510,7 +11545,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797840984,
+  "saved_at": 1797841879,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12467,6 +12502,18 @@
         1797835575,
         "Zul'Farrak",
         "us:whizz-aard",
+        1
+      ],
+      [
+        1797841878,
+        "Scarlet Monastery: Cathedral",
+        "us:braumf-thunderstout",
+        1
+      ],
+      [
+        1797841878,
+        "Uldaman",
+        "us:braumf-thunderstout",
         1
       ]
     ],
