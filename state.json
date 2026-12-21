@@ -5531,7 +5531,7 @@
         },
         "6143": {
           "boss": "Princess Theradras",
-          "count": 1,
+          "count": 3,
           "instance": "Maraudon"
         },
         "63570": {
@@ -5586,6 +5586,10 @@
         },
         "17728": {
           "name": "Albino Crocscale Boots",
+          "quality": "RARE"
+        },
+        "17748": {
+          "name": "Vinerot Sandals",
           "quality": "RARE"
         },
         "18083": {
@@ -5715,7 +5719,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797859038000,
+      "last_login": 1797895261000,
       "level": 49,
       "level_at": {
         "17": 1794274699,
@@ -5827,6 +5831,10 @@
           {
             "id": 6009,
             "name": "Arcane Elixir"
+          },
+          {
+            "id": 11316,
+            "name": "Limited Invulnerability Potion"
           },
           {
             "id": 1933,
@@ -6315,6 +6323,11 @@
           "raw": 2407,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
           "raw": 15178,
@@ -6324,20 +6337,20 @@
       "role": "Healer",
       "spec": "Restoration",
       "stats": {
-        "critters": 167,
-        "deaths": 85,
-        "drinks": 229,
-        "flights": 151,
-        "food": 115,
+        "critters": 182,
+        "deaths": 86,
+        "drinks": 240,
+        "flights": 153,
+        "food": 116,
         "health_potions": 97,
-        "hearths": 63,
+        "hearths": 65,
         "honorable_kills": 5,
-        "killing_blows": 2116,
-        "mana_potions": 83,
-        "mobs": 9030,
-        "quests": 564
+        "killing_blows": 2136,
+        "mana_potions": 84,
+        "mobs": 10030,
+        "quests": 567
       },
-      "xp": 34603
+      "xp": 135704
     },
     "us:rogue-latterday": {
       "achievements": {
@@ -11139,70 +11152,70 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797894978,
-    "1 2 60 development notes patch ptr": 1797894978,
-    "1 2 60 forever patch public realm test the wow": 1797894978,
+    "1 2 60 about category forever patch ptr the wow": 1797895878,
+    "1 2 60 development notes patch ptr": 1797895878,
+    "1 2 60 forever patch public realm test the wow": 1797895878,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797894978,
-    "10 and design development episode forever game philosophy podcast the wow": 1797894978,
+    "10 12 adjustments forever raid wow": 1797895878,
+    "10 and design development episode forever game philosophy podcast the wow": 1797895878,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797894978,
+    "11 12 adjustments are consumables live now to": 1797895878,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797894978,
+    "12 15 class forever incoming tuning wow": 1797895878,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797894978,
-    "12 16 class forever incoming tuning wow": 1797894978,
+    "12 16 additional adjustments forever raid wow": 1797895878,
+    "12 16 class forever incoming tuning wow": 1797895878,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797894978,
+    "12 18 2026 forever hotfixes wow": 1797895878,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 22 incoming mage tuning": 1797894978,
-    "12 23 incoming mage tuning": 1797894978,
-    "12 4 7 class incoming tuning": 1797894978,
-    "12 4 issue purchase subscription": 1797894978,
-    "12 5 issue purchase subscription": 1797894978,
+    "12 22 incoming mage tuning": 1797895878,
+    "12 23 incoming mage tuning": 1797895878,
+    "12 4 7 class incoming tuning": 1797895878,
+    "12 4 issue purchase subscription": 1797895878,
+    "12 5 issue purchase subscription": 1797895878,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797894978,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797894978,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797894978,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797895878,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797895878,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797895878,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797894978,
-    "accordingly also buffed gear get needs pvp to": 1797894978,
+    "a forever from letter team the wow": 1797895878,
+    "accordingly also buffed gear get needs pvp to": 1797895878,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797894978,
+    "after didnt last lockouts maintenance raid reset": 1797895878,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797894978,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797894978,
+    "and design forever more philosophy podcast the watch wow": 1797895878,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797895878,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797894978,
+    "as be gear going is pvp to updated well": 1797895878,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797894978,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797894978,
+    "be cant darkmoon decks still used": 1797895878,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797895878,
     "bug epic mount riding skill": 1796922971,
-    "character gone": 1797894978,
+    "character gone": 1797895878,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797894978,
+    "eternity forever road short story the the to watch wow": 1797895878,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797894978,
-    "forever live now of raids warcraft world": 1797894978,
+    "forever incoming items raid update wow": 1797895878,
+    "forever live now of raids warcraft world": 1797895878,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797894978
+    "hasn lockout raid reset t weekly yet": 1797895878
   },
   "news_started": true,
   "owners": {
@@ -11564,7 +11577,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797894978,
+  "saved_at": 1797895879,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12534,6 +12547,12 @@
         "Uldaman",
         "us:braumf-thunderstout",
         1
+      ],
+      [
+        1797895878,
+        "Maraudon",
+        "us:pwanage-ownage",
+        2
       ]
     ],
     "last_awards": [
