@@ -1806,6 +1806,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -1831,6 +1836,10 @@
       "dungeons": {},
       "first_seen": 1797820279,
       "gear": {
+        "11118": {
+          "name": "Archaedic Stone of the Knight",
+          "quality": "RARE"
+        },
         "13085": {
           "name": "Horizon Choker",
           "quality": "RARE"
@@ -1874,7 +1883,7 @@
       },
       "ilvl": null,
       "last_explored": "Riverglades",
-      "last_login": 1797814150000,
+      "last_login": 1797821434000,
       "level": 51,
       "level_at": {
         "51": 1797820279
@@ -1882,9 +1891,9 @@
       "professions": {
         "Cooking": 137,
         "First Aid": 150,
-        "Fishing": 131,
+        "Fishing": 133,
         "Leatherworking": 104,
-        "Skinning": 225
+        "Skinning": 229
       },
       "race": "Dwarf",
       "raids": {},
@@ -2261,7 +2270,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 12842,
+          "raw": 13126,
           "tier": 5
         },
         "Everlook": {
@@ -2281,12 +2290,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14943,
+          "raw": 15208,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21058,
+          "raw": 21762,
           "tier": 6
         },
         "Kirin Tor": {
@@ -2311,7 +2320,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20453,
+          "raw": 20662,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -2324,18 +2333,18 @@
       "stats": {
         "critters": 39,
         "deaths": 101,
-        "drinks": 258,
-        "flights": 157,
-        "food": 174,
+        "drinks": 260,
+        "flights": 161,
+        "food": 176,
         "health_potions": 58,
         "hearths": 8,
         "honorable_kills": 4,
-        "killing_blows": 5001,
+        "killing_blows": 5057,
         "mana_potions": 25,
-        "mobs": 7667,
-        "quests": 781
+        "mobs": 7871,
+        "quests": 792
       },
-      "xp": 34872
+      "xp": 80048
     },
     "us:devil-latterday": {
       "achievements": {
@@ -10968,69 +10977,69 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1797821170,
-    "1 2 60 development notes patch ptr": 1797821170,
-    "1 2 60 forever patch public realm test the wow": 1797821170,
+    "1 2 60 about category forever patch ptr the wow": 1797822096,
+    "1 2 60 development notes patch ptr": 1797822096,
+    "1 2 60 forever patch public realm test the wow": 1797822096,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1797821170,
-    "10 and design development episode forever game philosophy podcast the wow": 1797821170,
+    "10 12 adjustments forever raid wow": 1797822096,
+    "10 and design development episode forever game philosophy podcast the wow": 1797822096,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1797821170,
+    "11 12 adjustments are consumables live now to": 1797822096,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1797821170,
+    "12 15 class forever incoming tuning wow": 1797822096,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1797821170,
-    "12 16 class forever incoming tuning wow": 1797821170,
+    "12 16 additional adjustments forever raid wow": 1797822096,
+    "12 16 class forever incoming tuning wow": 1797822096,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1797821170,
+    "12 18 2026 forever hotfixes wow": 1797822096,
     "12 2026 4 forever hotfixes wow": 1796692570,
     "12 2026 7 forever hotfixes wow": 1796778970,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 4 7 class incoming tuning": 1797821170,
-    "12 4 issue purchase subscription": 1797821170,
-    "12 5 issue purchase subscription": 1797821170,
+    "12 4 7 class incoming tuning": 1797822096,
+    "12 4 issue purchase subscription": 1797822096,
+    "12 5 issue purchase subscription": 1797822096,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797821170,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797821170,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797821170,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1797822096,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1797822096,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1797822096,
     "8 catching classes episode forever on podcast the up wow": 1796775367,
-    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797821170,
+    "9 episode for forever ft get joardee podcast raiding ready the wow": 1797822096,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1797821170,
-    "accordingly also buffed gear get needs pvp to": 1797821170,
+    "a forever from letter team the wow": 1797822096,
+    "accordingly also buffed gear get needs pvp to": 1797822096,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1797821170,
+    "after didnt last lockouts maintenance raid reset": 1797822096,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1797821170,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797821170,
+    "and design forever more philosophy podcast the watch wow": 1797822096,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1797822096,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1797821170,
+    "as be gear going is pvp to updated well": 1797822096,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1797821170,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1797821170,
+    "be cant darkmoon decks still used": 1797822096,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1797822096,
     "bug epic mount riding skill": 1796922971,
     "catching classes forever on podcast the up watch wow": 1796666471,
-    "character gone": 1797821170,
+    "character gone": 1797822096,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1797821170,
+    "eternity forever road short story the the to watch wow": 1797822096,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1797821170,
-    "forever live now of raids warcraft world": 1797821170,
+    "forever incoming items raid update wow": 1797822096,
+    "forever live now of raids warcraft world": 1797822096,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1797821170
+    "hasn lockout raid reset t weekly yet": 1797822096
   },
   "news_started": true,
   "owners": {
@@ -11190,7 +11199,7 @@
   "roster": {
     "hashes": [
       "062957c0ba86433c7d4c72e8318ae28ea7df860c",
-      "a9c9257fdbde1c3beab08ed4b760844f55b8e530"
+      "3adf2f5e2c7d2c095522c05b1dcee11c65c998e9"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -11391,7 +11400,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1797821171,
+  "saved_at": 1797822097,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12258,6 +12267,12 @@
         1797818494,
         "Uldaman",
         "us:steel-appeal",
+        1
+      ],
+      [
+        1797822096,
+        "Uldaman",
+        "us:braumf-thunderstout",
         1
       ]
     ],
