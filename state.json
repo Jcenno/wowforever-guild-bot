@@ -2570,7 +2570,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1797885619000,
+      "last_login": 1798003919000,
       "level": 37,
       "level_at": {
         "10": 1794895272,
@@ -2604,24 +2604,112 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1546,
-            "name": "Redridge Goulash"
+            "id": 1871,
+            "name": "Crocolisk Steak"
           },
           {
             "id": 1872,
             "name": "Blood Sausage"
           },
           {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
+            "id": 1873,
+            "name": "Murloc Fin Soup"
+          },
+          {
+            "id": 1874,
+            "name": "Crocolisk Gumbo"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
+            "id": 1876,
+            "name": "Gooey Spider Cake"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1539,
+            "name": "Goretusk Liver Pie"
+          },
+          {
+            "id": 1540,
+            "name": "Westfall Stew"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1544,
+            "name": "Cooked Crab Claw"
           },
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 1546,
+            "name": "Redridge Goulash"
+          },
+          {
+            "id": 3926,
+            "name": "Kaldorei Spider Kabob"
+          },
+          {
+            "id": 1674,
+            "name": "Beer Basted Boar Ribs"
+          },
+          {
+            "id": 3930,
+            "name": "Strider Stew"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -2632,100 +2720,12 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 1674,
-            "name": "Beer Basted Boar Ribs"
-          },
-          {
-            "id": 1540,
-            "name": "Westfall Stew"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1874,
-            "name": "Crocolisk Gumbo"
-          },
-          {
-            "id": 1876,
-            "name": "Gooey Spider Cake"
-          },
-          {
-            "id": 3926,
-            "name": "Kaldorei Spider Kabob"
-          },
-          {
-            "id": 1539,
-            "name": "Goretusk Liver Pie"
-          },
-          {
-            "id": 1875,
-            "name": "Curiously Tasty Omelet"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1871,
-            "name": "Crocolisk Steak"
-          },
-          {
-            "id": 1544,
-            "name": "Cooked Crab Claw"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 54505,
-            "name": "Breakfast Omelette"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1873,
-            "name": "Murloc Fin Soup"
-          },
-          {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 3930,
-            "name": "Strider Stew"
-          },
-          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
           },
           {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 54505,
+            "name": "Breakfast Omelette"
           }
         ],
         "First Aid": [
@@ -2734,44 +2734,44 @@
             "name": "Silk Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 54193,
-            "name": "Healing Potion"
-          },
-          {
             "id": 4417,
             "name": "Anti-Venom"
-          },
-          {
-            "id": 55743,
-            "name": "Woolen Tourniquet"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
           },
           {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
           },
           {
             "id": 55747,
@@ -2780,74 +2780,74 @@
         ],
         "Fishing": [
           {
-            "id": 52639,
-            "name": "Fish Bowl"
-          },
-          {
             "id": 4345,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Leatherworking": [
           {
-            "id": 55185,
-            "name": "Mystic Medium Armor Kit"
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
           },
           {
-            "id": 2176,
-            "name": "Hillman's Belt"
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
           },
           {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
+            "id": 1356,
+            "name": "Light Armor Kit"
           },
           {
-            "id": 4996,
-            "name": "Nimble Leather Gloves"
+            "id": 1359,
+            "name": "Fine Leather Boots"
           },
           {
-            "id": 55207,
-            "name": "Black Whelp Slippers"
+            "id": 1360,
+            "name": "Fine Leather Cloak"
           },
           {
-            "id": 55205,
-            "name": "Murloc Scale Shoes"
+            "id": 1362,
+            "name": "Embossed Leather Vest"
           },
           {
-            "id": 1708,
-            "name": "Light Leather"
+            "id": 1363,
+            "name": "Embossed Leather Boots"
           },
           {
-            "id": 1371,
-            "name": "Dark Leather Tunic"
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
           },
           {
             "id": 1368,
             "name": "Toughened Leather Armor"
           },
           {
-            "id": 4989,
-            "name": "Light Leather Quiver"
+            "id": 1369,
+            "name": "Gray Leather Boots"
           },
           {
             "id": 1370,
             "name": "Dark Leather Cloak"
           },
           {
-            "id": 11756,
-            "name": "Medium Leather"
+            "id": 1371,
+            "name": "Dark Leather Tunic"
           },
           {
-            "id": 5026,
-            "name": "Fletcher's Gloves"
+            "id": 1708,
+            "name": "Light Leather"
           },
           {
-            "id": 55173,
-            "name": "Totemic Leather Pants"
-          },
-          {
-            "id": 52647,
-            "name": "Camp Tent"
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
           },
           {
             "id": 2164,
@@ -2858,154 +2858,154 @@
             "name": "Embossed Leather Pants"
           },
           {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
-          },
-          {
-            "id": 58812,
-            "name": "Light Leather Reagent Bag"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 55206,
-            "name": "Dark Leather Boots"
-          },
-          {
-            "id": 4158,
-            "name": "Fine Leather Pants"
-          },
-          {
-            "id": 4028,
-            "name": "Murloc Scale Breastplate"
-          },
-          {
             "id": 2170,
             "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 2179,
-            "name": "Toughened Leather Gloves"
-          },
-          {
-            "id": 4993,
-            "name": "Light Leather Pants"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 4589,
-            "name": "Moonglow Vest"
-          },
-          {
-            "id": 2175,
-            "name": "Dark Leather Belt"
-          },
-          {
-            "id": 1369,
-            "name": "Gray Leather Boots"
-          },
-          {
-            "id": 1363,
-            "name": "Embossed Leather Boots"
-          },
-          {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 1359,
-            "name": "Fine Leather Boots"
-          },
-          {
-            "id": 55204,
-            "name": "Moonglow Boots"
-          },
-          {
-            "id": 2172,
-            "name": "Fine Leather Belt"
-          },
-          {
-            "id": 2178,
-            "name": "Dark Leather Shoulders"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 4026,
-            "name": "Murloc Scale Belt"
-          },
-          {
-            "id": 4994,
-            "name": "Black Whelp Cloak"
-          },
-          {
-            "id": 1360,
-            "name": "Fine Leather Cloak"
           },
           {
             "id": 13087,
             "name": "Black Whelp Tunic"
           },
           {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
             "id": 4990,
             "name": "Small Leather Ammo Pouch"
-          },
-          {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
-          },
-          {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
           },
           {
             "id": 4992,
             "name": "Light Leather Bracers"
           },
           {
-            "id": 1364,
-            "name": "Embossed Leather Cloak"
+            "id": 4993,
+            "name": "Light Leather Pants"
+          },
+          {
+            "id": 4994,
+            "name": "Black Whelp Cloak"
+          },
+          {
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
+          },
+          {
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 2176,
+            "name": "Hillman's Belt"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2178,
+            "name": "Dark Leather Shoulders"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 4026,
+            "name": "Murloc Scale Belt"
+          },
+          {
+            "id": 4028,
+            "name": "Murloc Scale Breastplate"
+          },
+          {
+            "id": 4589,
+            "name": "Moonglow Vest"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4158,
+            "name": "Fine Leather Pants"
           },
           {
             "id": 4159,
             "name": "Dark Leather Pants"
           },
           {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 55173,
+            "name": "Totemic Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
+          },
+          {
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
+          },
+          {
+            "id": 55206,
+            "name": "Dark Leather Boots"
+          },
+          {
+            "id": 55207,
+            "name": "Black Whelp Slippers"
+          },
+          {
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
           }
         ],
         "Skinning": [
           {
-            "id": 52644,
-            "name": "Camp Chair"
-          },
-          {
             "id": 5746,
             "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
           }
         ]
       },
@@ -3304,7 +3304,7 @@
       },
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1798002151000,
+      "last_login": 1798004020000,
       "level": 42,
       "level_at": {
         "11": 1795418167,
@@ -3605,11 +3605,6 @@
           "raw": 2165,
           "tier": 3
         },
-        "Magram Clan Centaur": {
-          "name": "Neutral",
-          "raw": 2000,
-          "tier": 3
-        },
         "Powderfuse": {
           "name": "Neutral",
           "raw": 2477,
@@ -3618,11 +3613,6 @@
         "Ratchet": {
           "name": "Neutral",
           "raw": 2727,
-          "tier": 3
-        },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Stormwind": {
@@ -5562,6 +5552,7 @@
         "61503": "Experienced Druid",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "761": "Explore Arathi Highlands",
@@ -5826,7 +5817,7 @@
       },
       "ilvl": 28,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797990185000,
+      "last_login": 1798004194000,
       "level": 51,
       "level_at": {
         "17": 1794274699,
@@ -5863,9 +5854,9 @@
         "51": 1797974178
       },
       "professions": {
-        "Alchemy": 297,
-        "Cooking": 206,
-        "First Aid": 260,
+        "Alchemy": 300,
+        "Cooking": 300,
+        "First Aid": 266,
         "Fishing": 115,
         "Herbalism": 300
       },
@@ -6020,6 +6011,10 @@
           {
             "id": 9938,
             "name": "Superior Mana Potion"
+          },
+          {
+            "id": 9939,
+            "name": "Elixir of Greater Defense"
           },
           {
             "id": 4004,
@@ -6188,6 +6183,10 @@
             "name": "Beer Basted Boar Ribs"
           },
           {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
             "id": 8620,
             "name": "Jungle Stew"
           },
@@ -6198,6 +6197,10 @@
           {
             "id": 3933,
             "name": "Lean Venison"
+          },
+          {
+            "id": 10244,
+            "name": "Spotted Yellowtail"
           },
           {
             "id": 4353,
@@ -6369,7 +6372,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3490,
+          "raw": 3590,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -6384,17 +6387,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 19196,
+          "raw": 19201,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2467,
+          "raw": 2567,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3112,
+          "raw": 3312,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -6404,12 +6407,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10673,
+          "raw": 10678,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11860,
+          "raw": 11880,
           "tier": 5
         },
         "Kirin Tor": {
@@ -6424,17 +6427,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2417,
+          "raw": 2517,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2617,
+          "raw": 2717,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16111,
+          "raw": 16116,
           "tier": 5
         }
       },
@@ -6443,18 +6446,18 @@
       "stats": {
         "critters": 182,
         "deaths": 92,
-        "drinks": 247,
-        "flights": 164,
-        "food": 119,
-        "health_potions": 102,
-        "hearths": 67,
+        "drinks": 248,
+        "flights": 167,
+        "food": 120,
+        "health_potions": 103,
+        "hearths": 68,
         "honorable_kills": 5,
-        "killing_blows": 2290,
-        "mana_potions": 85,
-        "mobs": 10283,
-        "quests": 601
+        "killing_blows": 2339,
+        "mana_potions": 86,
+        "mobs": 10331,
+        "quests": 611
       },
-      "xp": 75664
+      "xp": 127646
     },
     "us:rogue-latterday": {
       "achievements": {
@@ -11268,6 +11271,9 @@
       "50": [
         "us:pwanage-ownage"
       ],
+      "prof300:Alchemy": [
+        "us:pwanage-ownage"
+      ],
       "prof300:Enchanting": [
         "us:whizz-aard"
       ],
@@ -11284,6 +11290,7 @@
       "Tailoring": "us:whizz-aard"
     },
     "prof_max": {
+      "Alchemy": "us:pwanage-ownage",
       "Enchanting": "us:whizz-aard",
       "Herbalism": "us:pwanage-ownage"
     }
@@ -11299,67 +11306,67 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798003874,
-    "1 2 60 development notes patch ptr": 1798003874,
-    "1 2 60 forever patch public realm test the wow": 1798003874,
+    "1 2 60 about category forever patch ptr the wow": 1798004775,
+    "1 2 60 development notes patch ptr": 1798004775,
+    "1 2 60 forever patch public realm test the wow": 1798004775,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1798003874,
-    "10 and design development episode forever game philosophy podcast the wow": 1798003874,
+    "10 12 adjustments forever raid wow": 1798004775,
+    "10 and design development episode forever game philosophy podcast the wow": 1798004775,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798003874,
+    "11 12 adjustments are consumables live now to": 1798004775,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798003874,
+    "12 15 class forever incoming tuning wow": 1798004775,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798003874,
-    "12 16 class forever incoming tuning wow": 1798003874,
+    "12 16 additional adjustments forever raid wow": 1798004775,
+    "12 16 class forever incoming tuning wow": 1798004775,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798003874,
+    "12 18 2026 forever hotfixes wow": 1798004775,
     "12 2026 8 forever hotfixes wow": 1796852774,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 22 incoming mage tuning": 1798003874,
-    "12 23 incoming mage tuning": 1798003874,
-    "12 4 7 class incoming tuning": 1798003874,
-    "12 4 issue purchase subscription": 1798003874,
-    "12 5 issue purchase subscription": 1798003874,
+    "12 22 incoming mage tuning": 1798004775,
+    "12 23 incoming mage tuning": 1798004775,
+    "12 4 7 class incoming tuning": 1798004775,
+    "12 4 issue purchase subscription": 1798004775,
+    "12 5 issue purchase subscription": 1798004775,
     "12 9 forever go live of raids warcraft world": 1796857273,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798003874,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798003874,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798003874,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798004775,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798004775,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798004775,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798003874,
-    "accordingly also buffed gear get needs pvp to": 1798003874,
+    "a forever from letter team the wow": 1798004775,
+    "accordingly also buffed gear get needs pvp to": 1798004775,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1798003874,
+    "after didnt last lockouts maintenance raid reset": 1798004775,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798003874,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798003874,
+    "and design forever more philosophy podcast the watch wow": 1798004775,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798004775,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and economy exploit heuristic hold lockbox": 1796850068,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1798003874,
+    "as be gear going is pvp to updated well": 1798004775,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798003874,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798003874,
+    "be cant darkmoon decks still used": 1798004775,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798004775,
     "bug epic mount riding skill": 1796922971,
-    "character gone": 1798003874,
+    "character gone": 1798004775,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798003874,
+    "eternity forever road short story the the to watch wow": 1798004775,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798003874,
-    "forever live now of raids warcraft world": 1798003874,
+    "forever incoming items raid update wow": 1798004775,
+    "forever live now of raids warcraft world": 1798004775,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798003874
+    "hasn lockout raid reset t weekly yet": 1798004775
   },
   "news_started": true,
   "owners": {
@@ -11520,7 +11527,7 @@
   "roster": {
     "hashes": [
       "2601fb1248ace1fd2b1c7319227ed3cbb015d335",
-      "6cd6e43d7bfa9375fd87e259c68e592dbcd8a64a"
+      "8ecee9da3eaaece29de066eef634449ce7faf8e9"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -11721,7 +11728,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798003875,
+  "saved_at": 1798004777,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
