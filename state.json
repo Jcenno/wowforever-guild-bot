@@ -6829,6 +6829,7 @@
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
         "61989": "Novice Hunter",
+        "62000": "Novice Priest",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -6850,6 +6851,11 @@
         "slot": "Neck"
       },
       "boss_kills": {
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 1,
+          "instance": "Stormwind Stockade"
+        },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
@@ -6918,8 +6924,8 @@
       },
       "ilvl": 4,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797874055000,
-      "level": 24,
+      "last_login": 1798080056000,
+      "level": 25,
       "level_at": {
         "10": 1795390270,
         "11": 1795576571,
@@ -6931,7 +6937,8 @@
         "21": 1797401775,
         "22": 1797534970,
         "23": 1797752775,
-        "24": 1797807675
+        "24": 1797807675,
+        "25": 1798080378
       },
       "professions": {
         "Cooking": 5,
@@ -6943,6 +6950,14 @@
       "recipes": {
         "Cooking": [
           {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
           },
@@ -6953,52 +6968,48 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
           }
         ],
         "Enchanting": [
           {
-            "id": 4367,
-            "name": "Enchant Weapon - Minor Striking"
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
           },
           {
-            "id": 52649,
-            "name": "Enchanted Lute"
-          },
-          {
-            "id": 4365,
-            "name": "Enchant Bracer - Minor Strength"
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
           },
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
           },
           {
-            "id": 7357,
-            "name": "Enchant 2H Weapon - Lesser Spirit"
-          },
-          {
-            "id": 4362,
-            "name": "Enchant Cloak - Minor Protection"
-          },
-          {
-            "id": 4399,
-            "name": "Enchant Chest - Stamina"
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 13137,
             "name": "Minor Wizard Oil"
           },
           {
-            "id": 4290,
-            "name": "Enchant Chest - Inferior Stamina"
+            "id": 4352,
+            "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
+          },
+          {
+            "id": 4365,
+            "name": "Enchant Bracer - Minor Strength"
+          },
+          {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
           },
           {
             "id": 4368,
@@ -7013,246 +7024,94 @@
             "name": "Runed Silver Rod"
           },
           {
-            "id": 7425,
-            "name": "Enchant Bracer - Lesser Stamina"
-          },
-          {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
-          },
-          {
-            "id": 7377,
-            "name": "Enchant Cloak - Lesser Protection"
-          },
-          {
-            "id": 4300,
-            "name": "Enchant Cloak - Minor Resistance"
-          },
-          {
-            "id": 54213,
-            "name": "Dust to Motes"
-          },
-          {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
-          },
-          {
-            "id": 54214,
-            "name": "Novice's Practice Wand"
-          },
-          {
-            "id": 4364,
-            "name": "Enchant Bracer - Minor Agility"
-          },
-          {
-            "id": 4291,
-            "name": "Runed Copper Rod"
-          },
-          {
-            "id": 4301,
-            "name": "Enchant Bracer - Minor Stamina"
-          },
-          {
-            "id": 4402,
-            "name": "Enchant Boots - Minor Stamina"
-          },
-          {
-            "id": 4352,
-            "name": "Enchant Chest - Lesser Stamina"
-          },
-          {
-            "id": 4297,
-            "name": "Enchant Chest - Minor Intellect"
-          },
-          {
-            "id": 7356,
-            "name": "Enchant Shield - Minor Stamina"
-          },
-          {
-            "id": 8000,
-            "name": "Greater Magic Wand"
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
           },
           {
             "id": 7316,
             "name": "Disenchant"
           },
           {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
+          },
+          {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
+          },
+          {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
           }
         ],
         "Tailoring": [
-          {
-            "id": 2366,
-            "name": "Blue Linen Shirt"
-          },
-          {
-            "id": 2401,
-            "name": "Stylish Red Shirt"
-          },
-          {
-            "id": 2373,
-            "name": "Woolen Boots"
-          },
-          {
-            "id": 56361,
-            "name": "Faction Banner"
-          },
-          {
-            "id": 2367,
-            "name": "Reinforced Linen Cape"
-          },
-          {
-            "id": 2376,
-            "name": "Bolt of Silk Cloth"
-          },
-          {
-            "id": 55435,
-            "name": "Filigreed Pearly Gown"
-          },
-          {
-            "id": 3973,
-            "name": "Pearl-clasped Cloak"
-          },
-          {
-            "id": 4848,
-            "name": "Linen Belt"
-          },
-          {
-            "id": 2383,
-            "name": "Soft-soled Linen Boots"
-          },
-          {
-            "id": 4849,
-            "name": "Azure Silk Pants"
-          },
-          {
-            "id": 6576,
-            "name": "Simple Linen Pants"
-          },
-          {
-            "id": 2391,
-            "name": "Spidersilk Boots"
-          },
-          {
-            "id": 2380,
-            "name": "Handstitched Linen Britches"
-          },
-          {
-            "id": 2365,
-            "name": "White Linen Shirt"
-          },
-          {
-            "id": 2387,
-            "name": "Heavy Woolen Pants"
-          },
-          {
-            "id": 55424,
-            "name": "Novice Ardent's Sash"
-          },
-          {
-            "id": 4001,
-            "name": "Linen Bag"
-          },
-          {
-            "id": 2369,
-            "name": "Green Linen Shirt"
-          },
-          {
-            "id": 4303,
-            "name": "White Linen Robe"
-          },
-          {
-            "id": 2408,
-            "name": "Brown Linen Pants"
-          },
-          {
-            "id": 2381,
-            "name": "Heavy Woolen Gloves"
-          },
-          {
-            "id": 2364,
-            "name": "Red Linen Shirt"
-          },
-          {
-            "id": 4024,
-            "name": "Black Silk Pack"
-          },
           {
             "id": 6577,
             "name": "Simple Linen Boots"
           },
           {
-            "id": 2379,
-            "name": "Green Linen Bracers"
-          },
-          {
-            "id": 4020,
-            "name": "Red Woolen Bag"
-          },
-          {
-            "id": 2377,
-            "name": "Bolt of Mageweave"
-          },
-          {
-            "id": 2378,
-            "name": "Heavy Linen Gloves"
-          },
-          {
-            "id": 2395,
-            "name": "Azure Silk Vest"
-          },
-          {
-            "id": 4708,
-            "name": "Simple Dress"
-          },
-          {
-            "id": 4003,
-            "name": "Small Silk Pack"
+            "id": 6578,
+            "name": "Simple Kilt"
           },
           {
             "id": 55423,
             "name": "Novice Arcanist's Sash"
           },
           {
-            "id": 2368,
-            "name": "Barbaric Linen Vest"
+            "id": 6576,
+            "name": "Simple Linen Pants"
           },
           {
-            "id": 4302,
-            "name": "Brown Linen Robe"
+            "id": 2401,
+            "name": "Stylish Red Shirt"
           },
           {
-            "id": 55367,
-            "name": "Woolen Reagent Bag"
-          },
-          {
-            "id": 55453,
-            "name": "Filigreed Pearly Leggings"
-          },
-          {
-            "id": 2371,
-            "name": "Woolen Cape"
-          },
-          {
-            "id": 2360,
-            "name": "Linen Cloak"
-          },
-          {
-            "id": 2386,
-            "name": "Reinforced Woolen Shoulders"
-          },
-          {
-            "id": 55470,
-            "name": "Filigreed Flame Circlet"
-          },
-          {
-            "id": 2389,
-            "name": "Gloves of Meditation"
-          },
-          {
-            "id": 4002,
-            "name": "Woolen Bag"
+            "id": 2408,
+            "name": "Brown Linen Pants"
           },
           {
             "id": 2409,
@@ -7263,68 +7122,216 @@
             "name": "Black Mageweave Vest"
           },
           {
-            "id": 4021,
-            "name": "Lesser Wizard's Robe"
+            "id": 4848,
+            "name": "Linen Belt"
           },
           {
-            "id": 4709,
-            "name": "White Woolen Dress"
-          },
-          {
-            "id": 6578,
-            "name": "Simple Kilt"
-          },
-          {
-            "id": 2372,
-            "name": "Green Woolen Vest"
-          },
-          {
-            "id": 4306,
-            "name": "Blue Linen Robe"
-          },
-          {
-            "id": 2363,
-            "name": "Linen Boots"
+            "id": 4849,
+            "name": "Azure Silk Pants"
           },
           {
             "id": 4850,
             "name": "Azure Silk Hood"
           },
           {
-            "id": 2370,
-            "name": "Bolt of Woolen Cloth"
-          },
-          {
-            "id": 2385,
-            "name": "Double-stitched Woolen Shoulders"
-          },
-          {
             "id": 2359,
             "name": "Bolt of Linen Cloth"
+          },
+          {
+            "id": 2360,
+            "name": "Linen Cloak"
           },
           {
             "id": 2361,
             "name": "Brown Linen Vest"
           },
           {
-            "id": 55434,
-            "name": "Filigreed Shadow Gown"
+            "id": 2363,
+            "name": "Linen Boots"
           },
           {
-            "id": 4019,
-            "name": "Red Linen Bag"
+            "id": 2364,
+            "name": "Red Linen Shirt"
           },
           {
-            "id": 55432,
-            "name": "Filigreed Silky Gown"
+            "id": 2365,
+            "name": "White Linen Shirt"
+          },
+          {
+            "id": 2366,
+            "name": "Blue Linen Shirt"
+          },
+          {
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2368,
+            "name": "Barbaric Linen Vest"
+          },
+          {
+            "id": 2369,
+            "name": "Green Linen Shirt"
+          },
+          {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
+            "id": 2372,
+            "name": "Green Woolen Vest"
+          },
+          {
+            "id": 2373,
+            "name": "Woolen Boots"
           },
           {
             "id": 2375,
             "name": "Gray Woolen Shirt"
           },
           {
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
+          },
+          {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
+          },
+          {
+            "id": 2378,
+            "name": "Heavy Linen Gloves"
+          },
+          {
+            "id": 2379,
+            "name": "Green Linen Bracers"
+          },
+          {
+            "id": 2380,
+            "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2386,
+            "name": "Reinforced Woolen Shoulders"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
+          },
+          {
+            "id": 2389,
+            "name": "Gloves of Meditation"
+          },
+          {
+            "id": 2391,
+            "name": "Spidersilk Boots"
+          },
+          {
+            "id": 2395,
+            "name": "Azure Silk Vest"
+          },
+          {
+            "id": 3973,
+            "name": "Pearl-clasped Cloak"
+          },
+          {
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
+          },
+          {
+            "id": 4003,
+            "name": "Small Silk Pack"
+          },
+          {
+            "id": 4019,
+            "name": "Red Linen Bag"
+          },
+          {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
+            "id": 4021,
+            "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 4024,
+            "name": "Black Silk Pack"
+          },
+          {
+            "id": 4708,
+            "name": "Simple Dress"
+          },
+          {
+            "id": 4709,
+            "name": "White Woolen Dress"
+          },
+          {
+            "id": 4302,
+            "name": "Brown Linen Robe"
+          },
+          {
+            "id": 4303,
+            "name": "White Linen Robe"
+          },
+          {
+            "id": 4306,
+            "name": "Blue Linen Robe"
+          },
+          {
+            "id": 56361,
+            "name": "Faction Banner"
+          },
+          {
+            "id": 55424,
+            "name": "Novice Ardent's Sash"
+          },
+          {
+            "id": 55432,
+            "name": "Filigreed Silky Gown"
+          },
+          {
+            "id": 55434,
+            "name": "Filigreed Shadow Gown"
+          },
+          {
+            "id": 55435,
+            "name": "Filigreed Pearly Gown"
+          },
+          {
+            "id": 55453,
+            "name": "Filigreed Pearly Leggings"
+          },
+          {
+            "id": 55470,
+            "name": "Filigreed Flame Circlet"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
+          },
+          {
+            "id": 55367,
+            "name": "Woolen Reagent Bag"
           }
         ]
       },
@@ -7336,7 +7343,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10306,
+          "raw": 10331,
           "tier": 5
         },
         "Gadgetzan": {
@@ -7346,17 +7353,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 5086,
+          "raw": 5111,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4910,
+          "raw": 4935,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 5992,
+          "raw": 6092,
           "tier": 4
         }
       },
@@ -7364,17 +7371,17 @@
       "stats": {
         "critters": 12,
         "deaths": 16,
-        "drinks": 24,
+        "drinks": 30,
         "flights": 21,
         "food": 24,
         "health_potions": 3,
         "hearths": 10,
-        "killing_blows": 635,
+        "killing_blows": 637,
         "mana_potions": 3,
-        "mobs": 1761,
-        "quests": 146
+        "mobs": 1854,
+        "quests": 147
       },
-      "xp": 27850
+      "xp": 14094
     },
     "us:ryo-lithandros": {
       "achievements": {
@@ -11453,64 +11460,64 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798079861,
-    "1 2 60 development notes patch ptr": 1798079861,
-    "1 2 60 forever patch public realm test the wow": 1798079861,
+    "1 2 60 about category forever patch ptr the wow": 1798080378,
+    "1 2 60 development notes patch ptr": 1798080378,
+    "1 2 60 forever patch public realm test the wow": 1798080378,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1798079861,
-    "10 and design development episode forever game philosophy podcast the wow": 1798079861,
+    "10 12 adjustments forever raid wow": 1798080378,
+    "10 and design development episode forever game philosophy podcast the wow": 1798080378,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798079861,
+    "11 12 adjustments are consumables live now to": 1798080378,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798079861,
+    "12 15 class forever incoming tuning wow": 1798080378,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798079861,
-    "12 16 class forever incoming tuning wow": 1798079861,
+    "12 16 additional adjustments forever raid wow": 1798080378,
+    "12 16 class forever incoming tuning wow": 1798080378,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798079861,
+    "12 18 2026 forever hotfixes wow": 1798080378,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 22 incoming mage tuning": 1798079861,
-    "12 23 incoming mage tuning": 1798079861,
-    "12 4 7 class incoming tuning": 1798079861,
-    "12 4 issue purchase subscription": 1798079861,
-    "12 5 issue purchase subscription": 1798079861,
+    "12 22 incoming mage tuning": 1798080378,
+    "12 23 incoming mage tuning": 1798080378,
+    "12 4 7 class incoming tuning": 1798080378,
+    "12 4 issue purchase subscription": 1798080378,
+    "12 5 issue purchase subscription": 1798080378,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798079861,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798079861,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798079861,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798080378,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798080378,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798080378,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798079861,
-    "accordingly also buffed gear get needs pvp to": 1798079861,
+    "a forever from letter team the wow": 1798080378,
+    "accordingly also buffed gear get needs pvp to": 1798080378,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1798079861,
+    "after didnt last lockouts maintenance raid reset": 1798080378,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798079861,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798079861,
+    "and design forever more philosophy podcast the watch wow": 1798080378,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798080378,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
     "another exploit": 1796922971,
-    "as be gear going is pvp to updated well": 1798079861,
+    "as be gear going is pvp to updated well": 1798080378,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798079861,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798079861,
+    "be cant darkmoon decks still used": 1798080378,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798080378,
     "bug epic mount riding skill": 1796922971,
-    "character gone": 1798079861,
+    "character gone": 1798080378,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798079861,
+    "eternity forever road short story the the to watch wow": 1798080378,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798079861,
-    "forever live now of raids warcraft world": 1798079861,
+    "forever incoming items raid update wow": 1798080378,
+    "forever live now of raids warcraft world": 1798080378,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798079861
+    "hasn lockout raid reset t weekly yet": 1798080378
   },
   "news_started": true,
   "owners": {
@@ -11670,7 +11677,7 @@
   },
   "roster": {
     "hashes": [
-      "aeb822385e3109a440289261a43d975b0613f7c1",
+      "a0e099791d5f0b4e214440cafb0478b8d84b715b",
       "bb2ec9b93eb0a264d4d25af6cd1187c580ac7f75"
     ],
     "members": {
@@ -11872,7 +11879,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798079862,
+  "saved_at": 1798080380,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12877,6 +12884,12 @@
         1798070476,
         "Maraudon",
         "us:whizz-aard",
+        1
+      ],
+      [
+        1798080378,
+        "The Stockade",
+        "us:runarii-lithandros",
         1
       ]
     ],
