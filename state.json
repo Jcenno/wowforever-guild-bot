@@ -187,7 +187,7 @@
       },
       "ilvl": 31,
       "last_explored": "Redridge Mountains",
-      "last_login": 1798166590000,
+      "last_login": 1798220294000,
       "level": 49,
       "level_at": {
         "24": 1794895272,
@@ -419,6 +419,7 @@
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
         "61989": "Novice Hunter",
+        "62000": "Novice Priest",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -451,7 +452,7 @@
       },
       "ilvl": null,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797871640000,
+      "last_login": 1798220352000,
       "level": 15,
       "level_at": {
         "14": 1796185869,
@@ -469,84 +470,28 @@
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 54212,
-            "name": "Copper Rod"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 4285,
-            "name": "Heavy Copper Maul"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 4389,
-            "name": "Rough Bronze Boots"
-          },
-          {
-            "id": 54694,
-            "name": "Glowing Copper Boots"
-          },
-          {
-            "id": 54693,
-            "name": "Strange Copper Boots"
-          },
-          {
             "id": 1798,
             "name": "Rough Weightstone"
           },
           {
-            "id": 1635,
-            "name": "Runed Copper Bracers"
+            "id": 1800,
+            "name": "Coarse Weightstone"
           },
           {
-            "id": 1652,
-            "name": "Copper Shortsword"
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
           },
           {
             "id": 1851,
             "name": "Thick War Axe"
           },
           {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1860,
-            "name": "Gemmed Copper Gauntlets"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
+            "id": 1855,
+            "name": "Copper Chain Boots"
           },
           {
             "id": 1856,
@@ -557,58 +502,130 @@
             "name": "Runed Copper Gauntlets"
           },
           {
-            "id": 52645,
-            "name": "Sharpening Wheel"
+            "id": 1859,
+            "name": "Runed Copper Pants"
           },
           {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1849,
-            "name": "Heavy Copper Broadsword"
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
           },
           {
             "id": 1861,
             "name": "Coarse Grinding Stone"
           },
           {
-            "id": 1859,
-            "name": "Runed Copper Pants"
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
           },
           {
             "id": 4910,
             "name": "Copper Dagger"
           },
           {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 4285,
+            "name": "Heavy Copper Maul"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
             "id": 54692,
             "name": "Gemmed Copper Boots"
           },
           {
-            "id": 1850,
-            "name": "Copper Battle Axe"
+            "id": 54693,
+            "name": "Strange Copper Boots"
           },
           {
-            "id": 1633,
-            "name": "Copper Chain Pants"
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
           }
         ],
         "Cooking": [
           {
-            "id": 56882,
-            "name": "Pincer Bites"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
           },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -619,31 +636,19 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
             "id": 56881,
             "name": "Skywall Souffle"
           },
           {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 56882,
+            "name": "Pincer Bites"
           }
         ],
         "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
@@ -653,28 +658,24 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 54191,
             "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
           {
-            "id": 52639,
-            "name": "Fish Bowl"
-          },
-          {
             "id": 4345,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Mining": [
           {
-            "id": 3324,
-            "name": "Smelt Copper"
+            "id": 1848,
+            "name": "Smelt Tin"
           },
           {
             "id": 1570,
@@ -685,8 +686,8 @@
             "name": "Smelt Bronze"
           },
           {
-            "id": 1848,
-            "name": "Smelt Tin"
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 52643,
@@ -7512,7 +7513,7 @@
       },
       "ilvl": 11,
       "last_explored": "Redridge Mountains",
-      "last_login": 1798165716000,
+      "last_login": 1798220555000,
       "level": 27,
       "level_at": {
         "19": 1795096871,
@@ -8022,7 +8023,7 @@
         "critters": 52,
         "deaths": 45,
         "drinks": 41,
-        "flights": 32,
+        "flights": 33,
         "food": 38,
         "health_potions": 7,
         "hearths": 20,
@@ -11576,61 +11577,61 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798219873,
-    "1 2 60 development notes patch ptr": 1798219873,
-    "1 2 60 forever patch public realm test the wow": 1798219873,
+    "1 2 60 about category forever patch ptr the wow": 1798220780,
+    "1 2 60 development notes patch ptr": 1798220780,
+    "1 2 60 forever patch public realm test the wow": 1798220780,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1798219873,
-    "10 and design development episode forever game philosophy podcast the wow": 1798219873,
+    "10 12 adjustments forever raid wow": 1798220780,
+    "10 and design development episode forever game philosophy podcast the wow": 1798220780,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798219873,
+    "11 12 adjustments are consumables live now to": 1798220780,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798219873,
+    "12 15 class forever incoming tuning wow": 1798220780,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798219873,
-    "12 16 class forever incoming tuning wow": 1798219873,
+    "12 16 additional adjustments forever raid wow": 1798220780,
+    "12 16 class forever incoming tuning wow": 1798220780,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798219873,
-    "12 22 incoming mage tuning": 1798219873,
-    "12 23 incoming mage tuning": 1798219873,
-    "12 4 7 class incoming tuning": 1798219873,
-    "12 4 issue purchase subscription": 1798219873,
-    "12 5 issue purchase subscription": 1798219873,
+    "12 18 2026 forever hotfixes wow": 1798220780,
+    "12 22 incoming mage tuning": 1798220780,
+    "12 23 incoming mage tuning": 1798220780,
+    "12 4 7 class incoming tuning": 1798220780,
+    "12 4 issue purchase subscription": 1798220780,
+    "12 5 issue purchase subscription": 1798220780,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798219873,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798219873,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798219873,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798220780,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798220780,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798220780,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798219873,
-    "accordingly also buffed gear get needs pvp to": 1798219873,
+    "a forever from letter team the wow": 1798220780,
+    "accordingly also buffed gear get needs pvp to": 1798220780,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1798219873,
+    "after didnt last lockouts maintenance raid reset": 1798220780,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798219873,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798219873,
+    "and design forever more philosophy podcast the watch wow": 1798220780,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798220780,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798219873,
+    "as be gear going is pvp to updated well": 1798220780,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798219873,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798219873,
-    "character gone": 1798219873,
+    "be cant darkmoon decks still used": 1798220780,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798220780,
+    "character gone": 1798220780,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798219873,
+    "eternity forever road short story the the to watch wow": 1798220780,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798219873,
-    "forever live now of raids warcraft world": 1798219873,
+    "forever incoming items raid update wow": 1798220780,
+    "forever live now of raids warcraft world": 1798220780,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798219873
+    "hasn lockout raid reset t weekly yet": 1798220780
   },
   "news_started": true,
   "owners": {
@@ -11992,7 +11993,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798219874,
+  "saved_at": 1798220781,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
