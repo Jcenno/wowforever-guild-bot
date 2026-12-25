@@ -67,6 +67,11 @@
           "count": 2,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 2,
@@ -101,6 +106,10 @@
         },
         "271766": {
           "name": "Heavehammer",
+          "quality": "RARE"
+        },
+        "272186": {
+          "name": "Overgrown Cuffs",
           "quality": "RARE"
         },
         "273022": {
@@ -178,8 +187,8 @@
       },
       "ilvl": 31,
       "last_explored": "Redridge Mountains",
-      "last_login": 1798093359000,
-      "level": 47,
+      "last_login": 1798161591000,
+      "level": 49,
       "level_at": {
         "24": 1794895272,
         "26": 1794902472,
@@ -203,7 +212,8 @@
         "44": 1796706970,
         "45": 1796925671,
         "46": 1796941871,
-        "47": 1797824573
+        "47": 1797824573,
+        "49": 1798162274
       },
       "professions": {
         "Cooking": 29,
@@ -307,9 +317,9 @@
           "tier": 4
         },
         "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 2885,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3035,
+          "tier": 4
         },
         "Darnassus": {
           "name": "Honored",
@@ -394,20 +404,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 84,
-        "deaths": 92,
-        "drinks": 33,
+        "critters": 89,
+        "deaths": 94,
+        "drinks": 71,
         "flights": 121,
-        "food": 55,
-        "health_potions": 59,
+        "food": 61,
+        "health_potions": 62,
         "hearths": 61,
         "honorable_kills": 44,
-        "killing_blows": 4226,
-        "mana_potions": 6,
-        "mobs": 7715,
-        "quests": 557
+        "killing_blows": 4250,
+        "mana_potions": 9,
+        "mobs": 8122,
+        "quests": 571
       },
-      "xp": 124565
+      "xp": 3163
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -3455,7 +3465,7 @@
       },
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1798079503000,
+      "last_login": 1798162103000,
       "level": 42,
       "level_at": {
         "11": 1795418167,
@@ -3782,7 +3792,7 @@
         "critters": 264,
         "deaths": 39,
         "drinks": 436,
-        "flights": 73,
+        "flights": 74,
         "food": 84,
         "health_potions": 6,
         "hearths": 16,
@@ -8040,11 +8050,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/123/98360955-avatar.jpg",
       "best_item": {
-        "id": 6972,
+        "id": 274068,
         "ilvl": null,
-        "name": "Fire Hardened Hauberk",
+        "name": "Thermaplugg Medal of Honor",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Neck"
       },
       "boss_kills": {
         "15029": {
@@ -8064,7 +8074,7 @@
         },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
-          "count": 1,
+          "count": 2,
           "instance": "Gnomeregan"
         },
         "63570": {
@@ -8110,6 +8120,10 @@
           "name": "Twilight Lord Girdle",
           "quality": "RARE"
         },
+        "274068": {
+          "name": "Thermaplugg Medal of Honor",
+          "quality": "RARE"
+        },
         "281320": {
           "name": "Rune-Etched Ring",
           "quality": "RARE"
@@ -8149,8 +8163,8 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1798134688000,
-      "level": 37,
+      "last_login": 1798161476000,
+      "level": 38,
       "level_at": {
         "13": 1795918570,
         "15": 1795968971,
@@ -8171,7 +8185,8 @@
         "34": 1797834673,
         "35": 1797912977,
         "36": 1798011073,
-        "37": 1798128973
+        "37": 1798128973,
+        "38": 1798162274
       },
       "professions": {
         "Cooking": 186,
@@ -8189,8 +8204,16 @@
             "name": "Barbecued Buzzard Wing"
           },
           {
+            "id": 8617,
+            "name": "Lean Wolf Steak"
+          },
+          {
             "id": 8618,
             "name": "Roast Raptor"
+          },
+          {
+            "id": 8619,
+            "name": "Hot Wolf Ribs"
           },
           {
             "id": 1874,
@@ -8251,6 +8274,10 @@
           {
             "id": 8620,
             "name": "Jungle Stew"
+          },
+          {
+            "id": 8622,
+            "name": "Mystery Stew"
           },
           {
             "id": 3933,
@@ -8381,70 +8408,80 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 950,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 676,
+          "raw": 726,
           "tier": 3
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9772,
+          "raw": 9891,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 676,
+          "raw": 726,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 676,
+          "raw": 726,
           "tier": 3
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Friendly",
+          "raw": 4570,
+          "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7506,
+          "raw": 7625,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9723,
+          "raw": 10198,
           "tier": 5
+        },
+        "Magram Clan Centaur": {
+          "name": "Hated",
+          "raw": -19026,
+          "tier": 0
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 676,
+          "raw": 726,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 828,
+          "raw": 928,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16850,
+          "raw": 16968,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 146,
-        "deaths": 19,
+        "critters": 149,
+        "deaths": 20,
         "drinks": 4,
-        "flights": 44,
-        "food": 154,
-        "health_potions": 33,
-        "hearths": 23,
+        "flights": 46,
+        "food": 167,
+        "health_potions": 40,
+        "hearths": 26,
         "honorable_kills": 1,
-        "killing_blows": 3314,
-        "mobs": 5050,
-        "quests": 363
+        "killing_blows": 3546,
+        "mobs": 5546,
+        "quests": 385
       },
-      "xp": 23118
+      "xp": 45714
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -10108,6 +10145,10 @@
           "name": "Tidesong Wand",
           "quality": "RARE"
         },
+        "276744": {
+          "name": "Zarla's Snack Pouch",
+          "quality": "RARE"
+        },
         "276898": {
           "name": "Salve and Salvation",
           "quality": "RARE"
@@ -10179,7 +10220,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1798147888000,
+      "last_login": 1798161617000,
       "level": 50,
       "level_at": {
         "18": 1794190280,
@@ -11189,24 +11230,29 @@
           "name": "Honored",
           "raw": 19496,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3090,
+          "tier": 1
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 184,
         "deaths": 116,
-        "drinks": 2419,
-        "flights": 142,
-        "food": 422,
+        "drinks": 2427,
+        "flights": 144,
+        "food": 428,
         "health_potions": 73,
         "hearths": 43,
         "honorable_kills": 1,
-        "killing_blows": 4653,
-        "mana_potions": 43,
-        "mobs": 12359,
-        "quests": 537
+        "killing_blows": 4675,
+        "mana_potions": 44,
+        "mobs": 12406,
+        "quests": 540
       },
-      "xp": 2477
+      "xp": 15992
     },
     "us:wicked-latterday": {
       "achievements": {
@@ -11516,62 +11562,62 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798161373,
-    "1 2 60 development notes patch ptr": 1798161373,
-    "1 2 60 forever patch public realm test the wow": 1798161373,
+    "1 2 60 about category forever patch ptr the wow": 1798162274,
+    "1 2 60 development notes patch ptr": 1798162274,
+    "1 2 60 forever patch public realm test the wow": 1798162274,
     "10 12 2026 forever hotfixes wow": 1797038173,
-    "10 12 adjustments forever raid wow": 1798161373,
-    "10 and design development episode forever game philosophy podcast the wow": 1798161373,
+    "10 12 adjustments forever raid wow": 1798162274,
+    "10 and design development episode forever game philosophy podcast the wow": 1798162274,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798161373,
+    "11 12 adjustments are consumables live now to": 1798162274,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798161373,
+    "12 15 class forever incoming tuning wow": 1798162274,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798161373,
-    "12 16 class forever incoming tuning wow": 1798161373,
+    "12 16 additional adjustments forever raid wow": 1798162274,
+    "12 16 class forever incoming tuning wow": 1798162274,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798161373,
+    "12 18 2026 forever hotfixes wow": 1798162274,
     "12 2026 9 forever hotfixes wow": 1796955367,
-    "12 22 incoming mage tuning": 1798161373,
-    "12 23 incoming mage tuning": 1798161373,
-    "12 4 7 class incoming tuning": 1798161373,
-    "12 4 issue purchase subscription": 1798161373,
-    "12 5 issue purchase subscription": 1798161373,
+    "12 22 incoming mage tuning": 1798162274,
+    "12 23 incoming mage tuning": 1798162274,
+    "12 4 7 class incoming tuning": 1798162274,
+    "12 4 issue purchase subscription": 1798162274,
+    "12 5 issue purchase subscription": 1798162274,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798161373,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798161373,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798161373,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798162274,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798162274,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798162274,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798161373,
-    "accordingly also buffed gear get needs pvp to": 1798161373,
+    "a forever from letter team the wow": 1798162274,
+    "accordingly also buffed gear get needs pvp to": 1798162274,
     "adventure and begins connected discord forever in in shape stay takes taldramir the weekly with wow wow": 1797012073,
-    "after didnt last lockouts maintenance raid reset": 1798161373,
+    "after didnt last lockouts maintenance raid reset": 1798162274,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798161373,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798161373,
+    "and design forever more philosophy podcast the watch wow": 1798162274,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798162274,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798161373,
+    "as be gear going is pvp to updated well": 1798162274,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798161373,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798161373,
-    "character gone": 1798161373,
+    "be cant darkmoon decks still used": 1798162274,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798162274,
+    "character gone": 1798162274,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798161373,
+    "eternity forever road short story the the to watch wow": 1798162274,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798161373,
-    "forever live now of raids warcraft world": 1798161373,
+    "forever incoming items raid update wow": 1798162274,
+    "forever live now of raids warcraft world": 1798162274,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798161373
+    "hasn lockout raid reset t weekly yet": 1798162274
   },
   "news_started": true,
   "owners": {
@@ -11731,7 +11777,7 @@
   },
   "roster": {
     "hashes": [
-      "7260702334655876d7df0745b4eccc99747c312d",
+      "7825e91d2a3afe7646683c2f62aab8e1b99fbacf",
       "bc8fbac073d63e4cef351a6d782697d6ecb25dba"
     ],
     "members": {
@@ -11933,7 +11979,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798161374,
+  "saved_at": 1798162276,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -12950,6 +12996,18 @@
         1798110077,
         "Sunken Temple",
         "us:braumf-thunderstout",
+        1
+      ],
+      [
+        1798162274,
+        "Maraudon",
+        "us:aeri-moonglow",
+        1
+      ],
+      [
+        1798162274,
+        "Gnomeregan",
+        "us:sinner-latterday",
         1
       ]
     ],
