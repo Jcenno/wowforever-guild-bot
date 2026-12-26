@@ -3283,6 +3283,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -3317,6 +3322,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 2,
           "instance": "Hall of Thanes"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Shaman",
@@ -3462,7 +3472,7 @@
       },
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1798250602000,
+      "last_login": 1798260945000,
       "level": 42,
       "level_at": {
         "11": 1795418167,
@@ -3499,8 +3509,8 @@
         "Cooking": 181,
         "First Aid": 132,
         "Fishing": 157,
-        "Mining": 204,
-        "Skinning": 266
+        "Mining": 205,
+        "Skinning": 267
       },
       "race": "Dwarf",
       "raids": {},
@@ -3673,16 +3683,16 @@
             "name": "Mining"
           },
           {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
           {
             "id": 1600,
             "name": "Smelt Bronze"
-          },
-          {
-            "id": 2036,
-            "name": "Mining"
           },
           {
             "id": 2037,
@@ -3730,32 +3740,32 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4105,
+          "raw": 4110,
           "tier": 4
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7987,
+          "raw": 8087,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2527,
+          "raw": 2530,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2627,
+          "raw": 2630,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 11285,
+          "raw": 11385,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 15956,
+          "raw": 16056,
           "tier": 5
         },
         "Kirin Tor": {
@@ -3765,17 +3775,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2477,
+          "raw": 2480,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2727,
+          "raw": 2730,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13882,
+          "raw": 14282,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -3786,20 +3796,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 266,
+        "critters": 271,
         "deaths": 39,
-        "drinks": 441,
-        "flights": 75,
+        "drinks": 472,
+        "flights": 76,
         "food": 84,
         "health_potions": 6,
         "hearths": 16,
         "honorable_kills": 5,
-        "killing_blows": 3406,
+        "killing_blows": 3518,
         "mana_potions": 9,
-        "mobs": 6714,
-        "quests": 445
+        "mobs": 6983,
+        "quests": 449
       },
-      "xp": 49382
+      "xp": 79219
     },
     "us:jetcar-stormblessed": {
       "achievements": {
@@ -8199,7 +8209,7 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1798242952000,
+      "last_login": 1798261236000,
       "level": 39,
       "level_at": {
         "13": 1795918570,
@@ -11631,59 +11641,59 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798260372,
-    "1 2 60 development notes patch ptr": 1798260372,
-    "1 2 60 forever patch public realm test the wow": 1798260372,
-    "10 12 adjustments forever raid wow": 1798260372,
-    "10 and design development episode forever game philosophy podcast the wow": 1798260372,
+    "1 2 60 about category forever patch ptr the wow": 1798261280,
+    "1 2 60 development notes patch ptr": 1798261280,
+    "1 2 60 forever patch public realm test the wow": 1798261280,
+    "10 12 adjustments forever raid wow": 1798261280,
+    "10 and design development episode forever game philosophy podcast the wow": 1798261280,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798260372,
+    "11 12 adjustments are consumables live now to": 1798261280,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798260372,
+    "12 15 class forever incoming tuning wow": 1798261280,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798260372,
-    "12 16 class forever incoming tuning wow": 1798260372,
+    "12 16 additional adjustments forever raid wow": 1798261280,
+    "12 16 class forever incoming tuning wow": 1798261280,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798260372,
-    "12 22 incoming mage tuning": 1798260372,
-    "12 23 incoming mage tuning": 1798260372,
-    "12 4 7 class incoming tuning": 1798260372,
-    "12 4 issue purchase subscription": 1798260372,
-    "12 5 issue purchase subscription": 1798260372,
+    "12 18 2026 forever hotfixes wow": 1798261280,
+    "12 22 incoming mage tuning": 1798261280,
+    "12 23 incoming mage tuning": 1798261280,
+    "12 4 7 class incoming tuning": 1798261280,
+    "12 4 issue purchase subscription": 1798261280,
+    "12 5 issue purchase subscription": 1798261280,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798260372,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798260372,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798260372,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798261280,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798261280,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798261280,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798260372,
-    "accordingly also buffed gear get needs pvp to": 1798260372,
-    "after didnt last lockouts maintenance raid reset": 1798260372,
+    "a forever from letter team the wow": 1798261280,
+    "accordingly also buffed gear get needs pvp to": 1798261280,
+    "after didnt last lockouts maintenance raid reset": 1798261280,
     "aketh al comic don forever miss of rising t the warcraft world": 1797055272,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798260372,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798260372,
+    "and design forever more philosophy podcast the watch wow": 1798261280,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798261280,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798260372,
+    "as be gear going is pvp to updated well": 1798261280,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798260372,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798260372,
-    "character gone": 1798260372,
+    "be cant darkmoon decks still used": 1798261280,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798261280,
+    "character gone": 1798261280,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798260372,
+    "eternity forever road short story the the to watch wow": 1798261280,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798260372,
-    "forever live now of raids warcraft world": 1798260372,
+    "forever incoming items raid update wow": 1798261280,
+    "forever live now of raids warcraft world": 1798261280,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798260372
+    "hasn lockout raid reset t weekly yet": 1798261280
   },
   "news_started": true,
   "owners": {
@@ -11844,7 +11854,7 @@
   "roster": {
     "hashes": [
       "647d64eb51d4c914ac8d194b06389bccadba2b08",
-      "8001c08310864a005709aa3c2c6050d74e58399f"
+      "bf9ac9c6fbb4c249d2371210df232f9b4f397a45"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12045,7 +12055,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798260373,
+  "saved_at": 1798261282,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -13092,6 +13102,12 @@
         1798260372,
         "Scarlet Monastery: Cathedral",
         "us:aeri-moonglow",
+        1
+      ],
+      [
+        1798261280,
+        "Scarlet Monastery: Cathedral",
+        "us:heretic-latterday",
         1
       ]
     ],
