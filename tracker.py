@@ -2086,6 +2086,12 @@ def main():
             m["rank_name"] = rank_names.get(str(m.get("rank")), "")
         manual = {char_slug(c) for c in characters}
         characters += [m for m in guild_members if char_slug(m) not in manual]
+    # Family surnames: every "X Latterday" belongs to the same player, including new alts nobody has added yet.
+    surname_owners = {k.lower(): v for k, v in (settings.get("surname_owners") or {}).items()}
+    for c in characters:
+        if not c.get("owner") and (c.get("surname") or "").lower() in surname_owners:
+            c["owner"] = surname_owners[c["surname"].lower()]
+    if guild_members is not None:
         roster_state = state.setdefault("roster", {})
         seen_before = roster_state.get("members")  # {slug: display name}
         now_members = {char_slug(m): display_name(m) for m in guild_members}
@@ -2184,7 +2190,9 @@ def main():
         if mounts is not None:
             owner_key = (c.get("owner") or key).lower()
             known = owners.setdefault(owner_key, {}).get("mounts")
-            if known is None or old is None:
+            if known is None or old is None or not (c.get("owner") or c.get("discord")):
+                # A character nobody has claimed yet may be an alt on someone else's account: its mounts are that
+                # account's mounts, so record them quietly instead of calling them new.
                 owners[owner_key]["mounts"] = {**(known or {}), **mounts}
             else:
                 epic_marks = [s.lower() for s in (settings.get("epic_mount_names") or [])]

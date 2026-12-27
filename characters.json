@@ -98,7 +98,10 @@
       3111,
       3130
     ],
-    "crew_board": true
+    "crew_board": true,
+    "surname_owners": {
+      "Latterday": "RogueMormon"
+    }
   },
   "friends": [
     {
@@ -106,7 +109,8 @@
       "characters": [
         {
           "name": "Steel",
-          "surname": "Appeal"
+          "surname": "Appeal",
+          "role": "Tank"
         },
         {
           "name": "Pharaoh",
@@ -187,6 +191,10 @@
         },
         {
           "name": "Wicked",
+          "surname": "Latterday"
+        },
+        {
+          "name": "Maledict",
           "surname": "Latterday"
         }
       ]
