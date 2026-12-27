@@ -6052,9 +6052,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 270117,
+        "id": 9534,
         "ilvl": null,
-        "name": "Shapeshifter's Helm",
+        "name": "Engineer's Guild Headpiece",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -6073,6 +6073,11 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 3,
           "instance": "Zul'Farrak"
+        },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -6337,8 +6342,8 @@
       },
       "ilvl": 28,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798390631000,
-      "level": 53,
+      "last_login": 1798409841000,
+      "level": 54,
       "level_at": {
         "17": 1794274699,
         "18": 1794283267,
@@ -6373,12 +6378,13 @@
         "50": 1797908481,
         "51": 1797974178,
         "52": 1798065977,
-        "53": 1798251389
+        "53": 1798251389,
+        "54": 1798410678
       },
       "professions": {
         "Alchemy": 300,
         "Cooking": 300,
-        "First Aid": 267,
+        "First Aid": 278,
         "Fishing": 115,
         "Herbalism": 300
       },
@@ -6509,6 +6515,10 @@
           {
             "id": 9936,
             "name": "Stonescale Oil"
+          },
+          {
+            "id": 9946,
+            "name": "Transmute: Fire to Earth"
           },
           {
             "id": 6848,
@@ -6929,7 +6939,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 19775,
+          "raw": 19900,
           "tier": 5
         },
         "Everlook": {
@@ -6949,12 +6959,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 11027,
+          "raw": 11227,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 12386,
+          "raw": 12736,
           "tier": 5
         },
         "Kirin Tor": {
@@ -6979,27 +6989,27 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16528,
+          "raw": 16728,
           "tier": 5
         }
       },
       "role": "Healer",
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
         "critters": 198,
-        "deaths": 97,
-        "drinks": 251,
-        "flights": 188,
+        "deaths": 99,
+        "drinks": 253,
+        "flights": 192,
         "food": 121,
-        "health_potions": 110,
-        "hearths": 77,
+        "health_potions": 111,
+        "hearths": 79,
         "honorable_kills": 5,
-        "killing_blows": 2417,
+        "killing_blows": 2424,
         "mana_potions": 90,
-        "mobs": 10889,
-        "quests": 656
+        "mobs": 11542,
+        "quests": 668
       },
-      "xp": 129073
+      "xp": 105481
     },
     "us:rogue-latterday": {
       "achievements": {
@@ -11863,6 +11873,9 @@
           "us:steel-appeal",
           "us:whizz-aard"
         ],
+        "Blackrock Depths": [
+          "us:pwanage-ownage"
+        ],
         "Gnomeregan": [
           "us:aeri-moonglow",
           "us:steel-appeal"
@@ -11916,7 +11929,16 @@
       },
       "raid": {}
     },
-    "firsts_pending": {},
+    "firsts_pending": {
+      "dungeon|Blackrock Depths": {
+        "keys": [
+          "us:pwanage-ownage"
+        ],
+        "kind": "dungeon",
+        "since": 1798410678,
+        "what": "Blackrock Depths"
+      }
+    },
     "firsts_reposted": [
       "dungeon|Wailing Caverns",
       "dungeon|The Deadmines",
@@ -11984,58 +12006,58 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798409773,
-    "1 2 60 development notes patch ptr": 1798409773,
-    "1 2 60 forever patch public realm test the wow": 1798409773,
-    "10 12 adjustments forever raid wow": 1798409773,
-    "10 and design development episode forever game philosophy podcast the wow": 1798409773,
+    "1 2 60 about category forever patch ptr the wow": 1798410678,
+    "1 2 60 development notes patch ptr": 1798410678,
+    "1 2 60 forever patch public realm test the wow": 1798410678,
+    "10 12 adjustments forever raid wow": 1798410678,
+    "10 and design development episode forever game philosophy podcast the wow": 1798410678,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798409773,
+    "11 12 adjustments are consumables live now to": 1798410678,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798409773,
+    "12 15 class forever incoming tuning wow": 1798410678,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798409773,
-    "12 16 class forever incoming tuning wow": 1798409773,
+    "12 16 additional adjustments forever raid wow": 1798410678,
+    "12 16 class forever incoming tuning wow": 1798410678,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798409773,
-    "12 22 incoming mage tuning": 1798409773,
-    "12 23 incoming mage tuning": 1798409773,
-    "12 4 7 class incoming tuning": 1798409773,
-    "12 4 issue purchase subscription": 1798409773,
-    "12 5 issue purchase subscription": 1798409773,
+    "12 18 2026 forever hotfixes wow": 1798410678,
+    "12 22 incoming mage tuning": 1798410678,
+    "12 23 incoming mage tuning": 1798410678,
+    "12 4 7 class incoming tuning": 1798410678,
+    "12 4 issue purchase subscription": 1798410678,
+    "12 5 issue purchase subscription": 1798410678,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798409773,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798409773,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798409773,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798410678,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798410678,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798410678,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798409773,
-    "accordingly also buffed gear get needs pvp to": 1798409773,
-    "after didnt last lockouts maintenance raid reset": 1798409773,
+    "a forever from letter team the wow": 1798410678,
+    "accordingly also buffed gear get needs pvp to": 1798410678,
+    "after didnt last lockouts maintenance raid reset": 1798410678,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798409773,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798409773,
+    "and design forever more philosophy podcast the watch wow": 1798410678,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798410678,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798409773,
+    "as be gear going is pvp to updated well": 1798410678,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798409773,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798409773,
-    "character gone": 1798409773,
+    "be cant darkmoon decks still used": 1798410678,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798410678,
+    "character gone": 1798410678,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798409773,
+    "eternity forever road short story the the to watch wow": 1798410678,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798409773,
-    "forever live now of raids warcraft world": 1798409773,
+    "forever incoming items raid update wow": 1798410678,
+    "forever live now of raids warcraft world": 1798410678,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798409773
+    "hasn lockout raid reset t weekly yet": 1798410678
   },
   "news_started": true,
   "owners": {
@@ -12204,8 +12226,8 @@
   },
   "roster": {
     "hashes": [
-      "39490c468380be221e7015fd9a6d1629efc6fd6d",
-      "aa936e64f734ca6379f1aae3a4353a70ef47d83a"
+      "04108817d69e6489edc294fda4795e80e99520de",
+      "bd2a6b849472ccc0dbb5cc8e8b5667377dc439ed"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12416,7 +12438,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798409774,
+  "saved_at": 1798410679,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -13508,6 +13530,12 @@
         1798356677,
         "Zul'Farrak",
         "us:whizz-aard",
+        1
+      ],
+      [
+        1798410678,
+        "Blackrock Depths",
+        "us:pwanage-ownage",
         1
       ]
     ],
