@@ -12032,7 +12032,6 @@
     "12 16 additional adjustments forever raid wow": 1798415177,
     "12 16 class forever incoming tuning wow": 1798415177,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798415177,
     "12 22 incoming mage tuning": 1798415177,
     "12 23 incoming mage tuning": 1798415177,
     "12 4 7 class incoming tuning": 1798415177,
@@ -12228,9 +12227,6 @@
   "pending": [],
   "rewards_posted": {
     "forever-subscription-bonus": {
-      "preview": 1795532650
-    },
-    "pouch-of-violet-dust": {
       "preview": 1795532650
     }
   },
