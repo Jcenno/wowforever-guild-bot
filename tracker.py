@@ -721,6 +721,14 @@ def mounts_by_account(characters, state):
     return out
 
 
+def drop_known_achievements(lines, old, snap, known):
+    """Achievements are account-wide: an alt that logs in "earns" everything its other characters already have.
+    Drop the lines for the ones another character on the account already showed."""
+    had = (old or {}).get("achievements") or {}
+    gone = {f"🎖️ {name}" for aid, name in (snap.get("achievements") or {}).items() if aid not in had and aid in known}
+    return [l for l in lines if l not in gone]
+
+
 def linked_name(c, bold=True):
     """The character's name as a link to their Armory page (Discord markdown)."""
     t = f"[{display_name(c)}]({armory_url(c)})"
@@ -940,7 +948,7 @@ def emoji_image_url(snap, settings):
 
 def describe_char(c, snap):
     """'Level 41 Night Elf Arms Warrior · Officer'."""
-    bits = " ".join(str(x) for x in (snap.get("race"), snap.get("spec"), snap.get("class")) if x)
+    bits = " ".join(str(x) for x in (snap.get("race"), short_spec(snap.get("class"), snap.get("spec"), raid_role(snap)), snap.get("class")) if x)
     text = f"Level {snap.get('level') or '?'} {bits}".strip()
     if c.get("owner"):
         text += f" · {c['owner']}"
@@ -1645,6 +1653,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
     max_level = settings["max_level"]
 
     active = []  # (name, icon, snap, now_s, week)
+    accounts = {}  # account -> [week numbers of its characters]
     for c, key in characters:
         snap = state["characters"].get(key)
         if not snap:
@@ -1656,8 +1665,14 @@ def build_recap(characters, state, settings, week_end, launch_week):
                   or week["quests"] or week["deaths"] or week["crafter"] or week["clears"])
         if played:
             active.append((display_name(c), emoji_for(snap, settings), snap, now_s, week, armory_url(c)))
+            accounts.setdefault(account_key(c, key), []).append(week)
     if not active:
         return None
+    # Achievements are account-wide, so they count once: for the account's most played character this week.
+    for weeks in accounts.values():
+        weeks.sort(key=lambda w: -(w["quests"] * 10 + w["mobs"]))
+        for w in weeks[1:]:
+            w["achievements"] = 0
 
     def who(a):  # class icon + name (scoreboard, awards)
         return f"{a[1]}{a[0]}"
@@ -1690,7 +1705,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
     lines = []
     for i, a in enumerate(leveling[:15]):
         mark = medals[i] if i < 3 else f"`{i + 1}.`"
-        spec = " ".join(x for x in (a[2].get("spec"), a[2].get("class")) if x)
+        spec = " ".join(x for x in (short_spec(a[2].get("class"), a[2].get("spec"), raid_role(a[2])), a[2].get("class")) if x)
         gain = f" **+{a[4]['levels']}**" if a[4]["levels"] else ""
         lines.append(f"{mark} {a[1]}**[{a[0]}]({a[5]})** Lv {a[3]['level']}{gain}" + (f" · {spec}" if spec else ""))
     if len(leveling) > 15:
@@ -2152,6 +2167,12 @@ def main():
         return
 
     keyed = []
+    current_keys = {f"{(c.get('region') or default_region).lower()}:{char_slug(c)}" for c in characters}
+    account_achievements = {}  # account -> achievement ids any of its characters already had
+    for c in characters:
+        k = f"{(c.get('region') or default_region).lower()}:{char_slug(c)}"
+        account_achievements.setdefault(account_key(c, k), set()).update(
+            (state["characters"].get(k) or {}).get("achievements") or {})
     for c, (snap, err) in zip(characters, results):
         key = f"{(c.get('region') or default_region).lower()}:{char_slug(c)}"
         keyed.append((c, key))
@@ -2174,6 +2195,9 @@ def main():
                 lines.append(" · ".join(profs))
         else:
             lines = find_changes(key, old, snap, settings, state["group"], hype)
+            known_ach = account_achievements.setdefault(account_key(c, key), set())
+            lines = drop_known_achievements(lines, old, snap, known_ach)
+            known_ach.update(snap.get("achievements") or {})
             # Clear log for the recap: several characters finishing the same dungeon together is one group run.
             try:
                 before, after = recap_summary(old)["clears"], recap_summary(snap)["clears"]
@@ -2277,7 +2301,7 @@ def main():
                 if isinstance(d, dict) and d.get("level"):
                     # characters already at or past this level count, even if their own ding was never recorded
                     d["ahead"] = sum(1 for k2, s2 in state["characters"].items()
-                                     if k2 != key and int((s2 or {}).get("level") or 0) >= int(d["level"]))
+                                     if k2 != key and k2 in current_keys and int((s2 or {}).get("level") or 0) >= int(d["level"]))
                 hype_embeds.append(milestone_embed(c, snap, ev, d, state["group"], snap, settings, now_ts))
             quiet = [l for l in lines if not l.startswith(("Reached", "First in the guild", "Epic", "Learned riding"))]
             carded = {d["prof"] for ev, d in loud if ev in ("prof_first", "prof_max")}

@@ -45,7 +45,7 @@ KEYWORDS = {
 PROMO = re.compile(
     r"podcast|short story|\bwatch\b|weekly highlights|wow weekly|\bvideos?\b|livestream|\bstream(ing)?\b"
     r"|cinematic|trailer|fan ?art|community spotlight|contest|giveaway|sweepstakes|twitch|\bdrops\b"
-    r"|merch|gear store|interview|soundtrack|\bcomic\b|novel|cosplay|\blore\b",
+    r"|^about the .* category$|merch|gear store|interview|soundtrack|\bcomic\b|novel|cosplay|\blore\b",
     re.I)
 
 
@@ -227,6 +227,25 @@ def strip_author(desc):
     return html_to_text(body), author
 
 
+def pick_forum_post(posts, title):
+    """The hotfix thread is one topic with a post per day, renamed every day. Take the post that opens with
+    the date in the title; otherwise the newest post in the topic."""
+    if not posts:
+        return None
+    m = re.search(rf"\b({MONTHS})\s+(\d{{1,2}})\b", title or "", re.I)
+    if m:
+        want = re.compile(rf"\b{m.group(1)}\s+{m.group(2)}\b", re.I)
+        for p in posts:
+            if want.search(html_to_text(p["description"])[:80]):
+                return p
+    return posts[0]
+
+
+def same_body(a, b):
+    """Two normalized openings that are the same text, even when one has a short lead-in ("Yes.")."""
+    return a[:100] in b or b[:100] in a
+
+
 def build_news(state, now_ts=None, fetcher=fetch):
     """Return (embeds, state) with new Forever posts as Discord embeds, newest last."""
     now_ts = now_ts or int(time.time())
@@ -248,7 +267,7 @@ def build_news(state, now_ts=None, fetcher=fetch):
         for it in rss_items(fetcher(FORUM_RSS)):
             m = re.search(r"/t/[^/]+/(\d+)", it["link"])
             if m:
-                forum_bodies[m.group(1)] = it
+                forum_bodies.setdefault(m.group(1), []).append(it)  # newest post first
     except Exception as err:
         print(f"[warn] forum feed: {err}")
 
@@ -290,7 +309,7 @@ def build_news(state, now_ts=None, fetcher=fetch):
         if twin and twin["region"] != it["region"] and now_ts - twin["ts"] < 36 * 3600:
             seen[key] = now_ts
             continue
-        forum = forum_bodies.get(it["bid"] or "")
+        forum = pick_forum_post(forum_bodies.get(it["bid"] or ""), it["title"])
         if forum and "forums.blizzard.com" in it["url"]:
             body = html_to_text(forum["description"]) or body
             author = re.sub(r"^@\S+\s*", "", forum["creator"]) or author
@@ -302,11 +321,13 @@ def build_news(state, now_ts=None, fetcher=fetch):
             continue
         # One blue reply often lands in two threads on the same subject. Same opening text
         # within three days: the guild has already read it.
+        # Daily hotfix lists are exempt: they share the same opening boilerplate and the title already has the date.
+        daily = re.search(r"\bhotfixes\b", it["title"], re.I)
         bkey = "body:" + re.sub(r"[^a-z0-9]+", " ", (body or "").lower()).strip()[:160]
-        if len(bkey) > 85 and bkey in recent:
+        if not daily and len(bkey) > 85 and any(same_body(bkey[5:], k[5:]) for k in recent if k.startswith("body:")):
             seen[key] = now_ts
             continue
-        if len(bkey) > 85:
+        if not daily and len(bkey) > 85:
             recent[bkey] = {"region": it["region"], "ts": now_ts}
         seen[key] = now_ts
         recent[legacy_key(it["title"])] = {"region": it["region"], "ts": now_ts}
