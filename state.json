@@ -188,7 +188,7 @@
       },
       "ilvl": 31,
       "last_explored": "Dustwallow Marsh",
-      "last_login": 1798389423000,
+      "last_login": 1798391624000,
       "level": 49,
       "level_at": {
         "24": 1794895272,
@@ -2614,7 +2614,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1798336833000,
+      "last_login": 1798391619000,
       "level": 37,
       "level_at": {
         "10": 1794895272,
@@ -5003,14 +5003,15 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1798337286000,
-      "level": 12,
+      "last_login": 1798391458000,
+      "level": 13,
       "level_at": {
-        "12": 1798272979
+        "12": 1798272979,
+        "13": 1798391777
       },
       "professions": {
         "Cooking": 30,
-        "Enchanting": 47,
+        "Enchanting": 52,
         "First Aid": 58,
         "Fishing": 20,
         "Tailoring": 53
@@ -5234,7 +5235,7 @@
         },
         "High Order": {
           "name": "Friendly",
-          "raw": 5550,
+          "raw": 6035,
           "tier": 4
         },
         "Ironforge": {
@@ -5260,16 +5261,16 @@
       },
       "spec": "Arcane",
       "stats": {
-        "critters": 2,
+        "critters": 5,
         "deaths": 1,
-        "drinks": 48,
-        "food": 5,
+        "drinks": 49,
+        "food": 6,
         "hearths": 3,
-        "killing_blows": 298,
-        "mobs": 362,
-        "quests": 68
+        "killing_blows": 352,
+        "mobs": 413,
+        "quests": 78
       },
-      "xp": 2536
+      "xp": 2643
     },
     "us:pharaoh-nuff": {
       "achievements": {
@@ -7061,7 +7062,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1798336734000,
+      "last_login": 1798391582000,
       "level": 17,
       "level_at": {
         "10": 1796670071,
@@ -11712,7 +11713,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Elwynn Forest",
-      "last_login": 1798336884000,
+      "last_login": 1798391357000,
       "level": 13,
       "level_at": {
         "13": 1797796874
@@ -11984,58 +11985,58 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798390876,
-    "1 2 60 development notes patch ptr": 1798390876,
-    "1 2 60 forever patch public realm test the wow": 1798390876,
-    "10 12 adjustments forever raid wow": 1798390876,
-    "10 and design development episode forever game philosophy podcast the wow": 1798390876,
+    "1 2 60 about category forever patch ptr the wow": 1798391777,
+    "1 2 60 development notes patch ptr": 1798391777,
+    "1 2 60 forever patch public realm test the wow": 1798391777,
+    "10 12 adjustments forever raid wow": 1798391777,
+    "10 and design development episode forever game philosophy podcast the wow": 1798391777,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798390876,
+    "11 12 adjustments are consumables live now to": 1798391777,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798390876,
+    "12 15 class forever incoming tuning wow": 1798391777,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798390876,
-    "12 16 class forever incoming tuning wow": 1798390876,
+    "12 16 additional adjustments forever raid wow": 1798391777,
+    "12 16 class forever incoming tuning wow": 1798391777,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798390876,
-    "12 22 incoming mage tuning": 1798390876,
-    "12 23 incoming mage tuning": 1798390876,
-    "12 4 7 class incoming tuning": 1798390876,
-    "12 4 issue purchase subscription": 1798390876,
-    "12 5 issue purchase subscription": 1798390876,
+    "12 18 2026 forever hotfixes wow": 1798391777,
+    "12 22 incoming mage tuning": 1798391777,
+    "12 23 incoming mage tuning": 1798391777,
+    "12 4 7 class incoming tuning": 1798391777,
+    "12 4 issue purchase subscription": 1798391777,
+    "12 5 issue purchase subscription": 1798391777,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798390876,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798390876,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798390876,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798391777,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798391777,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798391777,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798390876,
-    "accordingly also buffed gear get needs pvp to": 1798390876,
-    "after didnt last lockouts maintenance raid reset": 1798390876,
+    "a forever from letter team the wow": 1798391777,
+    "accordingly also buffed gear get needs pvp to": 1798391777,
+    "after didnt last lockouts maintenance raid reset": 1798391777,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798390876,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798390876,
+    "and design forever more philosophy podcast the watch wow": 1798391777,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798391777,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798390876,
+    "as be gear going is pvp to updated well": 1798391777,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798390876,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798390876,
-    "character gone": 1798390876,
+    "be cant darkmoon decks still used": 1798391777,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798391777,
+    "character gone": 1798391777,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798390876,
+    "eternity forever road short story the the to watch wow": 1798391777,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798390876,
-    "forever live now of raids warcraft world": 1798390876,
+    "forever incoming items raid update wow": 1798391777,
+    "forever live now of raids warcraft world": 1798391777,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798390876
+    "hasn lockout raid reset t weekly yet": 1798391777
   },
   "news_started": true,
   "owners": {
@@ -12132,7 +12133,8 @@
       "mounts": {
         "24": "White Ram",
         "3111": "Cerulean Prideclaw",
-        "3130": "Veteran Adventurer's Loyal Companion"
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "6": "Brown Horse"
       }
     },
     "us:pharaoh-nuff": {
@@ -12203,8 +12205,8 @@
   },
   "roster": {
     "hashes": [
-      "23ff278a0829a264463ade17a7970685b1bbc0bd",
-      "6b08bac8732308a7afefc330a4a6d66cde645cf0"
+      "39490c468380be221e7015fd9a6d1629efc6fd6d",
+      "98fdbc096581cd955f4b6e55b4fb4ba84581e3c1"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12415,7 +12417,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798390877,
+  "saved_at": 1798391779,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
