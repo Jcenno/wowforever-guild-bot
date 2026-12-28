@@ -5,6 +5,9 @@ on:
       slug:
         description: "Character slug"
         default: "steel-appeal"
+permissions:
+  contents: read
+
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -14,4 +17,5 @@ jobs:
       - env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
-        run: python3 probe_recipes.py "${{ inputs.slug }}"
+          SLUG: ${{ inputs.slug }}
+        run: python3 probe_recipes.py "$SLUG"

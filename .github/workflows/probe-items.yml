@@ -5,6 +5,9 @@ on:
       query:
         description: "Item name to search"
         default: "Linen Cloth"
+permissions:
+  contents: read
+
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -14,4 +17,5 @@ jobs:
       - env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
-        run: python3 probe_items.py "${{ inputs.query }}"
+          QUERY: ${{ inputs.query }}
+        run: python3 probe_items.py "$QUERY"
