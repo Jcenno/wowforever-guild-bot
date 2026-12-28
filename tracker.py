@@ -59,6 +59,7 @@ Usage:
 import argparse
 import base64
 import hashlib
+import hmac
 import json
 import time
 import os
@@ -1515,6 +1516,7 @@ def upsert_roster_board(webhook, embeds_list, state):
                 new_ids.append(msg_id)
                 continue
             if status != 404:  # Discord hiccup: the message is still there, so try again next run instead of posting a second one
+                roster_state["message_ids"] = new_ids + ids[len(new_ids):]  # keep a replacement card posted just before this one
                 raise RuntimeError(f"Roster board edit failed (HTTP {status})")
             print(f"[info] board message {msg_id} is gone; posting a new one")
         post = {"username": "The Canary", "avatar_url": CANARY_AVATAR, "flags": 4096, **payload}
@@ -1586,6 +1588,35 @@ def recap_summary(snap):
         "rep": {f: r.get("raw") or 0 for f, r in (snap.get("reputations") or {}).items()},
         "achievements": len(snap.get("achievements") or {}),
     }
+
+
+# Where each part of a baseline comes from in a profile.
+BASELINE_PARTS = {"stats": "stats", "professions": "professions", "clears": "boss_kills", "rep": "reputations", "achievements": "achievements"}
+
+
+def first_baseline(snap):
+    """Baseline for a character seen for the first time; notes the parts Blizzard has not answered for yet."""
+    base = recap_summary(snap)
+    missing = [part for part, src in BASELINE_PARTS.items() if snap.get(src) is None]
+    if missing:
+        base["partial"] = missing
+    return base
+
+
+def fill_partial_baselines(state):
+    """A part that was missing at first sight counts from when it first shows up, so a newcomer's lifetime
+    totals never look like this week's gains. Runs before the recap is built."""
+    for key, base in (state.get("weekly", {}).get("baseline") or {}).items():
+        snap = (state.get("characters") or {}).get(key)
+        if not base or not base.get("partial") or not snap:
+            continue
+        whole = recap_summary(snap)
+        for part in list(base["partial"]):
+            if snap.get(BASELINE_PARTS[part]) is not None:
+                base[part] = whole[part]
+                base["partial"].remove(part)
+        if not base["partial"]:
+            base.pop("partial")
 
 
 NEW_CHARACTER_MAX_LEVEL = 12
@@ -2100,7 +2131,9 @@ def fetch_linked():
     if not url:
         return []
     try:
-        status, body = http("GET", url)
+        # Our own bot answers only a caller that holds the same Blizzard client secret; a code made from it is sent, never the secret.
+        code = hmac.new(os.environ.get("BLIZZARD_CLIENT_SECRET", "").strip().encode(), b"guild-bot:linked", hashlib.sha256).hexdigest()
+        status, body = http("GET", url, {"x-guild-code": code})
     except Exception as err:
         print(f"[warn] linked characters: {err}")
         return []
@@ -2435,7 +2468,7 @@ def main():
             # is brand new, so the week counts from level 1. Anyone higher, like a
             # friend added later, counts from when the tracker first saw them.
             fresh = (snap.get("level") or 0) <= NEW_CHARACTER_MAX_LEVEL
-            weekly["baseline"][key] = dict(LAUNCH_BASELINE) if fresh else recap_summary(state["characters"][key])
+            weekly["baseline"][key] = dict(LAUNCH_BASELINE) if fresh else first_baseline(state["characters"][key])
 
     # Guild-first cards are held until the next morning, then post once naming
     # everyone whose clear showed up by then (profiles refresh on logout).
@@ -2478,6 +2511,7 @@ def main():
         print("       (They show up after the character logs into the world once.)")
 
     # Weekly recap: posted by the first run after the recap time, as its own message.
+    fill_partial_baselines(state)
     now = datetime.now(timezone.utc)
     recap_due_at = last_recap_time(now, settings)
     last = weekly.get("last_recap")
@@ -2502,12 +2536,6 @@ def main():
     for _, key in keyed:
         snap = state["characters"].get(key)
         b = base_by_key.get(key)
-        if snap and b and (b.get("level") or 0) > 1 and not b.get("stats") and snap.get("stats"):
-            # Part of a profile was missing when this character was first seen. Those parts count from now, so a
-            # newcomer's lifetime totals never look like this week's gains.
-            whole = recap_summary(snap)
-            for part in ("stats", "professions", "clears", "rep", "achievements"):
-                b[part] = b.get(part) or whole[part]
         if snap and (snap.get("level") or 0) > 1 and (not b or ((b.get("level") or 0) <= 1 and not b.get("xp") and not b.get("stats"))):
             base_by_key[key] = recap_summary(snap)
 
@@ -2595,13 +2623,16 @@ def main():
                 waiting.append(state["pending"].pop(0))
             elif getattr(err, "cards", 1) > 1 and len(item["embeds"]) > 1:
                 # One bad card in a group: send them one at a time so only that one is lost.
-                state["pending"][0:1] = [{**item, "embeds": [e]} for e in item["embeds"]]
+                state["pending"][0:1] = [{**{k: v for k, v in item.items() if k != "ping" or n == 0}, "embeds": [e]}
+                                         for n, e in enumerate(item["embeds"])]
             else:
                 # A payload Discord will never accept must not block everything behind it.
                 print(f"[warn] dropped a {kind} card: {err}")
                 item["embeds"] = item["embeds"][1:]
                 if not item["embeds"]:
                     state["pending"].pop(0)
+                    if item.get("ping") and state["pending"] and state["pending"][0].get("kind") == kind:
+                        state["pending"][0]["ping"] = item["ping"]  # the bad card carried the group's one ping
             save_state({**state, "pending": waiting + state["pending"]})
             continue
         state["pending"].pop(0)

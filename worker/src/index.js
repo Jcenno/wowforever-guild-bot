@@ -28,7 +28,7 @@ async function discord(env, method, path, body) {
 }
 const who = (i) => (i.member?.user || i.user);
 // A nickname goes into the bot's own cards, so it must not be able to carry a link, a mention or formatting.
-export const plainName = (n) => String(n || "").replace(/[\\\[\]()*_~|<>@`#]/g, "").replace(/\s+/g, " ").trim().slice(0, 32) || "Member";
+export const plainName = (n) => String(n || "").replace(/https?:/gi, "").replace(/[\\\[\]()*_~|<>@`#:\/]/g, "").replace(/\s+/g, " ").trim().slice(0, 32) || "Member";
 const display = (i) => plainName(i.member?.nick || who(i).global_name || who(i).username);
 
 // ---------------------------------------------------------------- Blizzard
@@ -78,11 +78,23 @@ async function itemDetails(env, id) {
 }
 
 // ---------------------------------------------------------------- Tracker state (roster, professions, recipes)
+// The tracker's files, read through GitHub's API with the bot's own token so the repo can be private. While the token has
+// no "Contents: read" permission this falls back to the public address.
+export async function repoFile(env, path, override) {
+  if (override) return fetch(override);
+  const repo = env.GITHUB_REPO || "Jcenno/wowforever-guild-bot";
+  if (env.GITHUB_TOKEN) {
+    const r = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=main`, { headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github.raw+json", "User-Agent": "GuildBot (files)" } }).catch(() => null);
+    if (r?.ok) return r;
+    console.log(`[files] ${path} through the API -> ${r ? r.status : "no answer"}`);
+  }
+  return fetch(`https://raw.githubusercontent.com/${repo}/main/${path}`, { cf: { cacheTtl: 120 } });
+}
 let stateCache = { value: null, exp: 0 };
 async function trackerState(env) {
   if (stateCache.value && Date.now() < stateCache.exp) return stateCache.value;
   try {
-    const r = await fetch(env.STATE_URL || "https://raw.githubusercontent.com/Jcenno/wowforever-guild-bot/main/state.json", { cf: { cacheTtl: 120 } });
+    const r = await repoFile(env, "state.json", env.STATE_URL);
     if (!r.ok) throw new Error(`state ${r.status}`);
     const j = await r.json();
     stateCache = { value: j, exp: Date.now() + 2 * 60 * 1000 };
@@ -181,99 +193,99 @@ export async function confirmedRows(env) {
   const keep = (k, u) => (k && ok.has(k + "|" + u) ? k : null);
   return rows.map((r) => ({ ...r, surname: keep(r.surname, r.user_id), alt: keep(r.alt, r.user_id) }));
 }
-// An officer's own link needs no second officer. -> true when something still waits for one.
-async function claimState(env, i, keys) {
-  await ensureConfirmed(env);
-  const u = who(i); let waiting = false;
-  for (const k of keys.filter(Boolean)) {
-    if (isOfficer(i)) await env.DB.prepare("INSERT OR IGNORE INTO confirmed (key,user_id,by_id,at) VALUES (?,?,?,?)").bind(k, u.id, u.id, now()).run();
-    if (!(await env.DB.prepare("SELECT key FROM confirmed WHERE key=? AND user_id=?").bind(k, u.id).first())) waiting = true;
+// Officers see every claim, confirmation and removal in their channel, so nobody can do one quietly.
+async function tellOfficers(env, content) {
+  return discord(env, "POST", `/channels/${env.STAFF_CHANNEL_ID || "1571567545826287736"}/messages`, { content, flags: 4096, allowed_mentions: { parse: [] } });
+}
+const claimKey = (env, raw) => { const c = parseCharName(raw); return c ? `${(env.BLIZZARD_REGION || "us").toLowerCase()}:${c.slug}` : null; };
+const optOf = (i, n) => i.data.options?.find((o) => o.name === n)?.value;
+// Takes one character off one member. A member whose main goes keeps the alt as the new main; one with nothing left loses the roles.
+async function removeClaim(env, key, uid) {
+  await env.DB.prepare("DELETE FROM confirmed WHERE key=? AND user_id=?").bind(key, uid).run();
+  await env.DB.prepare("UPDATE chars SET alt=NULL, alt_class=NULL WHERE alt=? AND user_id=?").bind(key, uid).run();
+  const row = await env.DB.prepare("SELECT alt, alt_class FROM chars WHERE surname=? AND user_id=?").bind(key, uid).first();
+  if (!row) return;
+  if (row.alt) await env.DB.prepare("UPDATE chars SET surname=alt, class=alt_class, name=?, alt=NULL, alt_class=NULL WHERE user_id=?").bind(charName(row.alt), uid).run();
+  else {
+    await env.DB.prepare("DELETE FROM chars WHERE user_id=?").bind(uid).run();
+    // The rank sync only visits linked members, so the cron takes the roles off and keeps trying until Discord agrees.
+    await env.DB.prepare("INSERT OR REPLACE INTO meta (key,value) VALUES (?,?)").bind("drop_roles:" + uid, String(now())).run();
   }
-  return waiting;
 }
-async function waitingClaims(env) {
-  const rows = (await env.DB.prepare("SELECT user_id, surname, alt FROM chars").all()).results, ok = await confirmedRows(env);
-  const out = [];
-  for (const r of rows) { const c = ok.find((x) => x.user_id === r.user_id) || {}; for (const f of ["surname", "alt"]) if (r[f] && !c[f]) out.push({ user: r.user_id, key: r[f] }); }
-  return out;
-}
-const claimKey = (raw) => { const c = parseCharName(raw); return c ? `us:${c.slug}` : null; };
-export async function onConfirm(i, env) {
+// /link: an officer ties a character to the member who plays it. Members cannot link anything themselves (Joe, 27 Dec).
+export async function onLink(i, env, ctx) {
   const eph = (content) => json({ type: R.MESSAGE, data: { content, flags: FLAGS.EPHEMERAL, allowed_mentions: { parse: [] } } });
   if (!isOfficer(i)) return eph(S.officersOnly);
-  const raw = i.data.options?.find((o) => o.name === "character")?.value, uid = i.data.options?.find((o) => o.name === "member")?.value, key = claimKey(raw);
-  await ensureConfirmed(env);
-  const row = key && (await env.DB.prepare("SELECT user_id FROM chars WHERE user_id=? AND (surname=? OR alt=?)").bind(uid, key, key).first());
-  if (!row) return eph(S.confirmNoClaim(plainName(raw)));
-  await env.DB.prepare("INSERT INTO confirmed (key,user_id,by_id,at) VALUES (?,?,?,?) ON CONFLICT(key) DO UPDATE SET user_id=excluded.user_id, by_id=excluded.by_id, at=excluded.at").bind(key, uid, who(i).id, now()).run();
-  return eph(S.confirmDone(charName(key), `<@${uid}>`));
+  const raw = optOf(i, "character"), uid = String(optOf(i, "member") || ""), asAlt = optOf(i, "as") === "alt";
+  const owner = plainName(i.data.resolved?.members?.[uid]?.nick || i.data.resolved?.users?.[uid]?.global_name || i.data.resolved?.users?.[uid]?.username);
+  const reply = (content) => fetch(`${API}/webhooks/${env.DISCORD_APP_ID}/${i.token}/messages/@original`, { method: "PATCH",
+    headers: { "content-type": "application/json" }, body: JSON.stringify({ content, allowed_mentions: { parse: [] } }) }).catch((e) => console.log(`[link] edit ${e}`));
+  ctx.waitUntil((async () => { try {
+    const c = await resolveChar(env, await trackerState(env), raw);
+    if (!c || c.miss || !uid) return reply(S.linkNotFound(plainName(c?.miss || raw)));
+    await ensureOwnerColumn(env);
+    const other = await confirmedOwner(env, c.key, uid);
+    if (other) return reply(S.linkTaken(c.name, `<@${other.user_id}>`));
+    const row = await env.DB.prepare("SELECT surname, alt FROM chars WHERE user_id=?").bind(uid).first();
+    if (asAlt && !row) return reply(S.linkMainFirst);
+    if (!row && ((await env.DB.prepare("SELECT COUNT(*) AS n FROM chars").first())?.n || 0) >= LINK_MAX) return reply(S.linkFull);
+    if (asAlt && row.surname === c.key) return reply(S.linkSame);
+    const old = asAlt ? row.alt : row?.surname;
+    if (old && old !== c.key) await env.DB.prepare("DELETE FROM confirmed WHERE key=? AND user_id=?").bind(old, uid).run();
+    if (asAlt) await env.DB.prepare("UPDATE chars SET alt=?, alt_class=?, updated_at=? WHERE user_id=?").bind(c.key, c.cls, now(), uid).run();
+    else await env.DB.prepare("INSERT INTO chars (user_id,name,surname,class,owner,updated_at) VALUES (?,?,?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET name=excluded.name, surname=excluded.surname, class=excluded.class, alt=CASE WHEN chars.alt=excluded.surname THEN NULL ELSE chars.alt END, alt_class=CASE WHEN chars.alt=excluded.surname THEN NULL ELSE chars.alt_class END, owner=excluded.owner, updated_at=excluded.updated_at")
+      .bind(uid, c.name, c.key, c.cls, owner, now()).run();
+    await env.DB.prepare("INSERT OR IGNORE INTO confirmed (key,user_id,by_id,at) VALUES (?,?,?,?)").bind(c.key, uid, who(i).id, now()).run();
+    if (!asAlt && c.cls) await syncClassRole(env, uid, c.cls).catch((e) => console.log(`[link] ${e}`));
+    await tellOfficers(env, S.staffLink(c.name, `<@${uid}>`, `<@${who(i).id}>`)).catch(() => null);
+    return reply(S.linkDone(c.name, `<@${uid}>`));
+  } catch (e) { console.log(`[link] ${e}`); return reply(S.iamFailed); } })());
+  return json({ type: R.DEFER, data: { flags: FLAGS.EPHEMERAL } });
 }
+const isAdmin = (i) => (BigInt(i.member?.permissions || "0") & 8n) !== 0n;
 export async function onUnlink(i, env, ctx) {
   const eph = (content) => json({ type: R.MESSAGE, data: { content, flags: FLAGS.EPHEMERAL, allowed_mentions: { parse: [] } } });
   if (!isOfficer(i)) return eph(S.officersOnly);
-  const raw = i.data.options?.find((o) => o.name === "character")?.value, key = claimKey(raw);
+  const raw = optOf(i, "character"), key = claimKey(env, raw), me = who(i).id;
   await ensureConfirmed(env);
-  const rows = key ? (await env.DB.prepare("SELECT user_id, surname FROM chars WHERE surname=? OR alt=?").bind(key, key).all()).results : [];
-  // Also frees a name a member confirmed once and has since swapped for another main.
-  const freed = key ? (await env.DB.prepare("DELETE FROM confirmed WHERE key=?").bind(key).run()).meta.changes : 0;
-  if (!rows.length && !freed) return eph(S.unlinkNone(plainName(raw)));
-  await env.DB.prepare("UPDATE chars SET alt=NULL, alt_class=NULL WHERE alt=?").bind(key).run();
-  const gone = rows.filter((r) => r.surname === key).map((r) => r.user_id);
-  await env.DB.prepare("DELETE FROM chars WHERE surname=?").bind(key).run();
-  // The rank sync only visits linked members, so a member with nothing left linked loses the roles here.
-  if (gone.length) ctx.waitUntil(dropLinkRoles(env, gone).catch((e) => console.log(`[unlink] ${e}`)));
+  const users = key ? (await env.DB.prepare("SELECT user_id FROM chars WHERE surname=? OR alt=? UNION SELECT user_id FROM confirmed WHERE key=?").bind(key, key, key).all()).results.map((r) => r.user_id) : [];
+  const uid = optOf(i, "member") || (users.length === 1 ? users[0] : null);
+  if (!users.length || (uid && !users.includes(uid))) return eph(S.unlinkNone(plainName(raw)));
+  if (!uid) return eph(S.unlinkWhich(charName(key), users.map((u) => `<@${u}>`).join(", ")));
+  // The two top guild ranks: only the player or an administrator, so one officer cannot take over the Guild Master's name.
+  const confirmed = await env.DB.prepare("SELECT key FROM confirmed WHERE key=? AND user_id=?").bind(key, uid).first();
+  const rank = ((await trackerState(env)).roster?.members_full || []).find((m) => rankKey(m) === key)?.rank;
+  if (confirmed && (rank === 0 || rank === 1) && uid !== me && !isAdmin(i)) return eph(S.unlinkTop(charName(key)));
+  await removeClaim(env, key, uid);
+  ctx.waitUntil(tellOfficers(env, S.staffUnlink(charName(key), `<@${uid}>`, `<@${me}>`)).catch(() => null));
+  ctx.waitUntil(dropLinkRoles(env).catch((e) => console.log(`[unlink] ${e}`)));
   return eph(S.unlinkDone(charName(key)));
 }
-async function dropLinkRoles(env, users) {
-  const roles = await discord(env, "GET", `/guilds/${env.GUILD_ID}/roles`);
-  const names = new Set([...Object.keys(CLASS_COLOR), ...Object.values(await rankNames(env))]);
-  for (const uid of users) {
-    const m = await discord(env, "GET", `/guilds/${env.GUILD_ID}/members/${uid}`);
-    for (const r of (roles || []).filter((r) => names.has(r.name) && m?.roles?.includes(r.id))) await discord(env, "DELETE", `/guilds/${env.GUILD_ID}/members/${uid}/roles/${r.id}`);
+export async function dropLinkRoles(env) {
+  const due = (await env.DB.prepare("SELECT key FROM meta WHERE key LIKE 'drop_roles:%' LIMIT 10").all()).results;
+  if (!due.length) return;
+  const roles = await discord(env, "GET", `/guilds/${env.GUILD_ID}/roles`), ranks = Object.values(await rankNames(env));
+  if (!roles || !ranks.length) return; // try again next time
+  const names = new Set([...Object.keys(CLASS_COLOR), ...ranks]);
+  for (const { key } of due) {
+    const uid = key.slice("drop_roles:".length);
+    let ok = true;
+    if (!(await env.DB.prepare("SELECT user_id FROM chars WHERE user_id=?").bind(uid).first())) { // linked again since: the sync handles them
+      const call = (method, path) => fetch(`${API}/guilds/${env.GUILD_ID}/members/${uid}${path}`, { method, headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, "User-Agent": "GuildBot (gifting, 1.0)" } });
+      const r = await call("GET", "");
+      if (r.ok) { const m = await r.json(); for (const x of roles.filter((x) => names.has(x.name) && (m.roles || []).includes(x.id))) ok = (await call("DELETE", `/roles/${x.id}`)).ok && ok; }
+      else ok = r.status === 404; // left the server
+    }
+    if (ok) await env.DB.prepare("DELETE FROM meta WHERE key=?").bind(key).run();
   }
 }
+let rankCache = { value: null, exp: 0, db: null };
 async function rankNames(env) {
-  const cfg = await fetch(env.CONFIG_URL || "https://raw.githubusercontent.com/Jcenno/wowforever-guild-bot/main/characters.json", { cf: { cacheTtl: 300 } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  if (rankCache.db === env.DB && Date.now() < rankCache.exp) return rankCache.value;
+  const cfg = await repoFile(env, "characters.json", env.CONFIG_URL).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  if (cfg) rankCache = { value: cfg.guild?.rank_names || {}, exp: Date.now() + 15 * 60000, db: env.DB };
   return cfg?.guild?.rank_names || {};
 }
-async function onIam(i, env, ctx) {
-  const q = i.data.options?.find((o) => o.name === "character")?.value || "";
-  const altQ = i.data.options?.find((o) => o.name === "alt")?.value || "";
-  const u = who(i), owner = display(i);
-  const reply = (content) => fetch(`${API}/webhooks/${env.DISCORD_APP_ID}/${i.token}/messages/@original`, { method: "PATCH",
-    headers: { "content-type": "application/json" }, body: JSON.stringify({ content, allowed_mentions: { parse: [] } }) }).catch((e) => console.log(`[iam] edit ${e}`));
-  // A Blizzard lookup and the role sync are several calls, so answer first and fill the message in afterwards.
-  ctx.waitUntil((async () => { try {
-    const st = await trackerState(env);
-    const main = await resolveChar(env, st, q);
-    if (!main) return reply(S.noSuchChar);
-    if (main.miss) return reply(S.linkNotFound(main.miss));
-    const alt = altQ ? await resolveChar(env, st, altQ) : null;
-    if (alt && alt.miss) return reply(S.linkNotFound(alt.miss));
-    if (alt && alt.key === main.key) return reply(S.iamAltSame);
-    await ensureOwnerColumn(env);
-    // A confirmed character belongs to one Discord account. An unconfirmed claim blocks nobody: an officer decides.
-    for (const c of [main, alt].filter(Boolean)) if (await confirmedOwner(env, c.key, u.id)) return reply(S.linkTaken(c.name));
-    // Cap on linked accounts, so the list the trackers read stays short and stable (the AH tracker reads up to 40).
-    const mine = await env.DB.prepare("SELECT user_id FROM chars WHERE user_id=?").bind(u.id).first();
-    if (!mine && (main.isNew || (alt && alt.isNew))) {
-      const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM chars").first();
-      if ((n?.n || 0) >= LINK_MAX) return reply(S.linkFull);
-    }
-    // No alt given: keep the old alt, unless the old alt is the new main (then it is cleared).
-    await env.DB.prepare("INSERT INTO chars (user_id,name,surname,class,alt,alt_class,owner,updated_at) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET name=excluded.name, surname=excluded.surname, class=excluded.class, alt=CASE WHEN excluded.alt IS NOT NULL THEN excluded.alt WHEN chars.alt=excluded.surname THEN NULL ELSE chars.alt END, alt_class=CASE WHEN excluded.alt IS NOT NULL THEN excluded.alt_class WHEN chars.alt=excluded.surname THEN NULL ELSE chars.alt_class END, owner=excluded.owner, updated_at=excluded.updated_at")
-      .bind(u.id, main.name, main.key, main.cls, alt ? alt.key : null, alt ? alt.cls : null, owner, now()).run();
-    let note = "";
-    if (!main.cls) note = S.iamNoClass;
-    else if (!(await syncClassRole(env, u.id, main.cls).catch((e) => (console.log(`[iam] ${e}`), false)))) note = S.iamRoleLater;
-    const waiting = await claimState(env, i, [main.key, alt && alt.key]);
-    const text = S.iamLinked(main.name, main.cls || "class unknown") + (alt ? S.iamAlt(alt.name, alt.cls || "class unknown") : "")
-      + (waiting ? "\n" + S.iamWaiting : (main.isNew || (alt && alt.isNew)) ? "\n" + S.iamTracked : "") + (note ? "\n" + note : "");
-    return reply(text);
-  } catch (e) { console.log(`[iam] ${e}`); return reply(S.iamFailed); } })());
-  return json({ type: R.DEFER, data: { flags: FLAGS.EPHEMERAL } });
-}
-
 async function onProfessions(i, env) {
   const q = (i.data.options?.find((o) => o.name === "character")?.value || "").trim().toLowerCase();
   const st = await trackerState(env);
@@ -381,7 +393,8 @@ async function onNeed(i, env, ctx) {
   const u = who(i), uname = display(i), t = now();
   // Each request pings people, so a member can have three open at a time and one per recipe.
   const open = (await env.DB.prepare("SELECT recipe_id FROM requests WHERE user_id=? AND status IN ('open','claimed')").bind(u.id).all()).results;
-  if (open.length >= 3 || open.some((o) => o.recipe_id === hit.id)) return json({ type: R.MESSAGE, data: { content: S.needTooMany, flags: FLAGS.EPHEMERAL } });
+  const hour = await env.DB.prepare("SELECT COUNT(*) AS n FROM requests WHERE user_id=? AND created_at>?").bind(u.id, t - 3600).first();
+  if (open.length >= 3 || (hour?.n || 0) >= 4 || open.some((o) => o.recipe_id === hit.id)) return json({ type: R.MESSAGE, data: { content: S.needTooMany, flags: FLAGS.EPHEMERAL } });
   const info = await recipeInfo(env, hit.id);
   const row = await env.DB.prepare(`INSERT INTO requests (user_id,user_name,recipe_id,recipe_name,profession,icon,mats,crafters,channel_id,token,created_at)
     VALUES (?,?,?,?,?,?,?,?,?,?,?) RETURNING id`).bind(u.id, uname, hit.id, hit.name, hit.prof, info.icon, JSON.stringify(info.mats), JSON.stringify(crafters), i.channel_id, i.token, t).first();
@@ -525,7 +538,6 @@ async function onButton(i, env, ctx) {
   if (["make", "done", "cancel"].includes(action)) return onRequestButton(i, env, action, id);
   if (action === "role") return onRoleToggle(i, env, idStr);
   if (action === "spec") return onSpecToggle(i, env, idStr);
-  if (action === "link") return linkModal();
   if (["pvote", "pclose", "pick"].includes(action)) return onPollComponent(i, env, ctx, action, i.data.custom_id.split(":"));
   const g = await env.DB.prepare("SELECT * FROM gifts WHERE id=?").bind(id).first();
   const u = who(i), uname = display(i);
@@ -539,6 +551,11 @@ async function onButton(i, env, ctx) {
       // Need is for the classes the item is meant for; everyone else can Greed.
       const me = await env.DB.prepare("SELECT class, alt_class FROM chars WHERE user_id=?").bind(u.id).first();
       if (!me?.class) return eph(S.linkFirst);
+      // Only a confirmed character's class counts, or anyone could link a warrior to win a plate item.
+      const ok = (await confirmedRows(env)).find((r) => r.user_id === u.id) || {};
+      if (!ok.surname) me.class = null;
+      if (!ok.alt) me.alt_class = null;
+      if (!me.class && !me.alt_class) return eph(S.wrongClass(allowed));
       if (!allowed.includes(me.class) && !(me.alt_class && allowed.includes(me.alt_class))) return eph(S.wrongClass(allowed));
     }
     const before = await env.DB.prepare("SELECT kind FROM claims WHERE gift_id=? AND user_id=?").bind(id, u.id).first();
@@ -587,33 +604,17 @@ export function needClasses(g) {
 }
 const isOfficer = (i) => (BigInt(i.member?.permissions || "0") & (1n << 13n)) !== 0n; // MANAGE_MESSAGES as the officer test
 
+// Officers only: nobody in the guild used the member commands, so there are none (Joe, 27 Dec).
 const COMMANDS = [
-  { name: "give", description: "Offer an item you don't need to the guild", options: [
-    { type: 3, name: "item", description: "Item name (pick from the list)", required: true, autocomplete: true },
-    { type: 4, name: "closes", description: "How long people have to roll (default 3 hours)", required: false, choices: [
-      { name: "1 hour", value: 1 }, { name: "3 hours", value: 3 }, { name: "6 hours", value: 6 }, { name: "12 hours", value: 12 }, { name: "1 day", value: 24 } ] } ] },
-  { name: "help", description: "How giving works, in one line" },
-  { name: "iam", description: "Link your main character so your name gets its class color", options: [
-    { type: 3, name: "character", description: "Your main: full name as in game (first and last)", required: true, autocomplete: true },
-    { type: 3, name: "alt", description: "An alt (optional), full name", required: false, autocomplete: true } ] },
-  { name: "professions", description: "Someone's professions and known recipes", options: [
-    { type: 3, name: "character", description: "Character name", required: true, autocomplete: true } ] },
-  { name: "need", description: "Ask the guild to craft something; pings the people who can", options: [
-    { type: 3, name: "recipe", description: "What you need made", required: true, autocomplete: true } ] },
-  { name: "workshop", description: "Open gifts and craft requests right now" },
-  { name: "post-welcome", description: "Officers: post the How this works card with the Dings button here", default_member_permissions: "8192" },
-  { name: "confirm", description: "Officers: confirm a member really plays the character they linked", default_member_permissions: "8192", options: [
-    { type: 3, name: "character", description: "Character, full name", required: true },
-    { type: 6, name: "member", description: "The Discord member who plays it", required: true } ] },
+  { name: "link", description: "Officers: link a character to the member who plays it", default_member_permissions: "8192", options: [
+    { type: 3, name: "character", description: "Character, full name as in game", required: true },
+    { type: 6, name: "member", description: "The Discord member who plays it", required: true },
+    { type: 3, name: "as", description: "Main (default) or alt", required: false, choices: [{ name: "main", value: "main" }, { name: "alt", value: "alt" }] } ] },
   { name: "unlink", description: "Officers: remove a character's link", default_member_permissions: "8192", options: [
-    { type: 3, name: "character", description: "Character, full name", required: true } ] },
+    { type: 3, name: "character", description: "Character, full name", required: true },
+    { type: 6, name: "member", description: "Whose link to remove (only needed if there are several)", required: false } ] },
+  { name: "post-welcome", description: "Officers: post the How this works card with the role buttons here", default_member_permissions: "8192" },
   { name: "status", description: "Officers: is everything running", default_member_permissions: "8192" },
-  { name: "stock", description: "Spare mats people in the guild can hand over" },
-  { name: "stock-set", description: "List spare mats you can hand over (qty 0 removes)", options: [
-    { type: 3, name: "item", description: "Item name (pick from the list)", required: true, autocomplete: true },
-    { type: 4, name: "qty", description: "How many you can spare", required: true, min_value: 0, max_value: 9999 } ] },
-  { name: "who-crafts", description: "Who in the guild can make something", options: [
-    { type: 3, name: "recipe", description: "Recipe or item name, or part of it", required: true } ] },
 ];
 // The command list is sent to Discord by the bot itself, once, whenever it changes (no public page does it any more).
 async function registerCommands(env) {
@@ -621,9 +622,13 @@ async function registerCommands(env) {
   const sig = [...new Uint8Array(h)].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
   const last = await env.DB.prepare("SELECT value FROM meta WHERE key='cmd_sig'").first();
   if (last?.value === sig) return "unchanged";
+  const note = (v) => env.DB.prepare("INSERT OR REPLACE INTO meta (key,value) VALUES ('cmd_fail',?)").bind(v).run();
+  const fail = (await env.DB.prepare("SELECT value FROM meta WHERE key='cmd_fail'").first())?.value || "";
+  if (fail.startsWith(sig) && now() - Number(fail.split(" ")[1]) < 3600) return "unchanged"; // refused within the hour
   const r = await fetch(`${API}/applications/${env.DISCORD_APP_ID}/guilds/${env.GUILD_ID}/commands`, { method: "PUT",
     headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, "content-type": "application/json", "User-Agent": "GuildBot (gifting, 1.0)" }, body: JSON.stringify(COMMANDS) });
-  if (!r.ok) return `failed ${r.status}`;
+  if (!r.ok) { await note(`${sig} ${now()} ${r.status}`); return `failed ${r.status}`; }
+  await note("");
   await env.DB.prepare("INSERT INTO meta (key,value) VALUES ('cmd_sig',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").bind(sig).run();
   return `sent ${COMMANDS.length} commands`;
 }
@@ -865,13 +870,6 @@ async function onPollComponent(i, env, ctx, action, parts) {
   return eph(S.pollGone);
 }
 
-// "Link my character": button -> modal -> Blizzard lookup -> class role + saved link.
-// The tracker reads GET /linked, so a linked character is tracked without editing characters.json.
-function linkModal() {
-  return json({ type: R.MODAL, data: { custom_id: "linkmodal", title: S.linkTitle, components: [{ type: 1, components: [
-    { type: 4, custom_id: "name", label: S.linkLabel, style: 1, min_length: 2, max_length: 40, required: true, placeholder: S.linkPlaceholder },
-  ] }] } });
-}
 export function parseCharName(raw) {
   const words = String(raw || "").trim().replace(/\s+/g, " ").split(" ").filter(Boolean)
     .map((w) => w[0].toUpperCase() + w.slice(1).toLowerCase());
@@ -886,32 +884,21 @@ async function ensureOwnerColumn(env) {
   catch (e) { if (!/duplicate column/i.test(String(e))) console.log(`[link] owner column: ${e}`); }
   ownerColumnReady = true;
 }
-async function onLinkSubmit(i, env, ctx) {
-  const raw = i.data.components?.[0]?.components?.[0]?.value || "";
-  const u = who(i), owner = display(i);
-  const reply = (content) => fetch(`${API}/webhooks/${env.DISCORD_APP_ID}/${i.token}/messages/@original`, { method: "PATCH",
-    headers: { "content-type": "application/json" }, body: JSON.stringify({ content, allowed_mentions: { parse: [] } }) }).catch((e) => console.log(`[link] edit ${e}`));
-  ctx.waitUntil((async () => {
-    const c = parseCharName(raw);
-    if (!c) return reply(S.linkNotFound(raw));
-    const region = (env.BLIZZARD_REGION || "us").toLowerCase();
-    const prof = await bnet(env, `/profile/wow/character/${c.slug}`, {}, env.BLIZZARD_PROFILE_NS || `profile-forever-${region}`).catch(() => null);
-    if (!prof?.name) return reply(S.linkNotFound(c.display));
-    const key = `${region}:${c.slug}`, cls = prof.character_class?.name || "", level = prof.level || null;
-    const name = [prof.name, prof.surname].filter(Boolean).join(" ") || c.display;
-    await ensureOwnerColumn(env);
-    if (await confirmedOwner(env, key, u.id)) return reply(S.linkTaken(name));
-    const mine = await env.DB.prepare("SELECT user_id FROM chars WHERE user_id=?").bind(u.id).first();
-    if (!mine && ((await env.DB.prepare("SELECT COUNT(*) AS n FROM chars").first())?.n || 0) >= LINK_MAX) return reply(S.linkFull);
-    await env.DB.prepare("INSERT INTO chars (user_id,name,surname,class,owner,updated_at) VALUES (?,?,?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET name=excluded.name, surname=excluded.surname, class=excluded.class, owner=excluded.owner, updated_at=excluded.updated_at")
-      .bind(u.id, name, key, cls, owner, now()).run();
-    const roleOk = cls ? await syncClassRole(env, u.id, cls).catch((e) => (console.log(`[link] ${e}`), false)) : false;
-    const waiting = await claimState(env, i, [key]);
-    return reply(S.linkDone(name, cls, level) + (waiting ? "\n" + S.iamWaiting : "") + (cls && !roleOk ? "\n" + S.iamRoleLater : ""));
-  })());
-  return json({ type: R.DEFER, data: { flags: FLAGS.EPHEMERAL } });
+// Only our own tracker and AH site may read /linked (27 Dec). They prove it with a code made from the Blizzard client
+// secret, which all three already hold, so there is no extra password to keep. The secret itself is never sent.
+export async function ownCode(secret, what) {
+  const enc = new TextEncoder(), key = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return [...new Uint8Array(await crypto.subtle.sign("HMAC", key, enc.encode("guild-bot:" + what)))].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
-// Public (the trackers read it without a login): confirmed characters only. The Discord account is never sent; "discord" is a
+async function ownCaller(req, env, what) {
+  const got = req.headers.get("x-guild-code") || "";
+  if (!env.BLIZZARD_CLIENT_SECRET || got.length !== 64) return false;
+  const want = await ownCode(env.BLIZZARD_CLIENT_SECRET, what);
+  let diff = 0;
+  for (let i = 0; i < 64; i++) diff |= got.charCodeAt(i) ^ want.charCodeAt(i);
+  return diff === 0;
+}
+// For the trackers: confirmed characters only. The Discord account is never sent; "discord" is a
 // scrambled stand-in, the same for one member's characters, so the tracker can still group a main with its alt.
 async function memberTag(env, userId) {
   const enc = new TextEncoder(), key = await crypto.subtle.importKey("raw", enc.encode("linked:" + env.DISCORD_BOT_TOKEN), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
@@ -933,7 +920,6 @@ export async function linkedList(env) {
 
 function welcomeCard(env) {
   const container = { type: 17, accent_color: 0xf1c40f, components: [{ type: 12, items: [{ media: { url: "https://raw.githubusercontent.com/Jcenno/wowforever-guild-bot/main/art/welcome-banner.jpg" } }] }, { type: 10, content: S.welcome }, { type: 14, divider: true, spacing: 1 },
-    { type: 1, components: [{ type: 2, style: 3, label: S.linkBtn, custom_id: "link" }] },
     { type: 1, components: [
       ...SPEC_ROLES.map((r) => ({ type: 2, style: 2, label: r, custom_id: `spec:${r}` })),
       { type: 2, style: 1, label: S.dingsBtn, custom_id: `role:${env.DINGS_ROLE_ID}` }] }] };
@@ -997,7 +983,7 @@ async function onStatus(i, env) {
   const repo = env.GITHUB_REPO || "Jcenno/wowforever-guild-bot";
   const [st, commits, me, roles, openG, openR, linked, useG, useR, useS, rankRes] = await Promise.all([
     trackerState(env),
-    fetch(`https://api.github.com/repos/${repo}/commits?path=state.json&per_page=1`, { headers: { "User-Agent": "GuildBot (status)", Accept: "application/vnd.github+json" } }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    fetch(`https://api.github.com/repos/${repo}/commits?path=state.json&per_page=1`, { headers: { "User-Agent": "GuildBot (status)", Accept: "application/vnd.github+json", ...(env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {}) } }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     discord(env, "GET", `/guilds/${env.GUILD_ID}/members/${env.DISCORD_APP_ID}`),
     discord(env, "GET", `/guilds/${env.GUILD_ID}/roles`),
     env.DB.prepare("SELECT COUNT(*) n FROM gifts WHERE status='open'").first(),
@@ -1008,7 +994,7 @@ async function onStatus(i, env) {
     env.DB.prepare("SELECT COUNT(*) n, COUNT(DISTINCT user_id) people FROM stock WHERE qty>0").first().catch(() => null),
     env.DB.prepare("SELECT value FROM meta WHERE key='rank_last'").first().then((r) => r?.value || "not run yet").catch(() => "unknown"),
   ]);
-  const waiting = await waitingClaims(env).catch(() => []);
+  const cmdFail = (await env.DB.prepare("SELECT value FROM meta WHERE key='cmd_fail'").first().catch(() => null))?.value || "";
   const lastRun = st.saved_at || (commits?.[0]?.commit?.committer?.date ? Math.floor(Date.parse(commits[0].commit.committer.date) / 1000) : null);
   const myRoles = (roles || []).filter((r) => (me?.roles || []).includes(r.id));
   const canManageRoles = myRoles.some((r) => (BigInt(r.permissions || "0") & ((1n << 28n) | (1n << 3n))) !== 0n); // Manage Roles or Administrator
@@ -1017,12 +1003,13 @@ async function onStatus(i, env) {
   const chars = Object.keys(st.characters || {}).length;
   const lines = [
     `Tracker last saved: ${lastRun ? `<t:${lastRun}:R>` : "unknown"} · ${chars} character${chars === 1 ? "" : "s"} tracked`,
+    `Tracker files: ${await repoFile(env, "characters.json", env.CONFIG_URL).then((r) => (r.ok ? (/api\.github\.com/.test(r.url || "") ? "private access works" : "read from the public address (token lacks Contents: read)") : `cannot read (${r.status})`)).catch(() => "cannot read")}`,
     `Heartbeat token: ${env.GITHUB_TOKEN ? "set" : "missing (tracker runs only when GitHub feels like it)"}`,
     `Manage Roles: ${canManageRoles ? "yes" : "no (class colors and the Dings button are off)"} · bot role ${myTopPos > topClassPos ? "above" : "below"} the class roles`,
     `Open: ${openG?.n || 0} gift${openG?.n === 1 ? "" : "s"}, ${openR?.n || 0} request${openR?.n === 1 ? "" : "s"} · ${linked?.n || 0} member${linked?.n === 1 ? "" : "s"} linked with /iam`,
     `All time: ${useG?.n || 0} gift${useG?.n === 1 ? "" : "s"} from ${useG?.people || 0} ${useG?.people === 1 ? "person" : "people"} (${useG?.received || 0} received)${useG?.first ? `, first <t:${useG.first}:d>` : ""} · ${useR?.n || 0} craft request${useR?.n === 1 ? "" : "s"} from ${useR?.people || 0} ${useR?.people === 1 ? "person" : "people"} (${useR?.done || 0} done) · ${useS?.n || 0} stock line${useS?.n === 1 ? "" : "s"} from ${useS?.people || 0} ${useS?.people === 1 ? "person" : "people"}`,
     `Rank roles: ${rankRes}`,
-    `Waiting for /confirm: ${waiting.length ? waiting.slice(0, 10).map((w) => `${charName(w.key)} (<@${w.user}>)`).join(", ") : "none"}`,
+    ...(cmdFail ? [`Commands: Discord refused the new list (${cmdFail.split(" ")[2]}), trying again hourly`] : []),
     `Weekly report: ${env.REPORT_DAY || "Sun"} ${env.REPORT_HOUR || 19}:00 ${env.TIMEZONE || "America/Chicago"} → <#${env.REPORT_CHANNEL_ID || env.GENERAL_CHANNEL_ID}>`,
   ];
   return json({ type: R.MESSAGE, data: { content: `**${S.statusTitle}**\n` + lines.join("\n"), flags: FLAGS.EPHEMERAL, allowed_mentions: { parse: [] } } });
@@ -1045,6 +1032,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (req.method === "GET" && url.pathname === "/linked") {
+      if (!(await ownCaller(req, env, "linked"))) return new Response("forbidden", { status: 403 });
       return json(await linkedList(env));
     }
     if (req.method !== "POST") return new Response("Guild Bot", { status: 200 });
@@ -1053,29 +1041,20 @@ export default {
     const i = JSON.parse(body);
     if (i.type === T.PING) return json({ type: R.PONG });
     if (i.guild_id !== env.GUILD_ID) return i.type === T.AUTOCOMPLETE ? json({ type: 8, data: { choices: [] } }) : json({ type: R.MESSAGE, data: { content: S.unknownCommand, flags: FLAGS.EPHEMERAL } });
-    if (i.type === T.AUTOCOMPLETE) return ["professions", "iam"].includes(i.data.name) ? onCharAutocomplete(i, env) : i.data.name === "need" ? onRecipeAutocomplete(i, env) : onAutocomplete(i, env);
-    if (i.type === T.COMMAND && i.data.name === "need") return onNeed(i, env, ctx);
-    if (i.type === T.COMMAND && i.data.name === "workshop") return onWorkshop(i, env);
-    if (i.type === T.COMMAND && i.data.name === "post-welcome") return onPostWelcome(i, env);
-    if (i.type === T.COMMAND && i.data.name === "status") return onStatus(i, env);
-    if (i.type === T.COMMAND && i.data.name === "confirm") return onConfirm(i, env);
+    if (i.type === T.AUTOCOMPLETE) return json({ type: R.AUTOCOMPLETE, data: { choices: [] } });
+    if (i.type === T.COMMAND && i.data.name === "link") return onLink(i, env, ctx);
     if (i.type === T.COMMAND && i.data.name === "unlink") return onUnlink(i, env, ctx);
-    if (i.type === T.COMMAND && i.data.name === "poll-create") return onPollCreate(i, env, ctx);
-    if (i.type === T.COMMAND && i.data.name === "stock") return onStock(i, env);
-    if (i.type === T.COMMAND && i.data.name === "stock-set") return onStockSet(i, env);
-    if (i.type === T.COMMAND && i.data.name === "iam") return onIam(i, env, ctx);
-    if (i.type === T.COMMAND && i.data.name === "professions") return onProfessions(i, env);
-    if (i.type === T.COMMAND && i.data.name === "who-crafts") return onWhoCrafts(i, env);
-    if (i.type === T.COMMAND && i.data.name === "give") return onGive(i, env, ctx);
-    if (i.type === T.COMMAND && i.data.name === "help") return json({ type: R.MESSAGE, data: { content: S.helpLine, flags: FLAGS.EPHEMERAL } });
-    if (i.type === T.COMPONENT) return onButton(i, env, ctx);
-    if (i.type === T.MODAL_SUBMIT && i.data.custom_id === "linkmodal") return onLinkSubmit(i, env, ctx);
+    if (i.type === T.COMMAND && i.data.name === "status") return onStatus(i, env);
+    if (i.type === T.COMMAND && i.data.name === "post-welcome") return onPostWelcome(i, env);
+    // Of the buttons, only the role toggles still work; old gift, request, poll and link buttons say so.
+    if (i.type === T.COMPONENT && /^(role|spec):/.test(i.data.custom_id)) return onButton(i, env, ctx);
     return json({ type: R.MESSAGE, data: { content: S.unknownCommand, flags: FLAGS.EPHEMERAL } });
   },
   async scheduled(_ev, env, ctx) {
     const t = now();
     ctx.waitUntil(weeklyReport(env, t).catch((e) => console.log(`[report] ${e}`)));
     ctx.waitUntil(registerCommands(env).then((r) => r !== "unchanged" && console.log(`[commands] ${r}`)).catch((e) => console.log(`[commands] ${e}`)));
+    ctx.waitUntil(dropLinkRoles(env).catch((e) => console.log(`[unlink] ${e}`)));
     ctx.waitUntil(kickTracker(env, t).catch((e) => console.log(`[tracker] ${e}`)));
     ctx.waitUntil(syncRankRoles(env, t).then((r) => r !== "unchanged" && console.log(`[rank] ${r}`)).catch((e) => console.log(`[rank] ${e}`)));
     const due = await env.DB.prepare("SELECT * FROM gifts WHERE status='open' AND expires_at<=? LIMIT 20").bind(t).all();
