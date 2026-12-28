@@ -5443,7 +5443,7 @@
       },
       "ilvl": 12,
       "last_explored": "Wetlands",
-      "last_login": 1797779918000,
+      "last_login": 1798458998000,
       "level": 27,
       "level_at": {
         "14": 1795096871,
@@ -5469,132 +5469,36 @@
       "recipes": {
         "Engineering": [
           {
-            "id": 2422,
-            "name": "Silver Contact"
-          },
-          {
-            "id": 52650,
-            "name": "Reagent Bot"
-          },
-          {
-            "id": 2414,
-            "name": "Rough Dynamite"
-          },
-          {
-            "id": 2444,
-            "name": "Silver-plated Shotgun"
-          },
-          {
-            "id": 2452,
-            "name": "Iron Strut"
-          },
-          {
-            "id": 2426,
-            "name": "Crafted Heavy Shot"
-          },
-          {
-            "id": 2421,
-            "name": "Crude Scope"
-          },
-          {
-            "id": 2419,
-            "name": "Copper Tube"
-          },
-          {
-            "id": 2431,
-            "name": "Deadly Blunderbuss"
+            "id": 2437,
+            "name": "Shadow Goggles"
           },
           {
             "id": 2438,
             "name": "Small Bronze Bomb"
           },
           {
-            "id": 2445,
-            "name": "Big Bronze Bomb"
+            "id": 2439,
+            "name": "Whirring Bronze Gizmo"
           },
           {
-            "id": 2427,
-            "name": "Coarse Dynamite"
-          },
-          {
-            "id": 2433,
-            "name": "Bronze Tube"
-          },
-          {
-            "id": 2430,
-            "name": "Flying Tiger Goggles"
+            "id": 2441,
+            "name": "Heavy Blasting Powder"
           },
           {
             "id": 2442,
             "name": "Heavy Dynamite"
           },
           {
-            "id": 54457,
-            "name": "Sandpaper"
+            "id": 2443,
+            "name": "Crafted Solid Shot"
           },
           {
-            "id": 2428,
-            "name": "Target Dummy"
+            "id": 2444,
+            "name": "Silver-plated Shotgun"
           },
           {
-            "id": 5067,
-            "name": "Aquadynamic Fish Attractor"
-          },
-          {
-            "id": 2455,
-            "name": "Gyrochronatom"
-          },
-          {
-            "id": 2423,
-            "name": "Copper Modulator"
-          },
-          {
-            "id": 2454,
-            "name": "Portable Bronze Mortar"
-          },
-          {
-            "id": 3945,
-            "name": "Ornate Spyglass"
-          },
-          {
-            "id": 2420,
-            "name": "Rough Boomstick"
-          },
-          {
-            "id": 2435,
-            "name": "Standard Scope"
-          },
-          {
-            "id": 4606,
-            "name": "Practice Lock"
-          },
-          {
-            "id": 2418,
-            "name": "Rough Copper Bomb"
-          },
-          {
-            "id": 2425,
-            "name": "Coarse Blasting Powder"
-          },
-          {
-            "id": 2413,
-            "name": "Rough Blasting Powder"
-          },
-          {
-            "id": 4607,
-            "name": "EZ-Thro Dynamite"
-          },
-          {
-            "id": 4294,
-            "name": "Arclight Spanner"
-          },
-          {
-            "id": 2415,
-            "name": "Crafted Light Shot"
-          },
-          {
-            "id": 2437,
-            "name": "Shadow Goggles"
+            "id": 2445,
+            "name": "Big Bronze Bomb"
           },
           {
             "id": 2447,
@@ -5605,62 +5509,158 @@
             "name": "Explosive Sheep"
           },
           {
-            "id": 2439,
-            "name": "Whirring Bronze Gizmo"
+            "id": 2450,
+            "name": "Green Tinted Goggles"
           },
           {
-            "id": 2429,
-            "name": "Small Seaforium Charge"
+            "id": 2452,
+            "name": "Iron Strut"
           },
           {
-            "id": 6857,
-            "name": "Gold Power Core"
+            "id": 2454,
+            "name": "Portable Bronze Mortar"
+          },
+          {
+            "id": 2455,
+            "name": "Gyrochronatom"
+          },
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
+            "id": 2414,
+            "name": "Rough Dynamite"
+          },
+          {
+            "id": 2415,
+            "name": "Crafted Light Shot"
           },
           {
             "id": 2417,
             "name": "Handful of Copper Bolts"
           },
           {
-            "id": 2450,
-            "name": "Green Tinted Goggles"
+            "id": 2418,
+            "name": "Rough Copper Bomb"
           },
           {
-            "id": 2441,
-            "name": "Heavy Blasting Powder"
+            "id": 2419,
+            "name": "Copper Tube"
           },
           {
-            "id": 2443,
-            "name": "Crafted Solid Shot"
+            "id": 2420,
+            "name": "Rough Boomstick"
+          },
+          {
+            "id": 2421,
+            "name": "Crude Scope"
+          },
+          {
+            "id": 2422,
+            "name": "Silver Contact"
+          },
+          {
+            "id": 2423,
+            "name": "Copper Modulator"
+          },
+          {
+            "id": 2425,
+            "name": "Coarse Blasting Powder"
+          },
+          {
+            "id": 2426,
+            "name": "Crafted Heavy Shot"
+          },
+          {
+            "id": 2427,
+            "name": "Coarse Dynamite"
+          },
+          {
+            "id": 2428,
+            "name": "Target Dummy"
+          },
+          {
+            "id": 2429,
+            "name": "Small Seaforium Charge"
+          },
+          {
+            "id": 2430,
+            "name": "Flying Tiger Goggles"
+          },
+          {
+            "id": 2431,
+            "name": "Deadly Blunderbuss"
           },
           {
             "id": 2432,
             "name": "Large Copper Bomb"
+          },
+          {
+            "id": 2433,
+            "name": "Bronze Tube"
+          },
+          {
+            "id": 2435,
+            "name": "Standard Scope"
+          },
+          {
+            "id": 4606,
+            "name": "Practice Lock"
+          },
+          {
+            "id": 4607,
+            "name": "EZ-Thro Dynamite"
+          },
+          {
+            "id": 5067,
+            "name": "Aquadynamic Fish Attractor"
+          },
+          {
+            "id": 3945,
+            "name": "Ornate Spyglass"
+          },
+          {
+            "id": 4294,
+            "name": "Arclight Spanner"
+          },
+          {
+            "id": 6857,
+            "name": "Gold Power Core"
+          },
+          {
+            "id": 52650,
+            "name": "Reagent Bot"
+          },
+          {
+            "id": 54457,
+            "name": "Sandpaper"
           }
         ],
         "Mining": [
           {
-            "id": 1599,
-            "name": "Smelt Silver"
-          },
-          {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
-          {
             "id": 1847,
             "name": "Smelt Iron"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
           },
           {
             "id": 1570,
             "name": "Mining"
           },
           {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
             "id": 1600,
             "name": "Smelt Bronze"
           },
           {
-            "id": 1848,
-            "name": "Smelt Tin"
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 52643,
@@ -5772,7 +5772,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796962990000,
+      "last_login": 1798458734000,
       "level": 12,
       "level_at": {
         "10": 1796351469,
@@ -9648,7 +9648,7 @@
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1798457459000,
+      "last_login": 1798459269000,
       "level": 47,
       "level_at": {
         "10": 1794152175,
@@ -12051,58 +12051,58 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798458377,
-    "1 2 60 development notes patch ptr": 1798458377,
-    "1 2 60 forever patch public realm test the wow": 1798458377,
-    "10 12 adjustments forever raid wow": 1798458377,
-    "10 and design development episode forever game philosophy podcast the wow": 1798458377,
+    "1 2 60 about category forever patch ptr the wow": 1798459281,
+    "1 2 60 development notes patch ptr": 1798459281,
+    "1 2 60 forever patch public realm test the wow": 1798459281,
+    "10 12 adjustments forever raid wow": 1798459281,
+    "10 and design development episode forever game philosophy podcast the wow": 1798459281,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798458377,
+    "11 12 adjustments are consumables live now to": 1798459281,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798458377,
+    "12 15 class forever incoming tuning wow": 1798459281,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798458377,
-    "12 16 class forever incoming tuning wow": 1798458377,
+    "12 16 additional adjustments forever raid wow": 1798459281,
+    "12 16 class forever incoming tuning wow": 1798459281,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798458377,
-    "12 22 incoming mage tuning": 1798458377,
-    "12 23 incoming mage tuning": 1798458377,
-    "12 4 7 class incoming tuning": 1798458377,
-    "12 4 issue purchase subscription": 1798458377,
-    "12 5 issue purchase subscription": 1798458377,
+    "12 18 2026 forever hotfixes wow": 1798459281,
+    "12 22 incoming mage tuning": 1798459281,
+    "12 23 incoming mage tuning": 1798459281,
+    "12 4 7 class incoming tuning": 1798459281,
+    "12 4 issue purchase subscription": 1798459281,
+    "12 5 issue purchase subscription": 1798459281,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798458377,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798458377,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798458377,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798459281,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798459281,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798459281,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798458377,
-    "accordingly also buffed gear get needs pvp to": 1798458377,
-    "after didnt last lockouts maintenance raid reset": 1798458377,
+    "a forever from letter team the wow": 1798459281,
+    "accordingly also buffed gear get needs pvp to": 1798459281,
+    "after didnt last lockouts maintenance raid reset": 1798459281,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798458377,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798458377,
+    "and design forever more philosophy podcast the watch wow": 1798459281,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798459281,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798458377,
+    "as be gear going is pvp to updated well": 1798459281,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798458377,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798458377,
-    "character gone": 1798458377,
+    "be cant darkmoon decks still used": 1798459281,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798459281,
+    "character gone": 1798459281,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798458377,
+    "eternity forever road short story the the to watch wow": 1798459281,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798458377,
-    "forever live now of raids warcraft world": 1798458377,
+    "forever incoming items raid update wow": 1798459281,
+    "forever live now of raids warcraft world": 1798459281,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798458377
+    "hasn lockout raid reset t weekly yet": 1798459281
   },
   "news_started": true,
   "owners": {
@@ -12268,7 +12268,7 @@
   },
   "roster": {
     "hashes": [
-      "7deb8284c50210fa075c6203d4e6f1f15a350d2f",
+      "35aba6b57ffb431a086a60f2b1a1b1ab80b40a38",
       "f175c375f9feca55dcd29ca397cc15d8ea84416f"
     ],
     "members": {
@@ -12480,7 +12480,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798458378,
+  "saved_at": 1798459282,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
