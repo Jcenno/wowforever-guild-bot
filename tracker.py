@@ -1632,13 +1632,13 @@ def field_lines(rows, limit=1024):
     return "\n".join(out)
 
 
-def group_runs(log, window=3600):
-    """Count group runs from the clear log: the same dungeon finished by different characters within an hour
-    is one run (the Armory updates each character on its own schedule, so they show up a little apart)."""
+def group_runs(log, window=6 * 3600, party=5):
+    """Count group runs from the clear log: the same dungeon finished by up to five different characters is one
+    run. The Armory updates a character when they log out, so one group can show up hours apart in an evening."""
     runs = []
     for ts, d, key, n in sorted(log or []):
         for _ in range(int(n or 1)):
-            r = next((r for r in runs if r["d"] == d and ts - r["t"] <= window and key not in r["who"]), None)
+            r = next((r for r in runs if r["d"] == d and ts - r["t"] <= window and key not in r["who"] and len(r["who"]) < party), None)
             if r:
                 r["who"].add(key)
             else:
@@ -1646,7 +1646,21 @@ def group_runs(log, window=3600):
     return runs
 
 
-def build_recap(characters, state, settings, week_end, launch_week):
+def level_bar(level, cap, width=10):
+    full = int(width * min(level, cap) / cap)
+    return "▰" * full + "▱" * (width - full)
+
+
+def versus_last_week(now, last):
+    """'+4 levels · +200 quests' against last week's totals; only what went up or down, never a zero."""
+    out = []
+    for key, word in (("levels", "levels"), ("dungeons", "dungeons"), ("mobs", "mobs"), ("quests", "quests"), ("deaths", "deaths")):
+        if key in (last or {}) and now.get(key) is not None and now[key] != last[key]:
+            out.append(f"{now[key] - last[key]:+,} {word}")
+    return " · ".join(out)
+
+
+def build_recap(characters, state, settings, week_end, launch_week, guild_news=None):
     """The weekly recap as a list of Discord embeds, or None if nobody played."""
     weekly = state.setdefault("weekly", {})
     baseline = weekly.setdefault("baseline", {})
@@ -1690,6 +1704,7 @@ def build_recap(characters, state, settings, week_end, launch_week):
             if acc in base_m:
                 mounts_gained += len({i for i in ids if i not in bonus} - set(base_m[acc]))
     log = weekly.get("clear_log")
+    runs = None
     if log:
         runs = len(group_runs(log))
         cleared = f"ran **{plural(runs, 'dungeon')}**"
@@ -1698,6 +1713,17 @@ def build_recap(characters, state, settings, week_end, launch_week):
     headline = (f"The guild gained **{plural(total('levels'), 'level')}**, {cleared}, "
                 f"earned **{plural(mounts_gained, 'mount')}**, killed **{plural(total('mobs'), 'mob')}**, "
                 f"finished **{plural(total('quests'), 'quest')}**, and died **{plural(total('deaths'), 'time')}**.")
+    totals = {"levels": total("levels"), "mobs": total("mobs"), "quests": total("quests"), "deaths": total("deaths")}
+    if runs is not None:
+        totals["dungeons"] = runs
+    weekly["pending_totals"] = totals
+    versus = versus_last_week(totals, weekly.get("last_totals"))
+    if versus:
+        headline += f"\n📈 **Against last week:** {versus}"
+    first_day, last_day = (week_end - timedelta(days=6)).date().isoformat(), week_end.date().isoformat()
+    news = [n["text"] for n in guild_news or [] if n.get("text") and first_day <= str(n.get("date")) <= last_day]
+    if news:
+        headline += "\n\n**📣 Company News**\n" + "\n".join(news)
     leveling = [a for a in active if a[3]["level"] < max_level or a[4]["levels"] > 0]
     capped = [a for a in active if a not in leveling]
     leveling.sort(key=lambda a: (-a[4]["levels"], -a[3]["level"], -a[3]["xp"]))
@@ -1720,8 +1746,27 @@ def build_recap(characters, state, settings, week_end, launch_week):
         "color": RECAP_COLOR,
     }]
 
+    # Race to the cap: the five closest characters still leveling.
+    racers = sorted((a for a in active if 40 <= a[3]["level"] < max_level), key=lambda a: (-a[3]["level"], -a[3]["xp"]))[:5]
+    if racers:
+        embeds.append({"title": f"🏁 Race to {max_level}", "color": 0x2ECC71, "description": "\n".join(
+            f"`{a[3]['level']}` {level_bar(a[3]['level'], max_level)} [{a[0]}]({a[5]}) · {max_level - a[3]['level']} to go"
+            for a in racers)})
+
     # 2. Highlights
     fields = []
+    marks = {}
+    for a in active:
+        before = a[3]["level"] - a[4]["levels"]
+        for m in settings.get("milestone_levels") or []:
+            if before < m <= a[3]["level"]:
+                marks.setdefault(m, []).append(f"[{a[0]}]({a[5]})")
+    if marks:
+        fields.append({"name": "🎉 Milestones this week", "inline": False, "value": field_lines(
+            [f"**Level {m}** · " + ", ".join(marks[m]) for m in sorted(marks, reverse=True)])})
+    if weekly.get("guild_firsts"):
+        fields.append({"name": "🥇 Guild firsts this week", "inline": False, "value": field_lines(
+            [f"**{f['what']}** · {', '.join(f['names'])}" for f in weekly["guild_firsts"]])})
     by_dungeon = {}
     for a in active:
         for d, n in a[4]["_clears"].items():
@@ -1756,6 +1801,11 @@ def build_recap(characters, state, settings, week_end, launch_week):
         if ranked:
             score_fields.append({"name": title, "inline": False, "value": "\n".join(
                 f"{medals[i]} {who(a)} · **{a[4][key]:,}**" for i, a in enumerate(ranked))})
+    tough = [a for a in active if a[4]["mobs"] >= 500]
+    if tough:
+        a = max(tough, key=lambda a: (a[4]["deaths"] == 0, a[4]["mobs"] / max(a[4]["deaths"], 1)))
+        score_fields.append({"name": "🪨 Hardest to kill", "inline": False,
+                             "value": f"{who(a)} · **{a[4]['mobs']:,}** mobs, **{plural(a[4]['deaths'], 'death')}**"})
     if score_fields:
         embeds.append({"title": "📊 Scoreboard", "color": 0xE67E22, "fields": score_fields})
 
@@ -1793,6 +1843,9 @@ def reset_recap_baseline(characters, state, when):
     weekly["last_awards"] = weekly.pop("pending_awards", [])
     weekly["mounts_base"] = {a: sorted(ids) for a, ids in mounts_by_account(characters, state).items()}
     weekly["clear_log"] = []
+    weekly["guild_firsts"] = []
+    if weekly.get("pending_totals"):
+        weekly["last_totals"] = weekly.pop("pending_totals")
 
 
 def build_inactive_report(characters, state, settings):
@@ -1803,9 +1856,13 @@ def build_inactive_report(characters, state, settings):
     days = int(settings.get("inactive_days") or 7)
     cutoff = time.time() - days * 86400
     rows, unknown = [], 0
+    newest = {}  # an idle alt is not news while its player is around on another character
+    for c, key in characters:
+        acc = account_key(c, key)
+        newest[acc] = max(newest.get(acc, 0), (state["characters"].get(key) or {}).get("last_login") or 0)
     for c, key in characters:
         snap = state["characters"].get(key)
-        if not snap:
+        if not snap or newest[account_key(c, key)] / 1000 >= cutoff:
             continue
         ll = snap.get("last_login")
         if not ll:
@@ -2017,6 +2074,7 @@ def main():
                         help="post a sample ding card per character (live data) to the officers channel and exit")
     parser.add_argument("--preview-board", action="store_true",
                         help="post the roster and professions cards (saved data) to the officers channel and exit")
+    parser.add_argument("--preview-recap", action="store_true", help="post this week's recap so far to the officers channel; saves nothing")
     args = parser.parse_args()
 
     webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
@@ -2055,6 +2113,17 @@ def main():
     owners = state.setdefault("owners", {})
     weekly = state.setdefault("weekly", {})
     weekly.setdefault("baseline", {})
+
+    if args.preview_recap:
+        hook = os.environ.get("DISCORD_STAFF_WEBHOOK_URL", "").strip()
+        have = {char_slug(c) for c in characters}
+        everyone = characters + [m for m in (state.get("roster") or {}).get("members_full") or [] if char_slug(m) not in have]
+        pairs = [(c, f"{(c.get('region') or default_region).lower()}:{char_slug(c)}") for c in everyone]
+        cards = build_recap(pairs, state, settings, datetime.now(local_zone(settings)), launch_week=False, guild_news=config.get("guild_news"))
+        if hook and cards:
+            post_to_discord(hook, cards, content="Preview of this week's recap")
+        print(f"[info] recap preview: {len(cards or [])} cards")
+        return
 
     if args.preview_board:
         hook = os.environ.get("DISCORD_STAFF_WEBHOOK_URL", "").strip()
@@ -2302,6 +2371,8 @@ def main():
                     # characters already at or past this level count, even if their own ding was never recorded
                     d["ahead"] = sum(1 for k2, s2 in state["characters"].items()
                                      if k2 != key and k2 in current_keys and int((s2 or {}).get("level") or 0) >= int(d["level"]))
+                if ev == "prof_first" or ev == "prof_max" and d.get("first"):
+                    weekly.setdefault("guild_firsts", []).append({"what": f"{d['prof']} {d['cap']}", "names": [display_name(c)]})
                 hype_embeds.append(milestone_embed(c, snap, ev, d, state["group"], snap, settings, now_ts))
             quiet = [l for l in lines if not l.startswith(("Reached", "First in the guild", "Epic", "Learned riding"))]
             carded = {d["prof"] for ev, d in loud if ev in ("prof_first", "prof_max")}
@@ -2347,6 +2418,7 @@ def main():
             c0, snap0 = members[0]
             detail = {"kind": item["kind"], "what": item["what"], "names": [display_name(cc) for cc, _ in members],
                       "links": [linked_name(cc) for cc, _ in members]}
+            weekly.setdefault("guild_firsts", []).append({"what": item["what"], "names": detail["names"]})
             hype_embeds.append(milestone_embed(c0, snap0, "guild_first", detail, state["group"], snap0, settings, now_i))
         elif not can_post:
             print(f"[info] guild first {pk} recorded quietly; {tracked} tracked, need {settings.get('guild_first_min_tracked')}")
@@ -2368,7 +2440,8 @@ def main():
         weekly["last_recap"] = now.isoformat()
     elif settings["weekly_recap"] and (args.recap_now or datetime.fromisoformat(last) < recap_due_at):
         week_end = recap_due_at if not args.recap_now else now.astimezone(local_zone(settings))
-        recap = build_recap(keyed, state, settings, week_end, launch_week=not weekly.get("recaps_posted"))
+        recap = build_recap(keyed, state, settings, week_end, launch_week=not weekly.get("recaps_posted"),
+                            guild_news=config.get("guild_news"))
         inactive = build_inactive_report(keyed, state, settings)
         reset_recap_baseline(keyed, state, now)
     # Accounts and characters first seen during the week start counting from what they had when first seen,

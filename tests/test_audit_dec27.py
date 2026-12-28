@@ -36,3 +36,13 @@ def test_consecutive_hotfix_days_both_post_and_category_skipped():
 def test_same_reply_with_lead_in():
     a = "yes we ve been working on updates to pvp items the summary of that work is adjusting epic pvp armor to be ilvl 68 adjusting epic pvp chests and legs"
     assert news.same_body(a, a[4:])
+
+
+def test_group_run_survives_late_logouts():
+    log = [[0, "Gnomeregan", k, 1] for k in "ab"] + [[1800, "Gnomeregan", "c", 1], [5400, "Gnomeregan", "d", 1], [6300, "Gnomeregan", "e", 1]]
+    assert len(tracker.group_runs(log)) == 1
+    assert len(tracker.group_runs(log + [[6400, "Gnomeregan", "f", 1]])) == 2
+
+
+def test_versus_last_week():
+    assert tracker.versus_last_week({"levels": 30, "mobs": 5, "dungeons": 3}, {"levels": 26, "mobs": 5}) == "+4 levels"

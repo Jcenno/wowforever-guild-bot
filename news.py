@@ -262,9 +262,10 @@ def build_news(state, now_ts=None, fetcher=fetch):
     except Exception as err:  # the feed being down is not an outage for the guild
         print(f"[warn] news feed: {err}")
         return [], state
-    forum_bodies = {}
+    forum_bodies, forum_titles = {}, {}
     try:
         for it in rss_items(fetcher(FORUM_RSS)):
+            forum_titles.setdefault(norm_title(it["title"]), []).append(it)
             m = re.search(r"/t/[^/]+/(\d+)", it["link"])
             if m:
                 forum_bodies.setdefault(m.group(1), []).append(it)  # newest post first
@@ -313,6 +314,11 @@ def build_news(state, now_ts=None, fetcher=fetch):
         if forum and "forums.blizzard.com" in it["url"]:
             body = html_to_text(forum["description"]) or body
             author = re.sub(r"^@\S+\s*", "", forum["creator"]) or author
+        elif "news.blizzard.com" in it["url"] and re.search(r"\bhotfixes\b", it["title"], re.I):
+            # The article summary is only the "here is a list of hotfixes" boilerplate; the forum copy has the list.
+            same = pick_forum_post(forum_titles.get(key), it["title"])
+            if same:
+                body = html_to_text(same["description"]) or body
         kind, label, color = classify(it["title"], body)
         if reward:
             kind, label, color = "reward", "Free reward", REWARD_COLOR
