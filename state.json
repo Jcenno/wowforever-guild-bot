@@ -13600,6 +13600,33 @@
         "3130"
       ]
     },
-    "recaps_posted": 7
+    "recaps_posted": 7,
+    "last_totals": {
+      "levels": 26,
+      "mobs": 7544,
+      "quests": 370,
+      "deaths": 51
+    },
+    "guild_firsts": [
+      {
+        "what": "Sunken Temple",
+        "names": [
+          "Braumf Thunderstout"
+        ]
+      },
+      {
+        "what": "Blazeroar (Alcaz Prison)",
+        "names": [
+          "Pwanage Ownage",
+          "Whizz Aard"
+        ]
+      },
+      {
+        "what": "Alchemy 300",
+        "names": [
+          "Pwanage Ownage"
+        ]
+      }
+    ]
   }
 }
