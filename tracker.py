@@ -1935,7 +1935,8 @@ def post_to_discord(webhook, embeds, content=None, ping_role=None):
             payload.pop("flags")
         elif content and i == 0:
             payload["content"] = content
-        status, body = http("POST", webhook, {"Content-Type": "application/json"},
+        # wait=true: Discord answers once the message exists. Without it a second message can land above the first.
+        status, body = http("POST", webhook.split("?")[0] + "?wait=true", {"Content-Type": "application/json"},
                             json.dumps(payload).encode())
         if status not in (200, 204):
             if 400 <= status < 500 and status != 429:
