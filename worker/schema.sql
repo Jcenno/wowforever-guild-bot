@@ -38,3 +38,4 @@ CREATE TABLE IF NOT EXISTS stock (   -- /stock-set: spare mats people will hand 
 );
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT); -- last weekly report, etc.
 CREATE INDEX IF NOT EXISTS gifts_open ON gifts(status, expires_at);
+CREATE TABLE IF NOT EXISTS confirmed (key TEXT PRIMARY KEY, user_id TEXT NOT NULL, by_id TEXT, at INTEGER); -- characters an officer confirmed (27 Dec); the bot creates it

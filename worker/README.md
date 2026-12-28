@@ -27,7 +27,7 @@ Cron (every 5 minutes): settles expired gifts, sends the Received reminder, clos
 
 ## Deploy
 Live Worker: `guild-bot` on Cloudflare, database `guild-bot` (D1). Two ways to ship a change:
-1. Cloudflare dashboard → Workers → guild-bot → Edit code → replace with `dist/worker.paste.js` → Deploy. Then open `https://guild-bot.jcenno.workers.dev/register` once so Discord sees any new commands (add `?key=...` if the optional `REGISTER_KEY` variable is set; Discord rate-limits repeated registrations for about 30 s).
+1. Cloudflare dashboard → Workers → guild-bot → Edit code → replace with `dist/worker.paste.js` → Deploy. The bot sends its command list to Discord by itself within 5 minutes when it changes (there is no /register page any more).
 2. Cloudflare Builds (once connected: Settings → Build → repo `Jcenno/wowforever-guild-bot`, root `worker`, deploy command `npx wrangler deploy`). Every push to `main` deploys itself.
 
 ### First-time setup (already done)

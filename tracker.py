@@ -1342,7 +1342,8 @@ def build_crews(entries, ranks):
         owner = c.get("owner") or ""
         if c.get("discord") and c["discord"] in DISCORD_OWNER:
             owner = DISCORD_OWNER[c["discord"]]
-        crews.setdefault(owner or NEW_HIRES, []).append((c, s))
+        # a linked member we have no name for yet is still one player: grouped by their link, named after their main
+        crews.setdefault(owner or (("link", c["discord"]) if c.get("discord") else NEW_HIRES), []).append((c, s))
     out = []
     for owner, rows in crews.items():
         rows.sort(key=lambda cs: (-(cs[1].get("level") or 0), display_name(cs[0])))
@@ -1356,6 +1357,8 @@ def build_crews(entries, ranks):
                           "spec": short_spec(cls, s.get("spec"), role),
                           "role": {"Tank": "TANK", "Healer": "HEAL"}.get(role, ""),
                           "away": days if days >= 7 else 0, "url": armory_url(c)})
+        if isinstance(owner, tuple):
+            owner = chars[0]["name"]
         out.append({"name": owner, "rank": "" if owner == NEW_HIRES else best[1], "sort": (owner == NEW_HIRES, best[0], -(chars[0]["level"] or 0)),
                     "chars": chars})
     out.sort(key=lambda cr: cr["sort"])
@@ -1396,23 +1399,36 @@ def build_crew_board(entries, settings, state, guild):
     crews = build_crews(entries, guild_ranks(state, guild))
     stats = dict((label, val) for val, label in roster_stats(entries, crews))
     emojis = settings.get("class_emojis") or {}
-    fields = []
-    for cr in crews:
-        lines = []
-        for j, ch in enumerate(cr["chars"]):
-            icon = emojis.get(ch["cls"].lower()) or CLASS_ICON.get(ch["cls"], "")
-            mark = ROLE_MARK.get(ch["role"], "") + (" 💤" if ch["away"] else "")
-            if j == 0:
-                lines.append(f"{icon} **{ch['level'] or '?'} [{ch['name']}]({ch['url']})**{mark}".strip())
-                lines.append(f"-# {' '.join(p for p in (ch['spec'], ch['cls']) if p)}")
-            else:
-                lines.append(f"{icon} {ch['level'] or '?'} [{ch['name']}]({ch['url']}){mark}".strip())
-        name = f"⛏️ {cr['name']}" + (f" · {cr['rank']}" if cr["rank"] else "")
-        if fields and len([f for f in fields if f["inline"]]) % 2 == 0:
-            # Discord packs up to 3 inline fields per row; a blank full-width field after every pair keeps it
-            # to 2 wider columns, so names and marks stay on one line
-            fields.append({"name": "\u200b", "value": "\u200b", "inline": False})
-        fields.append({"name": name[:256], "value": "\n".join(lines)[:1024], "inline": True})
+
+    def render(link_alts, link_mains):
+        fields = []
+        spaced = len(crews) <= 16  # spacers count toward Discord's 25 fields, so a big guild goes without them
+        for cr in crews[:25]:
+            lines = []
+            many = cr["name"] == NEW_HIRES and len(cr["chars"]) > 6
+            for j, ch in enumerate(cr["chars"]):
+                icon = emojis.get(ch["cls"].lower()) or CLASS_ICON.get(ch["cls"], "")
+                mark = ROLE_MARK.get(ch["role"], "") + (" 💤" if ch["away"] else "")
+                linked = not many and (link_mains if j == 0 else link_alts)
+                who = f"[{ch['name']}]({ch['url']})" if linked else ch["name"]
+                if j == 0 and not many:
+                    lines.append(f"{icon} **{ch['level'] or '?'} {who}**{mark}".strip())
+                    lines.append(f"-# {' '.join(p for p in (ch['spec'], ch['cls']) if p)}")
+                else:
+                    lines.append(f"{icon} {ch['level'] or '?'} {who}{mark}".strip())
+            name = f"⛏️ {cr['name']}" + (f" · {cr['rank']}" if cr["rank"] else "")
+            if spaced and fields and len([f for f in fields if f["inline"]]) % 2 == 0:
+                # Discord packs up to 3 inline fields per row; a blank full-width field after every pair keeps it
+                # to 2 wider columns, so names and marks stay on one line
+                fields.append({"name": "\u200b", "value": "\u200b", "inline": False})
+            fields.append({"name": name[:256], "value": field_lines(lines), "inline": True})
+        return fields
+
+    # Discord allows 6,000 characters in a card. A growing guild loses the Armory links on alts first, then on mains.
+    for links in ((True, True), (False, True), (False, False)):
+        fields = render(*links)
+        if sum(len(f["name"]) + len(f["value"]) for f in fields) <= 5400:
+            break
     desc = (f"**{stats['miners']}** miners · **{stats['players']}** players · average level **{stats['avg level']}**\n"
             f"🪖 **{stats['tanks']}** tanks · 💚 **{stats['healers']}** healers · ⚔️ **{stats['dps']}** dps")
     return {
@@ -1420,7 +1436,7 @@ def build_crew_board(entries, settings, state, guild):
         "description": desc,
         "color": ROSTER_COLOR,
         "fields": fields[:25],
-        "footer": {"text": "Main first, alts below · 🪖 tank · 💚 healer · 💤 away a week or more"},
+        "footer": {"text": "Main first, alts below · 🪖 tank · 💚 healer · 💤 away a week or more" + (f" · +{len(crews) - 25} more crews" if len(crews) > 25 else "")},
         "timestamp": datetime.now(timezone.utc).isoformat(),
     }
 
@@ -1498,7 +1514,9 @@ def upsert_roster_board(webhook, embeds_list, state):
             if status in (200, 204):
                 new_ids.append(msg_id)
                 continue
-            print(f"[info] board message {msg_id} not editable (HTTP {status}); posting a new one")
+            if status != 404:  # Discord hiccup: the message is still there, so try again next run instead of posting a second one
+                raise RuntimeError(f"Roster board edit failed (HTTP {status})")
+            print(f"[info] board message {msg_id} is gone; posting a new one")
         post = {"username": "The Canary", "avatar_url": CANARY_AVATAR, "flags": 4096, **payload}
         headers, data = multipart(post, file) if file else ({"Content-Type": "application/json"}, json.dumps(post).encode())
         status, body = http("POST", f"{base}?wait=true", headers, data)
@@ -1905,8 +1923,10 @@ class DiscordRejected(RuntimeError):
     """Discord refused the message outright (4xx other than 429). Retrying the same payload will never work."""
 
 
-def post_to_discord(webhook, embeds, content=None, ping_role=None):
+def post_to_discord(webhook, embeds, content=None, ping_role=None, on_sent=None):
     """
+    on_sent(n) is called after each message Discord accepted, with the number of cards in it, so a run
+    that fails halfway can resume after the last card that went out.
     Post embeds through the webhook. Silent by default. With ping_role set,
     the first message mentions that role (and only that role) and is not
     silent, so a big ding reaches phones.
@@ -1956,8 +1976,12 @@ def post_to_discord(webhook, embeds, content=None, ping_role=None):
                             json.dumps(payload).encode())
         if status not in (200, 204):
             if 400 <= status < 500 and status != 429:
-                raise DiscordRejected(f"Discord rejected the message (HTTP {status}): {str(body)[:300]}")
+                err = DiscordRejected(f"Discord rejected the message (HTTP {status}): {str(body)[:300]}")
+                err.status, err.cards = status, len(group)
+                raise err
             raise RuntimeError(f"Discord webhook failed (HTTP {status}): {body}")
+        if on_sent:
+            on_sent(len(group))
 
 
 def fit_embed(embed, budget=5600):
@@ -1976,10 +2000,11 @@ def fit_embed(embed, budget=5600):
         f = fields[-1]
         lines = (f.get("value") or "").split("\n")
         kept = [l for l in lines if not l.startswith("+")]
+        already = sum(int(l[1:].split()[0]) for l in lines if l.startswith("+") and l[1:].split()[0].isdigit())
         if len(kept) <= 1:
             fields.pop()
             continue
-        dropped = len(lines) - len(kept) + 1
+        dropped = already + 1
         f["value"] = "\n".join(kept[:-1] + [f"+{dropped} more"])
     if size(embed) > budget and embed.get("description"):
         embed["description"] = embed["description"][: max(0, budget - size(embed) + len(embed["description"]))]
@@ -1988,27 +2013,27 @@ def fit_embed(embed, budget=5600):
 
 # ---------------------------------------------------------------- Main
 
-def post_queue_item(item, kind, webhook, staff_hook, news_hook):
+def post_queue_item(item, kind, webhook, staff_hook, news_hook, on_sent=None):
     if kind == "hype":
-        post_to_discord(webhook, item["embeds"], ping_role=item.get("ping"))
+        post_to_discord(webhook, item["embeds"], ping_role=item.get("ping"), on_sent=on_sent)
     elif kind == "inactive":
         if staff_hook:
-            post_to_discord(staff_hook, item["embeds"])
+            post_to_discord(staff_hook, item["embeds"], on_sent=on_sent)
         else:
             print("[info] DISCORD_STAFF_WEBHOOK_URL not set; skipped the officers-only inactive list.")
     elif kind == "updates":
         # Quiet digest goes to #progress so #roster stays board-only; falls back to #roster, then #general.
         hook = (os.environ.get("DISCORD_PROGRESS_WEBHOOK_URL", "").strip()
                 or os.environ.get("DISCORD_ROSTER_WEBHOOK_URL", "").strip() or webhook)
-        post_to_discord(hook, item["embeds"])
+        post_to_discord(hook, item["embeds"], on_sent=on_sent)
     elif kind == "recap":
-        post_to_discord(webhook, item["embeds"])
+        post_to_discord(webhook, item["embeds"], on_sent=on_sent)
     elif kind == "news":
         if news_hook:
-            post_to_discord(news_hook, item["embeds"])
+            post_to_discord(news_hook, item["embeds"], on_sent=on_sent)
     elif kind == "staff":
         if staff_hook:
-            post_to_discord(staff_hook, item["embeds"])
+            post_to_discord(staff_hook, item["embeds"], on_sent=on_sent)
 
 
 def save_state(state):
@@ -2053,7 +2078,10 @@ def merge_linked(chars, linked):
     have = {char_slug(c) for c in chars}
     out = list(chars)
     for c in linked or []:
-        if not isinstance(c, dict) or not c.get("name"):
+        # The list comes from outside: text only, and a region that is really one of Blizzard's (it becomes part of a web address).
+        if not isinstance(c, dict) or not c.get("name") or any(not isinstance(c.get(k) or "", str) for k in ("name", "surname", "owner", "region", "discord")):
+            continue
+        if (c.get("region") or "us").lower() not in ("us", "eu", "kr", "tw"):
             continue
         entry = {k: c[k] for k in ("name", "surname", "owner", "region", "discord") if c.get(k)}
         if c.get("discord"):  # the same Discord user owns this character in characters.json too
@@ -2176,6 +2204,8 @@ def main():
     # --- Guild roster: auto-discover members, announce joins and leaves.
     guild_members = fetch_guild_roster(guild, token) if (guild.get("slug") or guild.get("name")) else None
     roster_failed = False
+    if guild_members == [] and (state.get("roster") or {}).get("members_full"):
+        guild_members = None  # an empty answer for a guild that has members is a hiccup, treated like a failed fetch
     if guild_members is None and (guild.get("slug") or guild.get("name")) and (state.get("roster") or {}).get("members_full"):
         # Blizzard hiccup: reuse last run's member list so boards, digest and recap keep everyone.
         print("[warn] guild roster fetch failed; using the last known member list")
@@ -2214,7 +2244,7 @@ def main():
                     lines.append(f"👋 {linked_slug(slug, name)} left the guild")
             if lines:
                 joined = [l for l in lines if l.startswith("🛡️")]
-                card = {"title": "Guild roster", "description": "\n".join(l.replace("🛡️ ", "").replace("👋 ", "") for l in lines[:40]),
+                card = {"title": "Guild roster", "description": field_lines([l.replace("🛡️ ", "").replace("👋 ", "") for l in lines], 4000),
                         "color": ROSTER_COLOR, "timestamp": datetime.now(timezone.utc).isoformat()}
                 (hype_embeds if "guild_join" in hype_events and joined else embeds).append(card)
         roster_state["members"] = now_members
@@ -2455,7 +2485,8 @@ def main():
     if last is None and not args.recap_now:
         # First run with recaps enabled: start counting from now, recap next week.
         weekly["last_recap"] = now.isoformat()
-    elif settings["weekly_recap"] and (args.recap_now or datetime.fromisoformat(last) < recap_due_at):
+    elif settings["weekly_recap"] and (args.recap_now or datetime.fromisoformat(last) < recap_due_at - timedelta(hours=20)):
+        # 20 hours: a recap posted by hand on recap day replaces the scheduled one
         week_end = recap_due_at if not args.recap_now else now.astimezone(local_zone(settings))
         recap = build_recap(keyed, state, settings, week_end, launch_week=not weekly.get("recaps_posted"),
                             guild_news=config.get("guild_news"))
@@ -2471,6 +2502,12 @@ def main():
     for _, key in keyed:
         snap = state["characters"].get(key)
         b = base_by_key.get(key)
+        if snap and b and (b.get("level") or 0) > 1 and not b.get("stats") and snap.get("stats"):
+            # Part of a profile was missing when this character was first seen. Those parts count from now, so a
+            # newcomer's lifetime totals never look like this week's gains.
+            whole = recap_summary(snap)
+            for part in ("stats", "professions", "clears", "rep", "achievements"):
+                b[part] = b.get(part) or whole[part]
         if snap and (snap.get("level") or 0) > 1 and (not b or ((b.get("level") or 0) <= 1 and not b.get("xp") and not b.get("stats"))):
             base_by_key[key] = recap_summary(snap)
 
@@ -2537,20 +2574,40 @@ def main():
 
     staff_hook = os.environ.get("DISCORD_STAFF_WEBHOOK_URL", "").strip()
     posted = {"hype": 0, "updates": 0, "recap": 0, "inactive": 0, "news": 0, "staff": 0}
+    waiting = []  # items kept for the next run because their channel's webhook refused us
     while state["pending"]:
         item = state["pending"][0]
         kind = item.get("kind")
+
+        def sent(n, item=item, kind=kind):
+            # What went out is never posted again, even if the next message of this item fails.
+            item["embeds"] = item["embeds"][n:]
+            item.pop("ping", None)
+            posted[kind] = posted.get(kind, 0) + n
+            save_state({**state, "pending": waiting + state["pending"]})
         try:
-            post_queue_item(item, kind, webhook, staff_hook, news_hook)
+            post_queue_item(item, kind, webhook, staff_hook, news_hook, on_sent=sent)
         except DiscordRejected as err:
-            # A payload Discord will never accept must not block everything behind it.
-            print(f"[warn] dropped a {kind} post: {err}")
-            state["pending"].pop(0)
-            save_state(state)
+            if getattr(err, "status", 0) in (401, 403, 404) and item.get("tries", 0) < 200:
+                # The webhook itself is refused (deleted or changed), not this post: keep it, about two days, and go on.
+                print(f"[warn] kept a {kind} post for later: {err}")
+                item["tries"] = item.get("tries", 0) + 1
+                waiting.append(state["pending"].pop(0))
+            elif getattr(err, "cards", 1) > 1 and len(item["embeds"]) > 1:
+                # One bad card in a group: send them one at a time so only that one is lost.
+                state["pending"][0:1] = [{**item, "embeds": [e]} for e in item["embeds"]]
+            else:
+                # A payload Discord will never accept must not block everything behind it.
+                print(f"[warn] dropped a {kind} card: {err}")
+                item["embeds"] = item["embeds"][1:]
+                if not item["embeds"]:
+                    state["pending"].pop(0)
+            save_state({**state, "pending": waiting + state["pending"]})
             continue
-        posted[kind] = posted.get(kind, 0) + len(item.get("embeds") or [])
         state["pending"].pop(0)
-        save_state(state)
+        save_state({**state, "pending": waiting + state["pending"]})
+    state["pending"] = waiting
+    save_state(state)
     if posted["hype"]:
         print(f"Posted {posted['hype']} milestone card(s)" + (" with role ping." if ping_role else "."))
     if posted["updates"]:
