@@ -1672,7 +1672,7 @@ def hidden_all_time(characters, state, floor=2000):
     rows.sort(reverse=True)
     if not rows:
         return ""
-    return "\n" + "\n".join(f"-# ||{name} · {mobs:,} mobs · {deaths} deaths · {rate:.0f} per death||" for rate, name, mobs, deaths in rows[:3])
+    return "\n-# ||all time, mobs per death: " + " · ".join(f"{name.split()[0]} {rate:.0f}" for rate, name, _, _ in rows[:3]) + "||"
 
 
 def build_recap(characters, state, settings, week_end, launch_week, guild_news=None):
