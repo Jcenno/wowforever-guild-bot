@@ -1,7 +1,7 @@
 // 27 Dec: linking a character is a claim; only a confirmed one gives a rank, crafter pings, a roster place or a /linked entry.
 import { test, before, after } from "node:test"; import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite"; import { readFileSync } from "node:fs"; import { webcrypto } from "node:crypto";
-import worker, { ownCode, confirmedRows, linkedList, rankPlan, plainName, repoFile } from "../src/index.js";
+import worker, { ownCode, confirmedRows, linkedList, rankPlan, plainName, repoFile, refreshWelcome } from "../src/index.js";
 const G = "1", OFF = "8192", schema = readFileSync(new URL("../schema.sql", import.meta.url), "utf8");
 const kp = await webcrypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"]);
 const pub = Buffer.from(await webcrypto.subtle.exportKey("raw", kp.publicKey)).toString("hex");
@@ -11,7 +11,7 @@ function mk() {
   return { DB: { prepare: prep }, GUILD_ID: G, DISCORD_BOT_TOKEN: "t", DISCORD_APP_ID: "9", DISCORD_PUBLIC_KEY: pub, s };
 }
 const prof = { "steel-appeal": "Warrior", "jetcar-stormblessed": "Mage", "new-guy": "Rogue" };
-let calls = [], real, dead = false;
+let calls = [], real, dead = false, pinned = [];
 before(() => { real = globalThis.fetch; globalThis.fetch = async (u, o = {}) => { u = String(u); calls.push([o.method || "GET", u, o.body]);
   const J = (x, status = 200) => new Response(JSON.stringify(x), { status });
   if (dead && u.includes("discord.com") && !u.includes("@original")) return J({}, 429);
@@ -19,6 +19,7 @@ before(() => { real = globalThis.fetch; globalThis.fetch = async (u, o = {}) => 
   if (u.includes("state.json")) return J({ roster: { members_full: roster }, characters: { "us:jetcar-stormblessed": { class: "Mage" }, "us:steel-appeal": { class: "Warrior" } } });
   if (u.includes("oauth")) return J({ access_token: "x", expires_in: 999 });
   const m = u.match(/profile\/wow\/character\/([^?/]+)/); if (m) return prof[m[1]] ? J({ name: m[1].split("-")[0], surname: m[1].split("-")[1], character_class: { name: prof[m[1]] }, level: 20 }) : J({}, 404);
+  if (u.endsWith("/messages/pins")) return J({ items: pinned.map((message) => ({ message })) });
   if (u.endsWith("/commands")) return J([]); if (u.endsWith("/roles")) return J([{ id: "r0", name: "Master" }, { id: "r1", name: "Mage" }, { id: "r2", name: "Dings" }]); return J({ roles: ["r0", "r1", "r2"] }); }; });
 after(() => { globalThis.fetch = real; });
 async function send(env, body) {
@@ -105,4 +106,14 @@ test("only a caller with our code can read /linked", async () => {
   assert.equal(await get({ "x-guild-code": await ownCode("s3", "linked") }), 200);
   assert.equal(await ownCode("s3", "linked"), "f69355ff77f27ee8e5f793d5eda80a71d476fc7080be0f957d936b3bd279927c");
   assert.equal((await worker.fetch(new Request("https://b.test/linked", { headers: { "x-guild-code": await ownCode("", "linked").catch(() => "") } }), mk(), {})).status, 403, "no secret set: closed");
+});
+test("the bot edits its own pinned welcome card once, and leaves other pins alone", async () => {
+  const env = { ...mk(), DINGS_ROLE_ID: "5", GENERAL_CHANNEL_ID: "77" };
+  pinned = [{ id: "a", author: { id: "123" }, components: [{ custom_id: "spec:Tank" }] }]; calls = [];
+  assert.equal(await refreshWelcome(env), "no pinned card found"); assert.ok(!calls.some((c) => c[0] === "PATCH")); assert.equal(await refreshWelcome(env), "unchanged");
+  env.s.exec("DELETE FROM meta WHERE key='welcome_sig'"); pinned.push({ id: "b", author: { id: "9" }, components: [{ custom_id: "spec:Tank" }] }); calls = [];
+  assert.equal(await refreshWelcome(env), "edited");
+  const p = calls.filter((c) => c[0] === "PATCH"); assert.equal(p.length, 1); assert.ok(p[0][1].endsWith("/channels/77/messages/b"));
+  assert.ok(!/custom_id":"link"|\/give|\/need|Add my character/.test(p[0][2]));
+  assert.equal(await refreshWelcome(env), "unchanged");
 });

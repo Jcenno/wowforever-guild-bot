@@ -1058,6 +1058,23 @@ const container = { type: 17, accent_color: 0xf1c40f, components: [{ type: 12, i
 { type: 2, style: 1, label: S.dingsBtn, custom_id: `role:${env.DINGS_ROLE_ID}` }] }] };
 return { flags: FLAGS.V2, components: [container], allowed_mentions: { parse: [] } };
 }
+// Keeps the pinned welcome card in the general channel up to date: when its text or buttons change, the bot edits its own
+// pinned card in place, once.
+export async function refreshWelcome(env) {
+if (!env.DINGS_ROLE_ID) return "no dings role";
+const body = welcomeCard(env), h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify(body)));
+const sig = [...new Uint8Array(h)].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+const last = (await env.DB.prepare("SELECT value FROM meta WHERE key='welcome_sig'").first())?.value || "";
+const [seen, at] = last.split(" ");
+if (seen === sig || (last.startsWith("retry:" + sig) && now() - Number(at) < 3600)) return "unchanged";
+const note = (v) => env.DB.prepare("INSERT OR REPLACE INTO meta (key,value) VALUES ('welcome_sig',?)").bind(v).run();
+const ch = env.GENERAL_CHANNEL_ID, got = await discord(env, "GET", `/channels/${ch}/messages/pins`);
+const pins = Array.isArray(got) ? got : (got?.items || []).map((x) => x.message);
+const card = pins.find((m) => m?.author?.id === env.DISCORD_APP_ID && JSON.stringify(m.components || []).includes("spec:Tank"));
+const ok = card && (await discord(env, "PATCH", `/channels/${ch}/messages/${card.id}`, body));
+await note(ok ? sig : `retry:${sig} ${now()}`);
+return ok ? "edited" : card ? "edit refused" : "no pinned card found";
+}
 async function onPostWelcome(i, env) {
 if (!isOfficer(i)) return json({ type: R.MESSAGE, data: { content: S.officersOnly, flags: FLAGS.EPHEMERAL } });
 if (!env.DINGS_ROLE_ID) return json({ type: R.MESSAGE, data: { content: S.dingsNotSet, flags: FLAGS.EPHEMERAL } });
@@ -1188,6 +1205,7 @@ const t = now();
 ctx.waitUntil(weeklyReport(env, t).catch((e) => console.log(`[report] ${e}`)));
 ctx.waitUntil(registerCommands(env).then((r) => r !== "unchanged" && console.log(`[commands] ${r}`)).catch((e) => console.log(`[commands] ${e}`)));
 ctx.waitUntil(dropLinkRoles(env).catch((e) => console.log(`[unlink] ${e}`)));
+ctx.waitUntil(refreshWelcome(env).then((r) => r !== "unchanged" && console.log(`[welcome] ${r}`)).catch((e) => console.log(`[welcome] ${e}`)));
 ctx.waitUntil(kickTracker(env, t).catch((e) => console.log(`[tracker] ${e}`)));
 ctx.waitUntil(syncRankRoles(env, t).then((r) => r !== "unchanged" && console.log(`[rank] ${r}`)).catch((e) => console.log(`[rank] ${e}`)));
 const due = await env.DB.prepare("SELECT * FROM gifts WHERE status='open' AND expires_at<=? LIMIT 20").bind(t).all();
