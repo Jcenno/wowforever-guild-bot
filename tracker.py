@@ -1660,6 +1660,21 @@ def versus_last_week(now, last):
     return " · ".join(out)
 
 
+def hidden_all_time(characters, state, floor=2000):
+    """Small print under "Hardest to kill": all-time mobs per death, blacked out until clicked. Characters under
+    `floor` mobs are left out; a level 13 with one death would top the list."""
+    rows = []
+    for c, key in characters:
+        st = (state["characters"].get(key) or {}).get("stats") or {}
+        mobs, deaths = st.get("mobs") or 0, st.get("deaths") or 0
+        if mobs >= floor:
+            rows.append((mobs / max(deaths, 1), display_name(c), mobs, deaths))
+    rows.sort(reverse=True)
+    if not rows:
+        return ""
+    return "\n" + "\n".join(f"-# ||{name} · {mobs:,} mobs · {deaths} deaths · {rate:.0f} per death||" for rate, name, mobs, deaths in rows[:3])
+
+
 def build_recap(characters, state, settings, week_end, launch_week, guild_news=None):
     """The weekly recap as a list of Discord embeds, or None if nobody played."""
     weekly = state.setdefault("weekly", {})
@@ -1805,7 +1820,8 @@ def build_recap(characters, state, settings, week_end, launch_week, guild_news=N
     if tough:
         a = max(tough, key=lambda a: (a[4]["deaths"] == 0, a[4]["mobs"] / max(a[4]["deaths"], 1)))
         score_fields.append({"name": "🪨 Hardest to kill", "inline": False,
-                             "value": f"{who(a)} · **{a[4]['mobs']:,}** mobs, **{plural(a[4]['deaths'], 'death')}**"})
+                             "value": f"{who(a)} · **{a[4]['mobs']:,}** mobs, **{plural(a[4]['deaths'], 'death')}**"
+                                      + hidden_all_time(characters, state)})
     if score_fields:
         embeds.append({"title": "📊 Scoreboard", "color": 0xE67E22, "fields": score_fields})
 

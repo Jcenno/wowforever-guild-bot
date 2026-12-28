@@ -46,3 +46,9 @@ def test_group_run_survives_late_logouts():
 
 def test_versus_last_week():
     assert tracker.versus_last_week({"levels": 30, "mobs": 5, "dungeons": 3}, {"levels": 26, "mobs": 5}) == "+4 levels"
+
+
+def test_hidden_all_time_floor_and_order():
+    st = {"characters": {"a": {"stats": {"mobs": 9000, "deaths": 30}}, "b": {"stats": {"mobs": 5000, "deaths": 10}}, "c": {"stats": {"mobs": 400, "deaths": 1}}}}
+    out = tracker.hidden_all_time([({"name": n}, k) for n, k in (("A", "a"), ("B", "b"), ("C", "c"))], st)
+    assert out == "\n-# ||B · 5,000 mobs · 10 deaths · 500 per death||\n-# ||A · 9,000 mobs · 30 deaths · 300 per death||"
