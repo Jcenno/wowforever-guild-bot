@@ -3845,6 +3845,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62031": "Novice Spelunker",
+        "760": "Explore Alterac Mountains",
         "841": "Explore Wetlands"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/133/71602309-avatar.jpg",
@@ -3863,7 +3864,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -3913,7 +3914,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -4009,6 +4010,10 @@
           "name": "Gravestone Scepter",
           "quality": "RARE"
         },
+        "7685": {
+          "name": "Orb of the Forgotten Seer",
+          "quality": "RARE"
+        },
         "7746": {
           "name": "Explorers' League Commendation",
           "quality": "RARE"
@@ -4023,8 +4028,8 @@
         }
       },
       "ilvl": 7,
-      "last_explored": "Wetlands",
-      "last_login": 1798488392000,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1798502151000,
       "level": 42,
       "level_at": {
         "12": 1795381268,
@@ -4055,9 +4060,9 @@
       },
       "professions": {
         "Alchemy": 230,
-        "Cooking": 97,
+        "Cooking": 103,
         "First Aid": 219,
-        "Fishing": 110,
+        "Fishing": 112,
         "Herbalism": 268
       },
       "race": "High Order Skyborne",
@@ -4354,7 +4359,7 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Friendly",
-          "raw": 5225,
+          "raw": 5400,
           "tier": 4
         },
         "Bloodsail Buccaneers": {
@@ -4364,22 +4369,22 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4207,
+          "raw": 4245,
           "tier": 4
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 5166,
+          "raw": 5216,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2585,
+          "raw": 2622,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2697,
+          "raw": 2735,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -4389,7 +4394,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6850,
+          "raw": 6900,
           "tier": 4
         },
         "High Order": {
@@ -4399,12 +4404,12 @@
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9287,
+          "raw": 9337,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 5447,
+          "raw": 5547,
           "tier": 4
         },
         "Magram Clan Centaur": {
@@ -4419,17 +4424,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2535,
+          "raw": 2572,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2785,
+          "raw": 2860,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14015,
+          "raw": 14215,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -4440,20 +4445,20 @@
       },
       "spec": "Frost",
       "stats": {
-        "critters": 167,
+        "critters": 174,
         "deaths": 30,
-        "drinks": 1089,
-        "flights": 36,
-        "food": 368,
+        "drinks": 1131,
+        "flights": 38,
+        "food": 371,
         "health_potions": 35,
-        "hearths": 44,
+        "hearths": 45,
         "honorable_kills": 7,
-        "killing_blows": 2678,
-        "mana_potions": 34,
-        "mobs": 7132,
-        "quests": 454
+        "killing_blows": 2769,
+        "mana_potions": 35,
+        "mobs": 7414,
+        "quests": 464
       },
-      "xp": 22351
+      "xp": 82890
     },
     "us:klepta-manic": {
       "achievements": {
@@ -8473,6 +8478,11 @@
         "slot": "Neck"
       },
       "boss_kills": {
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15029": {
           "boss": "Bazil Thredd",
           "count": 2,
@@ -8507,12 +8517,21 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1795918570,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "1076": {
           "name": "Defias Renegade Ring",
           "quality": "RARE"
@@ -8553,6 +8572,10 @@
           "name": "Thermaplugg Medal of Honor",
           "quality": "RARE"
         },
+        "274292": {
+          "name": "Houndmaster Boomerang",
+          "quality": "RARE"
+        },
         "281320": {
           "name": "Rune-Etched Ring",
           "quality": "RARE"
@@ -8585,6 +8608,10 @@
           "name": "Smite's Mighty Hammer",
           "quality": "RARE"
         },
+        "7724": {
+          "name": "Gauntlets of Divinity",
+          "quality": "RARE"
+        },
         "9538": {
           "name": "Talvash's Gold Ring",
           "quality": "RARE"
@@ -8596,7 +8623,7 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1798495993000,
+      "last_login": 1798502174000,
       "level": 43,
       "level_at": {
         "13": 1795918570,
@@ -8944,19 +8971,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 185,
+        "critters": 192,
         "deaths": 21,
         "drinks": 4,
         "flights": 60,
-        "food": 217,
+        "food": 218,
         "health_potions": 49,
         "hearths": 38,
         "honorable_kills": 2,
-        "killing_blows": 4410,
-        "mobs": 7000,
-        "quests": 482
+        "killing_blows": 4468,
+        "mobs": 7273,
+        "quests": 484
       },
-      "xp": 17472
+      "xp": 35153
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -12057,58 +12084,58 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798501574,
-    "1 2 60 development notes patch ptr": 1798501574,
-    "1 2 60 forever patch public realm test the wow": 1798501574,
-    "10 12 adjustments forever raid wow": 1798501574,
-    "10 and design development episode forever game philosophy podcast the wow": 1798501574,
+    "1 2 60 about category forever patch ptr the wow": 1798502477,
+    "1 2 60 development notes patch ptr": 1798502477,
+    "1 2 60 forever patch public realm test the wow": 1798502477,
+    "10 12 adjustments forever raid wow": 1798502477,
+    "10 and design development episode forever game philosophy podcast the wow": 1798502477,
     "11 12 2026 forever hotfixes wow": 1797298274,
-    "11 12 adjustments are consumables live now to": 1798501574,
+    "11 12 adjustments are consumables live now to": 1798502477,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798501574,
+    "12 15 class forever incoming tuning wow": 1798502477,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798501574,
-    "12 16 class forever incoming tuning wow": 1798501574,
+    "12 16 additional adjustments forever raid wow": 1798502477,
+    "12 16 class forever incoming tuning wow": 1798502477,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798501574,
-    "12 22 incoming mage tuning": 1798501574,
-    "12 23 incoming mage tuning": 1798501574,
-    "12 4 7 class incoming tuning": 1798501574,
-    "12 4 issue purchase subscription": 1798501574,
-    "12 5 issue purchase subscription": 1798501574,
+    "12 18 2026 forever hotfixes wow": 1798502477,
+    "12 22 incoming mage tuning": 1798502477,
+    "12 23 incoming mage tuning": 1798502477,
+    "12 4 7 class incoming tuning": 1798502477,
+    "12 4 issue purchase subscription": 1798502477,
+    "12 5 issue purchase subscription": 1798502477,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798501574,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798501574,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798501574,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798502477,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798502477,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798502477,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a and forever highlights more new podcast s short story the this videos week weekly wow wow": 1797304575,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798501574,
-    "accordingly also buffed gear get needs pvp to": 1798501574,
-    "after didnt last lockouts maintenance raid reset": 1798501574,
+    "a forever from letter team the wow": 1798502477,
+    "accordingly also buffed gear get needs pvp to": 1798502477,
+    "after didnt last lockouts maintenance raid reset": 1798502477,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
     "and class design echoes forever in more of the weekly worldcore wow wow": 1797304575,
-    "and design forever more philosophy podcast the watch wow": 1798501574,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798501574,
+    "and design forever more philosophy podcast the watch wow": 1798502477,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798502477,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798501574,
+    "as be gear going is pvp to updated well": 1798502477,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798501574,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798501574,
-    "character gone": 1798501574,
+    "be cant darkmoon decks still used": 1798502477,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798502477,
+    "character gone": 1798502477,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798501574,
+    "eternity forever road short story the the to watch wow": 1798502477,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798501574,
-    "forever live now of raids warcraft world": 1798501574,
+    "forever incoming items raid update wow": 1798502477,
+    "forever live now of raids warcraft world": 1798502477,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798501574
+    "hasn lockout raid reset t weekly yet": 1798502477
   },
   "news_started": true,
   "owners": {
@@ -12312,7 +12339,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 51,
+        "level": 52,
         "name": "Whizz",
         "rank": 2,
         "region": "us",
@@ -12357,7 +12384,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 49,
+        "level": 50,
         "name": "Aeri",
         "rank": 2,
         "region": "us",
@@ -12486,7 +12513,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798501574,
+  "saved_at": 1798502478,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -13410,6 +13437,18 @@
         1798434074,
         "Razorfen Downs",
         "us:sinner-latterday",
+        1
+      ],
+      [
+        1798502477,
+        "Scarlet Monastery: Cathedral",
+        "us:sinner-latterday",
+        1
+      ],
+      [
+        1798502477,
+        "Scarlet Monastery: Cathedral",
+        "us:jetcar-stormblessed",
         1
       ]
     ],
