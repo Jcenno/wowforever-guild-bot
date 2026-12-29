@@ -194,7 +194,7 @@
       },
       "ilvl": 31,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798508834000,
+      "last_login": 1798524631000,
       "level": 50,
       "level_at": {
         "24": 1794895272,
@@ -331,7 +331,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9748,
+          "raw": 9848,
           "tier": 5
         },
         "Everlook": {
@@ -351,7 +351,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8141,
+          "raw": 8166,
           "tier": 4
         },
         "High Order": {
@@ -361,7 +361,7 @@
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11668,
+          "raw": 11693,
           "tier": 5
         },
         "Kirin Tor": {
@@ -391,7 +391,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13117,
+          "raw": 13142,
           "tier": 5
         },
         "The League of Arathor": {
@@ -405,22 +405,22 @@
           "tier": 3
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
-        "critters": 96,
-        "deaths": 101,
-        "drinks": 85,
-        "flights": 130,
+        "critters": 127,
+        "deaths": 102,
+        "drinks": 89,
+        "flights": 134,
         "food": 66,
         "health_potions": 65,
-        "hearths": 66,
+        "hearths": 68,
         "honorable_kills": 44,
-        "killing_blows": 4551,
+        "killing_blows": 4580,
         "mana_potions": 9,
-        "mobs": 8782,
-        "quests": 597
+        "mobs": 9106,
+        "quests": 598
       },
-      "xp": 96665
+      "xp": 101536
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -12147,55 +12147,55 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798524075,
-    "1 2 60 development notes patch ptr": 1798524075,
-    "1 2 60 forever patch public realm test the wow": 1798524075,
-    "10 12 adjustments forever raid wow": 1798524075,
-    "10 and design development episode forever game philosophy podcast the wow": 1798524075,
-    "11 12 adjustments are consumables live now to": 1798524075,
+    "1 2 60 about category forever patch ptr the wow": 1798524976,
+    "1 2 60 development notes patch ptr": 1798524976,
+    "1 2 60 forever patch public realm test the wow": 1798524976,
+    "10 12 adjustments forever raid wow": 1798524976,
+    "10 and design development episode forever game philosophy podcast the wow": 1798524976,
+    "11 12 adjustments are consumables live now to": 1798524976,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 14 2026 forever hotfixes wow": 1797372075,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798524075,
+    "12 15 class forever incoming tuning wow": 1798524976,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798524075,
-    "12 16 class forever incoming tuning wow": 1798524075,
+    "12 16 additional adjustments forever raid wow": 1798524976,
+    "12 16 class forever incoming tuning wow": 1798524976,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798524075,
-    "12 22 incoming mage tuning": 1798524075,
-    "12 23 incoming mage tuning": 1798524075,
-    "12 4 7 class incoming tuning": 1798524075,
-    "12 4 issue purchase subscription": 1798524075,
-    "12 5 issue purchase subscription": 1798524075,
+    "12 18 2026 forever hotfixes wow": 1798524976,
+    "12 22 incoming mage tuning": 1798524976,
+    "12 23 incoming mage tuning": 1798524976,
+    "12 4 7 class incoming tuning": 1798524976,
+    "12 4 issue purchase subscription": 1798524976,
+    "12 5 issue purchase subscription": 1798524976,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798524075,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798524075,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798524075,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798524976,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798524976,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798524976,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
     "a explore forever gamepad with wow": 1797379272,
-    "a forever from letter team the wow": 1798524075,
-    "accordingly also buffed gear get needs pvp to": 1798524075,
-    "after didnt last lockouts maintenance raid reset": 1798524075,
+    "a forever from letter team the wow": 1798524976,
+    "accordingly also buffed gear get needs pvp to": 1798524976,
+    "after didnt last lockouts maintenance raid reset": 1798524976,
     "and azeroth begin forever in journey next of purchase upgrades warcraft world your": 1797379272,
-    "and design forever more philosophy podcast the watch wow": 1798524075,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798524075,
+    "and design forever more philosophy podcast the watch wow": 1798524976,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798524976,
     "and discover for forever in midnight prepare s sweet talebound treats try weekly wow": 1797387371,
     "and familiar feels forever new s what what wow": 1797387371,
-    "as be gear going is pvp to updated well": 1798524075,
+    "as be gear going is pvp to updated well": 1798524976,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798524075,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798524075,
-    "character gone": 1798524075,
+    "be cant darkmoon decks still used": 1798524976,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798524976,
+    "character gone": 1798524976,
     "cost forever honor of short story the watch wow": 1797379272,
-    "eternity forever road short story the the to watch wow": 1798524075,
+    "eternity forever road short story the the to watch wow": 1798524976,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798524075,
-    "forever live now of raids warcraft world": 1798524075,
+    "forever incoming items raid update wow": 1798524976,
+    "forever live now of raids warcraft world": 1798524976,
     "forever live now of warcraft world": 1797379272,
-    "hasn lockout raid reset t weekly yet": 1798524075
+    "hasn lockout raid reset t weekly yet": 1798524976
   },
   "news_started": true,
   "owners": {
@@ -12361,7 +12361,7 @@
   },
   "roster": {
     "hashes": [
-      "3e8857799723d5d9e4ae6aaf7ae723303072bcdc",
+      "991a2a25b70d5974f009abfbeeacfce1a3dcdb5f",
       "aaa98e7619c83028c06761dea8b20a5e0d209109"
     ],
     "members": {
@@ -12573,7 +12573,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798524076,
+  "saved_at": 1798524977,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
