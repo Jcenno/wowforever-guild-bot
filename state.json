@@ -5267,7 +5267,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1798525748000,
+      "last_login": 1798606388000,
       "level": 14,
       "level_at": {
         "12": 1798272979,
@@ -5279,7 +5279,7 @@
         "Enchanting": 53,
         "First Aid": 58,
         "Fishing": 20,
-        "Tailoring": 53
+        "Tailoring": 55
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -5328,8 +5328,16 @@
             "name": "Enchant Bracer - Inferior Stamina"
           },
           {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
             "id": 4291,
             "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
           },
           {
             "id": 4293,
@@ -5338,6 +5346,14 @@
           {
             "id": 4297,
             "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
           },
           {
             "id": 52649,
@@ -5384,6 +5400,10 @@
           {
             "id": 6577,
             "name": "Simple Linen Boots"
+          },
+          {
+            "id": 6578,
+            "name": "Simple Kilt"
           },
           {
             "id": 55423,
@@ -5446,6 +5466,14 @@
             "name": "Green Linen Shirt"
           },
           {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -5458,8 +5486,16 @@
             "name": "Handstitched Linen Britches"
           },
           {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
             "id": 4001,
             "name": "Linen Bag"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
           },
           {
             "id": 4708,
@@ -5484,6 +5520,22 @@
           {
             "id": 55366,
             "name": "Linen Reagent Bag"
+          },
+          {
+            "id": 58752,
+            "name": "Cloudy Stormsewn Cuffs"
+          },
+          {
+            "id": 58754,
+            "name": "Cloudy Stormsewn Cord"
+          },
+          {
+            "id": 58758,
+            "name": "Azure Stormsewn Cuffs"
+          },
+          {
+            "id": 58760,
+            "name": "Azure Stormsewn Cord"
           }
         ]
       },
@@ -5500,7 +5552,7 @@
         },
         "High Order": {
           "name": "Friendly",
-          "raw": 6060,
+          "raw": 6110,
           "tier": 4
         },
         "Ironforge": {
@@ -5515,7 +5567,7 @@
         },
         "Nightclaw Druids": {
           "name": "Friendly",
-          "raw": 5400,
+          "raw": 6100,
           "tier": 4
         },
         "Stormwind": {
@@ -5528,14 +5580,15 @@
       "stats": {
         "critters": 5,
         "deaths": 1,
-        "drinks": 54,
+        "drinks": 60,
         "food": 7,
-        "hearths": 3,
-        "killing_blows": 433,
-        "mobs": 494,
-        "quests": 87
+        "health_potions": 1,
+        "hearths": 4,
+        "killing_blows": 491,
+        "mobs": 552,
+        "quests": 94
       },
-      "xp": 3689
+      "xp": 11840
     },
     "us:pharaoh-nuff": {
       "achievements": {
@@ -8869,7 +8922,7 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1798602312000,
+      "last_login": 1798606785000,
       "level": 44,
       "level_at": {
         "13": 1795918570,
@@ -8901,7 +8954,7 @@
       },
       "professions": {
         "Cooking": 211,
-        "First Aid": 115,
+        "First Aid": 125,
         "Fishing": 25,
         "Herbalism": 300,
         "Skinning": 268
@@ -9228,7 +9281,7 @@
         "honorable_kills": 2,
         "killing_blows": 4662,
         "mobs": 7686,
-        "quests": 501
+        "quests": 504
       },
       "xp": 48956
     },
@@ -12379,48 +12432,48 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798605979,
-    "1 2 60 development notes patch ptr": 1798605979,
-    "1 2 60 forever patch public realm test the wow": 1798605979,
-    "10 12 adjustments forever raid wow": 1798605979,
-    "10 and design development episode forever game philosophy podcast the wow": 1798605979,
-    "11 12 adjustments are consumables live now to": 1798605979,
+    "1 2 60 about category forever patch ptr the wow": 1798606893,
+    "1 2 60 development notes patch ptr": 1798606893,
+    "1 2 60 forever patch public realm test the wow": 1798606893,
+    "10 12 adjustments forever raid wow": 1798606893,
+    "10 and design development episode forever game philosophy podcast the wow": 1798606893,
+    "11 12 adjustments are consumables live now to": 1798606893,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798605979,
+    "12 15 class forever incoming tuning wow": 1798606893,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798605979,
-    "12 16 class forever incoming tuning wow": 1798605979,
+    "12 16 additional adjustments forever raid wow": 1798606893,
+    "12 16 class forever incoming tuning wow": 1798606893,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798605979,
-    "12 22 incoming mage tuning": 1798605979,
-    "12 23 incoming mage tuning": 1798605979,
-    "12 4 7 class incoming tuning": 1798605979,
-    "12 4 issue purchase subscription": 1798605979,
-    "12 5 issue purchase subscription": 1798605979,
+    "12 18 2026 forever hotfixes wow": 1798606893,
+    "12 22 incoming mage tuning": 1798606893,
+    "12 23 incoming mage tuning": 1798606893,
+    "12 4 7 class incoming tuning": 1798606893,
+    "12 4 issue purchase subscription": 1798606893,
+    "12 5 issue purchase subscription": 1798606893,
     "12 aketh al and celebration comic forever in more pass post rising s trading weekly wow wow wow": 1797455772,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798605979,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798605979,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798605979,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798606893,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798606893,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798606893,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798605979,
-    "accordingly also buffed gear get needs pvp to": 1798605979,
-    "after didnt last lockouts maintenance raid reset": 1798605979,
-    "and design forever more philosophy podcast the watch wow": 1798605979,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798605979,
-    "as be gear going is pvp to updated well": 1798605979,
+    "a forever from letter team the wow": 1798606893,
+    "accordingly also buffed gear get needs pvp to": 1798606893,
+    "after didnt last lockouts maintenance raid reset": 1798606893,
+    "and design forever more philosophy podcast the watch wow": 1798606893,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798606893,
+    "as be gear going is pvp to updated well": 1798606893,
     "azeroth forever in of return to warcraft world": 1797444076,
-    "be cant darkmoon decks still used": 1798605979,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798605979,
-    "character gone": 1798605979,
-    "eternity forever road short story the the to watch wow": 1798605979,
+    "be cant darkmoon decks still used": 1798606893,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798606893,
+    "character gone": 1798606893,
+    "eternity forever road short story the the to watch wow": 1798606893,
     "for forever get podcast raiding ready the watch wow": 1797642978,
     "forever guide new of player s starter to warcraft welcome world": 1797444076,
-    "forever incoming items raid update wow": 1798605979,
-    "forever live now of raids warcraft world": 1798605979,
-    "hasn lockout raid reset t weekly yet": 1798605979
+    "forever incoming items raid update wow": 1798606893,
+    "forever live now of raids warcraft world": 1798606893,
+    "hasn lockout raid reset t weekly yet": 1798606893
   },
   "news_started": true,
   "owners": {
@@ -12590,7 +12643,7 @@
   "roster": {
     "hashes": [
       "1b1c40135a520fc5418a8584c3496ad202500ec6",
-      "17a6c4e20c8c7ead5a4394b887b54b96138299e9"
+      "27d342d79e3cb95fd6994ecf0c0097ad6d9519ab"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12811,7 +12864,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798605980,
+  "saved_at": 1798606894,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
