@@ -11068,8 +11068,8 @@
       },
       "ilvl": 25,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798646973000,
-      "level": 52,
+      "last_login": 1798669960000,
+      "level": 53,
       "level_at": {
         "18": 1794190280,
         "19": 1794193265,
@@ -11104,7 +11104,8 @@
         "49": 1797982280,
         "50": 1798148033,
         "51": 1798356677,
-        "52": 1798511472
+        "52": 1798511472,
+        "53": 1798670774
       },
       "professions": {
         "Cooking": 66,
@@ -12043,7 +12044,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1435,
+          "raw": 1470,
           "tier": 3
         },
         "Azeroth Commerce Authority": {
@@ -12130,19 +12131,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 188,
-        "deaths": 126,
-        "drinks": 2697,
-        "flights": 162,
-        "food": 598,
+        "deaths": 129,
+        "drinks": 2705,
+        "flights": 164,
+        "food": 604,
         "health_potions": 79,
         "hearths": 45,
         "honorable_kills": 1,
-        "killing_blows": 5236,
+        "killing_blows": 5246,
         "mana_potions": 55,
-        "mobs": 13403,
-        "quests": 603
+        "mobs": 13412,
+        "quests": 605
       },
-      "xp": 144304
+      "xp": 2420
     },
     "us:wicked-latterday": {
       "achievements": {
@@ -12459,45 +12460,45 @@
     }
   },
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798669893,
-    "1 2 60 development notes patch ptr": 1798669893,
-    "1 2 60 forever patch public realm test the wow": 1798669893,
-    "10 12 adjustments forever raid wow": 1798669893,
-    "10 and design development episode forever game philosophy podcast the wow": 1798669893,
-    "11 12 adjustments are consumables live now to": 1798669893,
+    "1 2 60 about category forever patch ptr the wow": 1798670774,
+    "1 2 60 development notes patch ptr": 1798670774,
+    "1 2 60 forever patch public realm test the wow": 1798670774,
+    "10 12 adjustments forever raid wow": 1798670774,
+    "10 and design development episode forever game philosophy podcast the wow": 1798670774,
+    "11 12 adjustments are consumables live now to": 1798670774,
     "11 25 adjustments alterac valley": 1797616879,
     "11 25 adjustments balance druid": 1797464773,
     "12 15 2026 forever hotfixes wow": 1797471972,
-    "12 15 class forever incoming tuning wow": 1798669893,
+    "12 15 class forever incoming tuning wow": 1798670774,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798669893,
-    "12 16 class forever incoming tuning wow": 1798669893,
+    "12 16 additional adjustments forever raid wow": 1798670774,
+    "12 16 class forever incoming tuning wow": 1798670774,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798669893,
-    "12 22 incoming mage tuning": 1798669893,
-    "12 23 incoming mage tuning": 1798669893,
-    "12 4 7 class incoming tuning": 1798669893,
-    "12 4 issue purchase subscription": 1798669893,
-    "12 5 issue purchase subscription": 1798669893,
+    "12 18 2026 forever hotfixes wow": 1798670774,
+    "12 22 incoming mage tuning": 1798670774,
+    "12 23 incoming mage tuning": 1798670774,
+    "12 4 7 class incoming tuning": 1798670774,
+    "12 4 issue purchase subscription": 1798670774,
+    "12 5 issue purchase subscription": 1798670774,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798669893,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798669893,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798669893,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798670774,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798670774,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798670774,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798669893,
-    "accordingly also buffed gear get needs pvp to": 1798669893,
-    "after didnt last lockouts maintenance raid reset": 1798669893,
-    "and design forever more philosophy podcast the watch wow": 1798669893,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798669893,
-    "as be gear going is pvp to updated well": 1798669893,
-    "be cant darkmoon decks still used": 1798669893,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798669893,
-    "character gone": 1798669893,
-    "eternity forever road short story the the to watch wow": 1798669893,
+    "a forever from letter team the wow": 1798670774,
+    "accordingly also buffed gear get needs pvp to": 1798670774,
+    "after didnt last lockouts maintenance raid reset": 1798670774,
+    "and design forever more philosophy podcast the watch wow": 1798670774,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798670774,
+    "as be gear going is pvp to updated well": 1798670774,
+    "be cant darkmoon decks still used": 1798670774,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798670774,
+    "character gone": 1798670774,
+    "eternity forever road short story the the to watch wow": 1798670774,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798669893,
-    "forever live now of raids warcraft world": 1798669893,
-    "hasn lockout raid reset t weekly yet": 1798669893
+    "forever incoming items raid update wow": 1798670774,
+    "forever live now of raids warcraft world": 1798670774,
+    "hasn lockout raid reset t weekly yet": 1798670774
   },
   "news_started": true,
   "owners": {
@@ -12666,7 +12667,7 @@
   },
   "roster": {
     "hashes": [
-      "b61e11bf09de8aafc85750932f57b5ced8d18d7c",
+      "da7107301c1c9416d6829d093842eafe6c53874d",
       "4afa7b2c2a68ddd7427b2e918bd51f59dde412ea"
     ],
     "members": {
@@ -12888,7 +12889,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798669894,
+  "saved_at": 1798670775,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
