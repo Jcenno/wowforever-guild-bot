@@ -3528,7 +3528,7 @@
       },
       "ilvl": 3,
       "last_explored": "Wetlands",
-      "last_login": 1798682389000,
+      "last_login": 1798682541000,
       "level": 42,
       "level_at": {
         "11": 1795418167,
@@ -5274,7 +5274,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1798608773000,
+      "last_login": 1798683153000,
       "level": 14,
       "level_at": {
         "12": 1798272979,
@@ -5283,10 +5283,10 @@
       },
       "professions": {
         "Cooking": 30,
-        "Enchanting": 53,
+        "Enchanting": 54,
         "First Aid": 58,
         "Fishing": 20,
-        "Tailoring": 55
+        "Tailoring": 71
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -5527,6 +5527,10 @@
           {
             "id": 55366,
             "name": "Linen Reagent Bag"
+          },
+          {
+            "id": 55367,
+            "name": "Woolen Reagent Bag"
           },
           {
             "id": 58752,
@@ -12455,43 +12459,43 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798682479,
-    "1 2 60 development notes patch ptr": 1798682479,
-    "1 2 60 forever patch public realm test the wow": 1798682479,
-    "10 12 adjustments forever raid wow": 1798682479,
-    "10 and design development episode forever game philosophy podcast the wow": 1798682479,
-    "11 12 adjustments are consumables live now to": 1798682479,
+    "1 2 60 about category forever patch ptr the wow": 1798683376,
+    "1 2 60 development notes patch ptr": 1798683376,
+    "1 2 60 forever patch public realm test the wow": 1798683376,
+    "10 12 adjustments forever raid wow": 1798683376,
+    "10 and design development episode forever game philosophy podcast the wow": 1798683376,
+    "11 12 adjustments are consumables live now to": 1798683376,
     "11 25 adjustments alterac valley": 1797616879,
-    "12 15 class forever incoming tuning wow": 1798682479,
+    "12 15 class forever incoming tuning wow": 1798683376,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798682479,
-    "12 16 class forever incoming tuning wow": 1798682479,
+    "12 16 additional adjustments forever raid wow": 1798683376,
+    "12 16 class forever incoming tuning wow": 1798683376,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798682479,
-    "12 22 incoming mage tuning": 1798682479,
-    "12 23 incoming mage tuning": 1798682479,
-    "12 4 7 class incoming tuning": 1798682479,
-    "12 4 issue purchase subscription": 1798682479,
-    "12 5 issue purchase subscription": 1798682479,
+    "12 18 2026 forever hotfixes wow": 1798683376,
+    "12 22 incoming mage tuning": 1798683376,
+    "12 23 incoming mage tuning": 1798683376,
+    "12 4 7 class incoming tuning": 1798683376,
+    "12 4 issue purchase subscription": 1798683376,
+    "12 5 issue purchase subscription": 1798683376,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798682479,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798682479,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798682479,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798683376,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798683376,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798683376,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798682479,
-    "accordingly also buffed gear get needs pvp to": 1798682479,
-    "after didnt last lockouts maintenance raid reset": 1798682479,
-    "and design forever more philosophy podcast the watch wow": 1798682479,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798682479,
-    "as be gear going is pvp to updated well": 1798682479,
-    "be cant darkmoon decks still used": 1798682479,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798682479,
-    "character gone": 1798682479,
-    "eternity forever road short story the the to watch wow": 1798682479,
+    "a forever from letter team the wow": 1798683376,
+    "accordingly also buffed gear get needs pvp to": 1798683376,
+    "after didnt last lockouts maintenance raid reset": 1798683376,
+    "and design forever more philosophy podcast the watch wow": 1798683376,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798683376,
+    "as be gear going is pvp to updated well": 1798683376,
+    "be cant darkmoon decks still used": 1798683376,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798683376,
+    "character gone": 1798683376,
+    "eternity forever road short story the the to watch wow": 1798683376,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798682479,
-    "forever live now of raids warcraft world": 1798682479,
-    "hasn lockout raid reset t weekly yet": 1798682479
+    "forever incoming items raid update wow": 1798683376,
+    "forever live now of raids warcraft world": 1798683376,
+    "hasn lockout raid reset t weekly yet": 1798683376
   },
   "news_started": true,
   "owners": {
@@ -12661,7 +12665,7 @@
   "roster": {
     "hashes": [
       "da7107301c1c9416d6829d093842eafe6c53874d",
-      "4afa7b2c2a68ddd7427b2e918bd51f59dde412ea"
+      "6aef032411206e59bc8488f388f40a88145a9f87"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12882,7 +12886,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798682481,
+  "saved_at": 1798683377,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
