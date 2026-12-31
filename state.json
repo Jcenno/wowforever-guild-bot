@@ -198,7 +198,7 @@
       },
       "ilvl": 31,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798671125000,
+      "last_login": 1798685327000,
       "level": 51,
       "level_at": {
         "24": 1794895272,
@@ -316,12 +316,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -8750,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2268,
+          "raw": 2568,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -336,17 +336,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10061,
+          "raw": 10378,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2118,
+          "raw": 2268,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2368,
+          "raw": 2518,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -356,7 +356,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8303,
+          "raw": 8471,
           "tier": 4
         },
         "High Order": {
@@ -366,12 +366,12 @@
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11906,
+          "raw": 12426,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 6672,
+          "raw": 6772,
           "tier": 4
         },
         "Magram Clan Centaur": {
@@ -386,23 +386,28 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3060,
+          "raw": 3210,
           "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2193,
+          "raw": 2343,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13542,
+          "raw": 13710,
           "tier": 5
         },
         "The League of Arathor": {
           "name": "Neutral",
           "raw": 280,
           "tier": 3
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3300,
+          "tier": 1
         },
         "Wildhammer Clan": {
           "name": "Neutral",
@@ -413,19 +418,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 127,
-        "deaths": 107,
-        "drinks": 90,
-        "flights": 141,
+        "deaths": 110,
+        "drinks": 92,
+        "flights": 145,
         "food": 66,
-        "health_potions": 66,
-        "hearths": 69,
+        "health_potions": 67,
+        "hearths": 71,
         "honorable_kills": 44,
-        "killing_blows": 4707,
-        "mana_potions": 9,
-        "mobs": 9288,
-        "quests": 603
+        "killing_blows": 4761,
+        "mana_potions": 10,
+        "mobs": 9348,
+        "quests": 619
       },
-      "xp": 48522
+      "xp": 141111
     },
     "us:alondaar-lithandros": {
       "achievements": {
@@ -444,6 +449,7 @@
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
         "850": "Explore Dustwallow Marsh",
+        "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/14/98393102-avatar.jpg",
@@ -465,8 +471,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Dustwallow Marsh",
-      "last_login": 1798434331000,
+      "last_explored": "Un'Goro Crater",
+      "last_login": 1798685771000,
       "level": 15,
       "level_at": {
         "14": 1796185869,
@@ -753,11 +759,11 @@
         "food": 11,
         "health_potions": 6,
         "hearths": 1,
-        "killing_blows": 427,
-        "mobs": 427,
+        "killing_blows": 428,
+        "mobs": 428,
         "quests": 104
       },
-      "xp": 549
+      "xp": 801
     },
     "us:arcs-astralith": {
       "achievements": {
@@ -1836,6 +1842,11 @@
           "count": 2,
           "instance": "Zul'Farrak"
         },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
         "15029": {
           "boss": "Bazil Thredd",
           "count": 2,
@@ -1927,12 +1938,28 @@
           "name": "Kentic Amice",
           "quality": "RARE"
         },
+        "11626": {
+          "name": "Blackveil Cape",
+          "quality": "RARE"
+        },
         "11662": {
           "name": "Ban'thok Sash",
           "quality": "RARE"
         },
         "11735": {
           "name": "Ragefury Eyepatch",
+          "quality": "RARE"
+        },
+        "11803": {
+          "name": "Force of Magma",
+          "quality": "RARE"
+        },
+        "11815": {
+          "name": "Hand of Justice",
+          "quality": "RARE"
+        },
+        "12548": {
+          "name": "Magni's Will",
           "quality": "RARE"
         },
         "13046": {
@@ -1949,6 +1976,14 @@
         },
         "20369": {
           "name": "Azurite Fists",
+          "quality": "RARE"
+        },
+        "22241": {
+          "name": "Dark Warder's Pauldrons",
+          "quality": "RARE"
+        },
+        "22395": {
+          "name": "Totem of Rage",
           "quality": "RARE"
         },
         "270081": {
@@ -2006,8 +2041,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798600816000,
-      "level": 58,
+      "last_login": 1798685943000,
+      "level": 59,
       "level_at": {
         "51": 1797820279,
         "52": 1797919279,
@@ -2016,14 +2051,15 @@
         "55": 1798249570,
         "56": 1798443078,
         "57": 1798511472,
-        "58": 1798596080
+        "58": 1798596080,
+        "59": 1798686078
       },
       "professions": {
         "Cooking": 150,
         "First Aid": 225,
         "Fishing": 136,
         "Leatherworking": 113,
-        "Skinning": 269
+        "Skinning": 280
       },
       "race": "Dwarf",
       "raids": {},
@@ -2429,7 +2465,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 14261,
+          "raw": 14461,
           "tier": 5
         },
         "Everlook": {
@@ -2449,12 +2485,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 16640,
+          "raw": 16915,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 23752,
+          "raw": 24065,
           "tier": 6
         },
         "Kirin Tor": {
@@ -2479,7 +2515,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 22581,
+          "raw": 23193,
           "tier": 6
         },
         "Timbermaw Hold": {
@@ -2496,19 +2532,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 48,
-        "deaths": 126,
-        "drinks": 359,
-        "flights": 219,
-        "food": 248,
-        "health_potions": 78,
+        "deaths": 129,
+        "drinks": 378,
+        "flights": 222,
+        "food": 252,
+        "health_potions": 79,
         "hearths": 9,
         "honorable_kills": 4,
-        "killing_blows": 6445,
+        "killing_blows": 6677,
         "mana_potions": 34,
-        "mobs": 10631,
-        "quests": 964
+        "mobs": 11449,
+        "quests": 975
       },
-      "xp": 64528
+      "xp": 12835
     },
     "us:devil-latterday": {
       "achievements": {
@@ -12459,43 +12495,43 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798685177,
-    "1 2 60 development notes patch ptr": 1798685177,
-    "1 2 60 forever patch public realm test the wow": 1798685177,
-    "10 12 adjustments forever raid wow": 1798685177,
-    "10 and design development episode forever game philosophy podcast the wow": 1798685177,
-    "11 12 adjustments are consumables live now to": 1798685177,
+    "1 2 60 about category forever patch ptr the wow": 1798686078,
+    "1 2 60 development notes patch ptr": 1798686078,
+    "1 2 60 forever patch public realm test the wow": 1798686078,
+    "10 12 adjustments forever raid wow": 1798686078,
+    "10 and design development episode forever game philosophy podcast the wow": 1798686078,
+    "11 12 adjustments are consumables live now to": 1798686078,
     "11 25 adjustments alterac valley": 1797616879,
-    "12 15 class forever incoming tuning wow": 1798685177,
+    "12 15 class forever incoming tuning wow": 1798686078,
     "12 16 2026 forever hotfixes wow": 1797556574,
-    "12 16 additional adjustments forever raid wow": 1798685177,
-    "12 16 class forever incoming tuning wow": 1798685177,
+    "12 16 additional adjustments forever raid wow": 1798686078,
+    "12 16 class forever incoming tuning wow": 1798686078,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798685177,
-    "12 22 incoming mage tuning": 1798685177,
-    "12 23 incoming mage tuning": 1798685177,
-    "12 4 7 class incoming tuning": 1798685177,
-    "12 4 issue purchase subscription": 1798685177,
-    "12 5 issue purchase subscription": 1798685177,
+    "12 18 2026 forever hotfixes wow": 1798686078,
+    "12 22 incoming mage tuning": 1798686078,
+    "12 23 incoming mage tuning": 1798686078,
+    "12 4 7 class incoming tuning": 1798686078,
+    "12 4 issue purchase subscription": 1798686078,
+    "12 5 issue purchase subscription": 1798686078,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798685177,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798685177,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798685177,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798686078,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798686078,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798686078,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798685177,
-    "accordingly also buffed gear get needs pvp to": 1798685177,
-    "after didnt last lockouts maintenance raid reset": 1798685177,
-    "and design forever more philosophy podcast the watch wow": 1798685177,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798685177,
-    "as be gear going is pvp to updated well": 1798685177,
-    "be cant darkmoon decks still used": 1798685177,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798685177,
-    "character gone": 1798685177,
-    "eternity forever road short story the the to watch wow": 1798685177,
+    "a forever from letter team the wow": 1798686078,
+    "accordingly also buffed gear get needs pvp to": 1798686078,
+    "after didnt last lockouts maintenance raid reset": 1798686078,
+    "and design forever more philosophy podcast the watch wow": 1798686078,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798686078,
+    "as be gear going is pvp to updated well": 1798686078,
+    "be cant darkmoon decks still used": 1798686078,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798686078,
+    "character gone": 1798686078,
+    "eternity forever road short story the the to watch wow": 1798686078,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798685177,
-    "forever live now of raids warcraft world": 1798685177,
-    "hasn lockout raid reset t weekly yet": 1798685177
+    "forever incoming items raid update wow": 1798686078,
+    "forever live now of raids warcraft world": 1798686078,
+    "hasn lockout raid reset t weekly yet": 1798686078
   },
   "news_started": true,
   "owners": {
@@ -12664,8 +12700,8 @@
   },
   "roster": {
     "hashes": [
-      "da7107301c1c9416d6829d093842eafe6c53874d",
-      "6aef032411206e59bc8488f388f40a88145a9f87"
+      "1b3798086780487770fab5748935ca1c2d4796a9",
+      "495490e3ab812fcb6b6e26406eb756c26b67a964"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -12886,7 +12922,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798685178,
+  "saved_at": 1798686080,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -13866,6 +13902,12 @@
         1798659982,
         "The Deadmines",
         "us:jacob-norton",
+        1
+      ],
+      [
+        1798686078,
+        "Blackrock Depths",
+        "us:braumf-thunderstout",
         1
       ]
     ],
