@@ -5338,6 +5338,7 @@
     "us:maledict-latterday": {
       "achievements": {
         "61499": "Novice Warrior",
+        "61500": "Experienced Warrior",
         "61989": "Novice Hunter",
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
@@ -5370,7 +5371,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798831219000,
+      "last_login": 1798845220000,
       "level": 15,
       "level_at": {
         "12": 1798272979,
@@ -5383,7 +5384,7 @@
         "Enchanting": 75,
         "First Aid": 58,
         "Fishing": 20,
-        "Tailoring": 90
+        "Tailoring": 92
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -5734,7 +5735,7 @@
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 3000,
+          "raw": 3100,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -5752,15 +5753,15 @@
       "stats": {
         "critters": 14,
         "deaths": 1,
-        "drinks": 91,
-        "food": 13,
+        "drinks": 92,
+        "food": 14,
         "health_potions": 1,
         "hearths": 7,
         "killing_blows": 854,
         "mobs": 996,
-        "quests": 94
+        "quests": 96
       },
-      "xp": 3145
+      "xp": 4625
     },
     "us:pharaoh-nuff": {
       "achievements": {
@@ -12669,40 +12670,40 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798844472,
-    "1 2 60 development notes patch ptr": 1798844472,
-    "1 2 60 forever patch public realm test the wow": 1798844472,
-    "10 12 adjustments forever raid wow": 1798844472,
-    "10 and design development episode forever game philosophy podcast the wow": 1798844472,
-    "11 12 adjustments are consumables live now to": 1798844472,
-    "12 15 class forever incoming tuning wow": 1798844472,
-    "12 16 additional adjustments forever raid wow": 1798844472,
-    "12 16 class forever incoming tuning wow": 1798844472,
+    "1 2 60 about category forever patch ptr the wow": 1798845373,
+    "1 2 60 development notes patch ptr": 1798845373,
+    "1 2 60 forever patch public realm test the wow": 1798845373,
+    "10 12 adjustments forever raid wow": 1798845373,
+    "10 and design development episode forever game philosophy podcast the wow": 1798845373,
+    "11 12 adjustments are consumables live now to": 1798845373,
+    "12 15 class forever incoming tuning wow": 1798845373,
+    "12 16 additional adjustments forever raid wow": 1798845373,
+    "12 16 class forever incoming tuning wow": 1798845373,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798844472,
-    "12 22 incoming mage tuning": 1798844472,
-    "12 23 incoming mage tuning": 1798844472,
-    "12 4 7 class incoming tuning": 1798844472,
-    "12 4 issue purchase subscription": 1798844472,
-    "12 5 issue purchase subscription": 1798844472,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798844472,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798844472,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798844472,
+    "12 18 2026 forever hotfixes wow": 1798845373,
+    "12 22 incoming mage tuning": 1798845373,
+    "12 23 incoming mage tuning": 1798845373,
+    "12 4 7 class incoming tuning": 1798845373,
+    "12 4 issue purchase subscription": 1798845373,
+    "12 5 issue purchase subscription": 1798845373,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798845373,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798845373,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798845373,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798844472,
-    "accordingly also buffed gear get needs pvp to": 1798844472,
-    "after didnt last lockouts maintenance raid reset": 1798844472,
-    "and design forever more philosophy podcast the watch wow": 1798844472,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798844472,
-    "as be gear going is pvp to updated well": 1798844472,
-    "be cant darkmoon decks still used": 1798844472,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798844472,
-    "character gone": 1798844472,
-    "eternity forever road short story the the to watch wow": 1798844472,
+    "a forever from letter team the wow": 1798845373,
+    "accordingly also buffed gear get needs pvp to": 1798845373,
+    "after didnt last lockouts maintenance raid reset": 1798845373,
+    "and design forever more philosophy podcast the watch wow": 1798845373,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798845373,
+    "as be gear going is pvp to updated well": 1798845373,
+    "be cant darkmoon decks still used": 1798845373,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798845373,
+    "character gone": 1798845373,
+    "eternity forever road short story the the to watch wow": 1798845373,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798844472,
-    "forever live now of raids warcraft world": 1798844472,
-    "hasn lockout raid reset t weekly yet": 1798844472
+    "forever incoming items raid update wow": 1798845373,
+    "forever live now of raids warcraft world": 1798845373,
+    "hasn lockout raid reset t weekly yet": 1798845373
   },
   "news_started": true,
   "owners": {
@@ -12872,7 +12873,7 @@
   "roster": {
     "hashes": [
       "086f5cb85ccaedf05e46341a8da020f7d5cd69eb",
-      "627e99b7deb0ccc17e7dbe10b2934f83032a17c6"
+      "e242ad4fdb7b1158d49f2c6cf334a4bb77641019"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -13093,7 +13094,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798844473,
+  "saved_at": 1798845374,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
