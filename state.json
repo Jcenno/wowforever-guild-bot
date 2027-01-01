@@ -8914,6 +8914,7 @@
     "us:sinner-latterday": {
       "achievements": {
         "61499": "Novice Warrior",
+        "61500": "Experienced Warrior",
         "61989": "Novice Hunter",
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
@@ -8965,6 +8966,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -9001,8 +9007,16 @@
           "name": "Vanquisher's Sword",
           "quality": "RARE"
         },
+        "11118": {
+          "name": "Archaedic Stone of Arcane Protection",
+          "quality": "RARE"
+        },
         "11121": {
           "name": "Darkwater Talwar",
+          "quality": "RARE"
+        },
+        "11311": {
+          "name": "Emberscale Cape",
           "quality": "RARE"
         },
         "1937": {
@@ -9081,6 +9095,10 @@
           "name": "Gauntlets of Divinity",
           "quality": "RARE"
         },
+        "9388": {
+          "name": "Revelosh's Armguards of the Bear",
+          "quality": "RARE"
+        },
         "9538": {
           "name": "Talvash's Gold Ring",
           "quality": "RARE"
@@ -9092,8 +9110,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798830141000,
-      "level": 44,
+      "last_login": 1798842110000,
+      "level": 45,
       "level_at": {
         "13": 1795918570,
         "15": 1795968971,
@@ -9120,14 +9138,15 @@
         "40": 1798276579,
         "41": 1798347678,
         "43": 1798434074,
-        "44": 1798521379
+        "44": 1798521379,
+        "45": 1798842673
       },
       "professions": {
         "Cooking": 211,
         "First Aid": 225,
         "Fishing": 25,
         "Herbalism": 300,
-        "Skinning": 268
+        "Skinning": 273
       },
       "race": "Human",
       "raids": {},
@@ -9270,6 +9289,10 @@
             "name": "Herb Baked Egg"
           },
           {
+            "id": 4787,
+            "name": "Smoked Bear Meat"
+          },
+          {
             "id": 4204,
             "name": "Giant Clam Scorcho"
           },
@@ -9403,9 +9426,14 @@
           "raw": 4857,
           "tier": 4
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10828,
+          "raw": 11035,
           "tier": 5
         },
         "Everlook": {
@@ -9425,12 +9453,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8637,
+          "raw": 8843,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11423,
+          "raw": 12248,
           "tier": 5
         },
         "Kirin Tor": {
@@ -9455,7 +9483,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20456,
+          "raw": 20662,
           "tier": 5
         }
       },
@@ -9464,16 +9492,16 @@
         "critters": 224,
         "deaths": 23,
         "drinks": 4,
-        "flights": 68,
-        "food": 222,
+        "flights": 69,
+        "food": 225,
         "health_potions": 52,
-        "hearths": 42,
-        "honorable_kills": 2,
-        "killing_blows": 4668,
-        "mobs": 7692,
-        "quests": 510
+        "hearths": 43,
+        "honorable_kills": 3,
+        "killing_blows": 4766,
+        "mobs": 8041,
+        "quests": 524
       },
-      "xp": 75289
+      "xp": 55832
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -12635,40 +12663,40 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798841787,
-    "1 2 60 development notes patch ptr": 1798841787,
-    "1 2 60 forever patch public realm test the wow": 1798841787,
-    "10 12 adjustments forever raid wow": 1798841787,
-    "10 and design development episode forever game philosophy podcast the wow": 1798841787,
-    "11 12 adjustments are consumables live now to": 1798841787,
-    "12 15 class forever incoming tuning wow": 1798841787,
-    "12 16 additional adjustments forever raid wow": 1798841787,
-    "12 16 class forever incoming tuning wow": 1798841787,
+    "1 2 60 about category forever patch ptr the wow": 1798842673,
+    "1 2 60 development notes patch ptr": 1798842673,
+    "1 2 60 forever patch public realm test the wow": 1798842673,
+    "10 12 adjustments forever raid wow": 1798842673,
+    "10 and design development episode forever game philosophy podcast the wow": 1798842673,
+    "11 12 adjustments are consumables live now to": 1798842673,
+    "12 15 class forever incoming tuning wow": 1798842673,
+    "12 16 additional adjustments forever raid wow": 1798842673,
+    "12 16 class forever incoming tuning wow": 1798842673,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798841787,
-    "12 22 incoming mage tuning": 1798841787,
-    "12 23 incoming mage tuning": 1798841787,
-    "12 4 7 class incoming tuning": 1798841787,
-    "12 4 issue purchase subscription": 1798841787,
-    "12 5 issue purchase subscription": 1798841787,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798841787,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798841787,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798841787,
+    "12 18 2026 forever hotfixes wow": 1798842673,
+    "12 22 incoming mage tuning": 1798842673,
+    "12 23 incoming mage tuning": 1798842673,
+    "12 4 7 class incoming tuning": 1798842673,
+    "12 4 issue purchase subscription": 1798842673,
+    "12 5 issue purchase subscription": 1798842673,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798842673,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798842673,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798842673,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798841787,
-    "accordingly also buffed gear get needs pvp to": 1798841787,
-    "after didnt last lockouts maintenance raid reset": 1798841787,
-    "and design forever more philosophy podcast the watch wow": 1798841787,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798841787,
-    "as be gear going is pvp to updated well": 1798841787,
-    "be cant darkmoon decks still used": 1798841787,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798841787,
-    "character gone": 1798841787,
-    "eternity forever road short story the the to watch wow": 1798841787,
+    "a forever from letter team the wow": 1798842673,
+    "accordingly also buffed gear get needs pvp to": 1798842673,
+    "after didnt last lockouts maintenance raid reset": 1798842673,
+    "and design forever more philosophy podcast the watch wow": 1798842673,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798842673,
+    "as be gear going is pvp to updated well": 1798842673,
+    "be cant darkmoon decks still used": 1798842673,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798842673,
+    "character gone": 1798842673,
+    "eternity forever road short story the the to watch wow": 1798842673,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798841787,
-    "forever live now of raids warcraft world": 1798841787,
-    "hasn lockout raid reset t weekly yet": 1798841787
+    "forever incoming items raid update wow": 1798842673,
+    "forever live now of raids warcraft world": 1798842673,
+    "hasn lockout raid reset t weekly yet": 1798842673
   },
   "news_started": true,
   "owners": {
@@ -12837,8 +12865,8 @@
   },
   "roster": {
     "hashes": [
-      "352a89fd9c922a42b3fa7633478ef321a5c1c41e",
-      "d2af20ba199483ecf47edfbbde5a84ee51408ea8"
+      "fd44f167c81bd7f230929c980fa55366065e9243",
+      "0cf8ac04d892c6bfddcbe388d4417826fbace2be"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -13059,7 +13087,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798841788,
+  "saved_at": 1798842675,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -14045,6 +14073,12 @@
         1798686078,
         "Blackrock Depths",
         "us:braumf-thunderstout",
+        1
+      ],
+      [
+        1798842673,
+        "Uldaman",
+        "us:sinner-latterday",
         1
       ]
     ],
