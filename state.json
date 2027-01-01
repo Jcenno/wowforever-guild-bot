@@ -5341,7 +5341,8 @@
         "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
-        "842": "Explore Teldrassil"
+        "842": "Explore Teldrassil",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/211/121574611-avatar.jpg",
       "best_item": {
@@ -5362,8 +5363,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Duskwood",
-      "last_login": 1798787478000,
+      "last_explored": "Moonglade",
+      "last_login": 1798831219000,
       "level": 15,
       "level_at": {
         "12": 1798272979,
@@ -5373,7 +5374,7 @@
       },
       "professions": {
         "Cooking": 30,
-        "Enchanting": 74,
+        "Enchanting": 75,
         "First Aid": 58,
         "Fishing": 20,
         "Tailoring": 90
@@ -5749,8 +5750,8 @@
         "food": 13,
         "health_potions": 1,
         "hearths": 7,
-        "killing_blows": 853,
-        "mobs": 995,
+        "killing_blows": 854,
+        "mobs": 996,
         "quests": 94
       },
       "xp": 3145
@@ -12634,40 +12635,40 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798830966,
-    "1 2 60 development notes patch ptr": 1798830966,
-    "1 2 60 forever patch public realm test the wow": 1798830966,
-    "10 12 adjustments forever raid wow": 1798830966,
-    "10 and design development episode forever game philosophy podcast the wow": 1798830966,
-    "11 12 adjustments are consumables live now to": 1798830966,
-    "12 15 class forever incoming tuning wow": 1798830966,
-    "12 16 additional adjustments forever raid wow": 1798830966,
-    "12 16 class forever incoming tuning wow": 1798830966,
+    "1 2 60 about category forever patch ptr the wow": 1798831873,
+    "1 2 60 development notes patch ptr": 1798831873,
+    "1 2 60 forever patch public realm test the wow": 1798831873,
+    "10 12 adjustments forever raid wow": 1798831873,
+    "10 and design development episode forever game philosophy podcast the wow": 1798831873,
+    "11 12 adjustments are consumables live now to": 1798831873,
+    "12 15 class forever incoming tuning wow": 1798831873,
+    "12 16 additional adjustments forever raid wow": 1798831873,
+    "12 16 class forever incoming tuning wow": 1798831873,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798830966,
-    "12 22 incoming mage tuning": 1798830966,
-    "12 23 incoming mage tuning": 1798830966,
-    "12 4 7 class incoming tuning": 1798830966,
-    "12 4 issue purchase subscription": 1798830966,
-    "12 5 issue purchase subscription": 1798830966,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798830966,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798830966,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798830966,
+    "12 18 2026 forever hotfixes wow": 1798831873,
+    "12 22 incoming mage tuning": 1798831873,
+    "12 23 incoming mage tuning": 1798831873,
+    "12 4 7 class incoming tuning": 1798831873,
+    "12 4 issue purchase subscription": 1798831873,
+    "12 5 issue purchase subscription": 1798831873,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798831873,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798831873,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798831873,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798830966,
-    "accordingly also buffed gear get needs pvp to": 1798830966,
-    "after didnt last lockouts maintenance raid reset": 1798830966,
-    "and design forever more philosophy podcast the watch wow": 1798830966,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798830966,
-    "as be gear going is pvp to updated well": 1798830966,
-    "be cant darkmoon decks still used": 1798830966,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798830966,
-    "character gone": 1798830966,
-    "eternity forever road short story the the to watch wow": 1798830966,
+    "a forever from letter team the wow": 1798831873,
+    "accordingly also buffed gear get needs pvp to": 1798831873,
+    "after didnt last lockouts maintenance raid reset": 1798831873,
+    "and design forever more philosophy podcast the watch wow": 1798831873,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798831873,
+    "as be gear going is pvp to updated well": 1798831873,
+    "be cant darkmoon decks still used": 1798831873,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798831873,
+    "character gone": 1798831873,
+    "eternity forever road short story the the to watch wow": 1798831873,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798830966,
-    "forever live now of raids warcraft world": 1798830966,
-    "hasn lockout raid reset t weekly yet": 1798830966
+    "forever incoming items raid update wow": 1798831873,
+    "forever live now of raids warcraft world": 1798831873,
+    "hasn lockout raid reset t weekly yet": 1798831873
   },
   "news_started": true,
   "owners": {
@@ -12837,7 +12838,7 @@
   "roster": {
     "hashes": [
       "352a89fd9c922a42b3fa7633478ef321a5c1c41e",
-      "1fb4ad244859b43a50bd24de510874549898cab1"
+      "d2af20ba199483ecf47edfbbde5a84ee51408ea8"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -13058,7 +13059,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798830967,
+  "saved_at": 1798831875,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
