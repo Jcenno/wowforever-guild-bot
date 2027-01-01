@@ -5352,7 +5352,7 @@
       },
       "ilvl": null,
       "last_explored": "Duskwood",
-      "last_login": 1798699279000,
+      "last_login": 1798772081000,
       "level": 15,
       "level_at": {
         "12": 1798272979,
@@ -5365,7 +5365,7 @@
         "Enchanting": 73,
         "First Aid": 58,
         "Fishing": 20,
-        "Tailoring": 86
+        "Tailoring": 90
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -5512,6 +5512,10 @@
             "name": "Simple Linen Pants"
           },
           {
+            "id": 2401,
+            "name": "Stylish Red Shirt"
+          },
+          {
             "id": 2408,
             "name": "Brown Linen Pants"
           },
@@ -5580,6 +5584,10 @@
             "name": "Woolen Boots"
           },
           {
+            "id": 2375,
+            "name": "Gray Woolen Shirt"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -5600,6 +5608,14 @@
             "name": "Soft-soled Linen Boots"
           },
           {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -5614,6 +5630,10 @@
           {
             "id": 4708,
             "name": "Simple Dress"
+          },
+          {
+            "id": 4709,
+            "name": "White Woolen Dress"
           },
           {
             "id": 4302,
@@ -9058,8 +9078,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Wetlands",
-      "last_login": 1798682457000,
+      "last_explored": null,
+      "last_login": 1798771804000,
       "level": 44,
       "level_at": {
         "13": 1795918570,
@@ -12315,7 +12335,7 @@
       "first_seen": 1797796874,
       "gear": {},
       "ilvl": null,
-      "last_explored": "Elwynn Forest",
+      "last_explored": null,
       "last_login": 1798606967000,
       "level": 13,
       "level_at": {
@@ -12601,42 +12621,42 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798771572,
-    "1 2 60 development notes patch ptr": 1798771572,
-    "1 2 60 forever patch public realm test the wow": 1798771572,
-    "10 12 adjustments forever raid wow": 1798771572,
-    "10 and design development episode forever game philosophy podcast the wow": 1798771572,
-    "11 12 adjustments are consumables live now to": 1798771572,
+    "1 2 60 about category forever patch ptr the wow": 1798772425,
+    "1 2 60 development notes patch ptr": 1798772425,
+    "1 2 60 forever patch public realm test the wow": 1798772425,
+    "10 12 adjustments forever raid wow": 1798772425,
+    "10 and design development episode forever game philosophy podcast the wow": 1798772425,
+    "11 12 adjustments are consumables live now to": 1798772425,
     "11 25 adjustments alterac valley": 1797616879,
-    "12 15 class forever incoming tuning wow": 1798771572,
-    "12 16 additional adjustments forever raid wow": 1798771572,
-    "12 16 class forever incoming tuning wow": 1798771572,
+    "12 15 class forever incoming tuning wow": 1798772425,
+    "12 16 additional adjustments forever raid wow": 1798772425,
+    "12 16 class forever incoming tuning wow": 1798772425,
     "12 17 2026 forever hotfixes wow": 1797642978,
-    "12 18 2026 forever hotfixes wow": 1798771572,
-    "12 22 incoming mage tuning": 1798771572,
-    "12 23 incoming mage tuning": 1798771572,
-    "12 4 7 class incoming tuning": 1798771572,
-    "12 4 issue purchase subscription": 1798771572,
-    "12 5 issue purchase subscription": 1798771572,
+    "12 18 2026 forever hotfixes wow": 1798772425,
+    "12 22 incoming mage tuning": 1798772425,
+    "12 23 incoming mage tuning": 1798772425,
+    "12 4 7 class incoming tuning": 1798772425,
+    "12 4 issue purchase subscription": 1798772425,
+    "12 5 issue purchase subscription": 1798772425,
     "2 2 4 and eclipse forever goes hardcore in live midnight more ruleset season up update weekly wow wow wrap": 1797619585,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798771572,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798771572,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798771572,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798772425,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798772425,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798772425,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798771572,
-    "accordingly also buffed gear get needs pvp to": 1798771572,
-    "after didnt last lockouts maintenance raid reset": 1798771572,
-    "and design forever more philosophy podcast the watch wow": 1798771572,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798771572,
-    "as be gear going is pvp to updated well": 1798771572,
-    "be cant darkmoon decks still used": 1798771572,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798771572,
-    "character gone": 1798771572,
-    "eternity forever road short story the the to watch wow": 1798771572,
+    "a forever from letter team the wow": 1798772425,
+    "accordingly also buffed gear get needs pvp to": 1798772425,
+    "after didnt last lockouts maintenance raid reset": 1798772425,
+    "and design forever more philosophy podcast the watch wow": 1798772425,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798772425,
+    "as be gear going is pvp to updated well": 1798772425,
+    "be cant darkmoon decks still used": 1798772425,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798772425,
+    "character gone": 1798772425,
+    "eternity forever road short story the the to watch wow": 1798772425,
     "for forever get podcast raiding ready the watch wow": 1797642978,
-    "forever incoming items raid update wow": 1798771572,
-    "forever live now of raids warcraft world": 1798771572,
-    "hasn lockout raid reset t weekly yet": 1798771572
+    "forever incoming items raid update wow": 1798772425,
+    "forever live now of raids warcraft world": 1798772425,
+    "hasn lockout raid reset t weekly yet": 1798772425
   },
   "news_started": true,
   "owners": {
@@ -12806,7 +12826,7 @@
   "roster": {
     "hashes": [
       "948b60a5d51666f461283801955c97907a340ed7",
-      "856307769d0f35af635f6007e3899423c721da02"
+      "2d006c932b3a33084be15eabf0f6dc2239f32437"
     ],
     "members": {
       "aeri-moonglow": "Aeri Moonglow",
@@ -13027,7 +13047,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798771572,
+  "saved_at": 1798772426,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
