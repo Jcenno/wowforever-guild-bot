@@ -5375,7 +5375,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798845220000,
+      "last_login": 1798858680000,
       "level": 15,
       "level_at": {
         "12": 1798272979,
@@ -8974,7 +8974,7 @@
         },
         "6141": {
           "boss": "Amnennar the Coldbringer",
-          "count": 1,
+          "count": 2,
           "instance": "Razorfen Downs"
         },
         "6142": {
@@ -9121,7 +9121,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798853898000,
+      "last_login": 1798858467000,
       "level": 45,
       "level_at": {
         "13": 1795918570,
@@ -9434,7 +9434,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4857,
+          "raw": 4870,
           "tier": 4
         },
         "Darnassus": {
@@ -9443,13 +9443,13 @@
           "tier": 5
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2992,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3004,
+          "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3142,
+          "raw": 3167,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -9479,12 +9479,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2942,
+          "raw": 2954,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3193,
+          "raw": 3206,
           "tier": 4
         },
         "Stormwind": {
@@ -9495,19 +9495,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 224,
+        "critters": 256,
         "deaths": 23,
         "drinks": 4,
         "flights": 70,
-        "food": 225,
-        "health_potions": 52,
+        "food": 226,
+        "health_potions": 53,
         "hearths": 44,
         "honorable_kills": 3,
-        "killing_blows": 4766,
-        "mobs": 8041,
-        "quests": 524
+        "killing_blows": 4821,
+        "mobs": 8304,
+        "quests": 526
       },
-      "xp": 55832
+      "xp": 65845
     },
     "us:sparkee-runebrew": {
       "achievements": {
@@ -12670,38 +12670,38 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798857973,
-    "1 2 60 development notes patch ptr": 1798857973,
-    "1 2 60 forever patch public realm test the wow": 1798857973,
-    "10 12 adjustments forever raid wow": 1798857973,
-    "10 and design development episode forever game philosophy podcast the wow": 1798857973,
-    "11 12 adjustments are consumables live now to": 1798857973,
-    "12 15 class forever incoming tuning wow": 1798857973,
-    "12 16 additional adjustments forever raid wow": 1798857973,
-    "12 16 class forever incoming tuning wow": 1798857973,
-    "12 18 2026 forever hotfixes wow": 1798857973,
-    "12 22 incoming mage tuning": 1798857973,
-    "12 23 incoming mage tuning": 1798857973,
-    "12 4 7 class incoming tuning": 1798857973,
-    "12 4 issue purchase subscription": 1798857973,
-    "12 5 issue purchase subscription": 1798857973,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798857973,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798857973,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798857973,
+    "1 2 60 about category forever patch ptr the wow": 1798858874,
+    "1 2 60 development notes patch ptr": 1798858874,
+    "1 2 60 forever patch public realm test the wow": 1798858874,
+    "10 12 adjustments forever raid wow": 1798858874,
+    "10 and design development episode forever game philosophy podcast the wow": 1798858874,
+    "11 12 adjustments are consumables live now to": 1798858874,
+    "12 15 class forever incoming tuning wow": 1798858874,
+    "12 16 additional adjustments forever raid wow": 1798858874,
+    "12 16 class forever incoming tuning wow": 1798858874,
+    "12 18 2026 forever hotfixes wow": 1798858874,
+    "12 22 incoming mage tuning": 1798858874,
+    "12 23 incoming mage tuning": 1798858874,
+    "12 4 7 class incoming tuning": 1798858874,
+    "12 4 issue purchase subscription": 1798858874,
+    "12 5 issue purchase subscription": 1798858874,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798858874,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798858874,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798858874,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798857973,
-    "accordingly also buffed gear get needs pvp to": 1798857973,
-    "after didnt last lockouts maintenance raid reset": 1798857973,
-    "and design forever more philosophy podcast the watch wow": 1798857973,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798857973,
-    "as be gear going is pvp to updated well": 1798857973,
-    "be cant darkmoon decks still used": 1798857973,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798857973,
-    "character gone": 1798857973,
-    "eternity forever road short story the the to watch wow": 1798857973,
-    "forever incoming items raid update wow": 1798857973,
-    "forever live now of raids warcraft world": 1798857973,
-    "hasn lockout raid reset t weekly yet": 1798857973
+    "a forever from letter team the wow": 1798858874,
+    "accordingly also buffed gear get needs pvp to": 1798858874,
+    "after didnt last lockouts maintenance raid reset": 1798858874,
+    "and design forever more philosophy podcast the watch wow": 1798858874,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798858874,
+    "as be gear going is pvp to updated well": 1798858874,
+    "be cant darkmoon decks still used": 1798858874,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798858874,
+    "character gone": 1798858874,
+    "eternity forever road short story the the to watch wow": 1798858874,
+    "forever incoming items raid update wow": 1798858874,
+    "forever live now of raids warcraft world": 1798858874,
+    "hasn lockout raid reset t weekly yet": 1798858874
   },
   "news_started": true,
   "owners": {
@@ -13092,7 +13092,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798857974,
+  "saved_at": 1798858875,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
@@ -14090,6 +14090,12 @@
         1798843568,
         "Uldaman",
         "us:jetcar-stormblessed",
+        1
+      ],
+      [
+        1798858874,
+        "Razorfen Downs",
+        "us:sinner-latterday",
         1
       ]
     ],
