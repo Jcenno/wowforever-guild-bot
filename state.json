@@ -2723,7 +2723,7 @@
       },
       "ilvl": 23,
       "last_explored": "Moonglade",
-      "last_login": 1798853261000,
+      "last_login": 1798875268000,
       "level": 38,
       "level_at": {
         "10": 1794895272,
@@ -2872,6 +2872,10 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 54502,
+            "name": "Twice-Spiced Raptor Slice"
           },
           {
             "id": 54504,
@@ -3308,37 +3312,37 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6950,
+          "raw": -7450,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1151,
+          "raw": 1251,
           "tier": 3
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16371,
+          "raw": 16383,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1025,
+          "raw": 1075,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1125,
+          "raw": 1175,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7687,
+          "raw": 7700,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8982,
+          "raw": 8995,
           "tier": 4
         },
         "Kirin Tor": {
@@ -3348,12 +3352,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 975,
+          "raw": 1025,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1175,
+          "raw": 1225,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -3363,26 +3367,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9643,
+          "raw": 9693,
           "tier": 5
         }
       },
       "spec": "Marksmanship",
       "stats": {
         "critters": 187,
-        "deaths": 40,
-        "drinks": 103,
+        "deaths": 41,
+        "drinks": 112,
         "flights": 60,
-        "food": 81,
-        "health_potions": 21,
-        "hearths": 28,
+        "food": 86,
+        "health_potions": 22,
+        "hearths": 29,
         "honorable_kills": 110,
-        "killing_blows": 3498,
+        "killing_blows": 3581,
         "mana_potions": 1,
-        "mobs": 5833,
-        "quests": 310
+        "mobs": 5957,
+        "quests": 312
       },
-      "xp": 12278
+      "xp": 42077
     },
     "us:heretic-latterday": {
       "achievements": {
@@ -12700,38 +12704,38 @@
   },
   "news_recent": {},
   "news_seen": {
-    "1 2 60 about category forever patch ptr the wow": 1798875094,
-    "1 2 60 development notes patch ptr": 1798875094,
-    "1 2 60 forever patch public realm test the wow": 1798875094,
-    "10 12 adjustments forever raid wow": 1798875094,
-    "10 and design development episode forever game philosophy podcast the wow": 1798875094,
-    "11 12 adjustments are consumables live now to": 1798875094,
-    "12 15 class forever incoming tuning wow": 1798875094,
-    "12 16 additional adjustments forever raid wow": 1798875094,
-    "12 16 class forever incoming tuning wow": 1798875094,
-    "12 18 2026 forever hotfixes wow": 1798875094,
-    "12 22 incoming mage tuning": 1798875094,
-    "12 23 incoming mage tuning": 1798875094,
-    "12 4 7 class incoming tuning": 1798875094,
-    "12 4 issue purchase subscription": 1798875094,
-    "12 5 issue purchase subscription": 1798875094,
-    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798875094,
-    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798875094,
-    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798875094,
+    "1 2 60 about category forever patch ptr the wow": 1798875973,
+    "1 2 60 development notes patch ptr": 1798875973,
+    "1 2 60 forever patch public realm test the wow": 1798875973,
+    "10 12 adjustments forever raid wow": 1798875973,
+    "10 and design development episode forever game philosophy podcast the wow": 1798875973,
+    "11 12 adjustments are consumables live now to": 1798875973,
+    "12 15 class forever incoming tuning wow": 1798875973,
+    "12 16 additional adjustments forever raid wow": 1798875973,
+    "12 16 class forever incoming tuning wow": 1798875973,
+    "12 18 2026 forever hotfixes wow": 1798875973,
+    "12 22 incoming mage tuning": 1798875973,
+    "12 23 incoming mage tuning": 1798875973,
+    "12 4 7 class incoming tuning": 1798875973,
+    "12 4 issue purchase subscription": 1798875973,
+    "12 5 issue purchase subscription": 1798875973,
+    "2 4 forever goes hardcore live of ruleset the warcraft world": 1798875973,
+    "2 and eclipse forever hardcore in midnight more ruleset season update weekly wow wow": 1798875973,
+    "3 and are delves forever forever in live midnight more now podcast raids season weekly wow wow": 1798875973,
     "9 episode for forever ft get joardee podcast raiding ready the wow": 1797878779,
-    "a forever from letter team the wow": 1798875094,
-    "accordingly also buffed gear get needs pvp to": 1798875094,
-    "after didnt last lockouts maintenance raid reset": 1798875094,
-    "and design forever more philosophy podcast the watch wow": 1798875094,
-    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798875094,
-    "as be gear going is pvp to updated well": 1798875094,
-    "be cant darkmoon decks still used": 1798875094,
-    "blessing buffs by campfire change get kings not of out please to wiped": 1798875094,
-    "character gone": 1798875094,
-    "eternity forever road short story the the to watch wow": 1798875094,
-    "forever incoming items raid update wow": 1798875094,
-    "forever live now of raids warcraft world": 1798875094,
-    "hasn lockout raid reset t weekly yet": 1798875094
+    "a forever from letter team the wow": 1798875973,
+    "accordingly also buffed gear get needs pvp to": 1798875973,
+    "after didnt last lockouts maintenance raid reset": 1798875973,
+    "and design forever more philosophy podcast the watch wow": 1798875973,
+    "and discover echoes forever in midnight more of podcast talebound the the weekly worldcore wow wow": 1798875973,
+    "as be gear going is pvp to updated well": 1798875973,
+    "be cant darkmoon decks still used": 1798875973,
+    "blessing buffs by campfire change get kings not of out please to wiped": 1798875973,
+    "character gone": 1798875973,
+    "eternity forever road short story the the to watch wow": 1798875973,
+    "forever incoming items raid update wow": 1798875973,
+    "forever live now of raids warcraft world": 1798875973,
+    "hasn lockout raid reset t weekly yet": 1798875973
   },
   "news_started": true,
   "owners": {
@@ -13092,7 +13096,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Jacob",
         "rank": 5,
         "region": "us",
@@ -13122,7 +13126,7 @@
       "1569216357805989971"
     ]
   },
-  "saved_at": 1798875095,
+  "saved_at": 1798875974,
   "weekly": {
     "baseline": {
       "us:aeri-moonglow": {
